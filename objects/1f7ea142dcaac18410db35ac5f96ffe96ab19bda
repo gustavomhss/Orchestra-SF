@@ -1,0 +1,1985 @@
+{
+  "schema": "sf613-c24-focal-independent-intake-v1",
+  "status": "FOCAL_CLOSED_PASS_ONLY",
+  "reviewer": "/root/focal_migration",
+  "reviewedAt": "2026-11-28 18:56:03 UTC",
+  "scope": "Independent reception of the preserved Git copies for C24 focal run 46175895509 attempt 1. Runtime acceptance is limited to the selected focal controls on the exact source/snapshot below.",
+  "tuple": {
+    "repository": "gustavomhss/Orchestra-SF",
+    "runId": 46175895509,
+    "attempt": 1,
+    "runUrl": "https://github.com/gustavomhss/Orchestra-SF/actions/runs/46175895509",
+    "source": {
+      "sha": "ff1dc37ddd004ee35b53170c41c4d1fdc56866d3",
+      "tree": "05155baf56c3e9a6e52c88d9387855f72815cf14"
+    },
+    "snapshot": {
+      "sha": "d31ede7e5f5be540f1d59342462f0abec1a76c15",
+      "tree": "e76f9307e46dd033efb0b5c26c025113fffa724e"
+    },
+    "mainJob": {
+      "id": 141074340827,
+      "conclusion": "success",
+      "startedAt": "2026-11-28T18:26:52Z",
+      "completedAt": "2026-11-28T18:38:19Z"
+    },
+    "cleanupJob": {
+      "id": 141077667945,
+      "conclusion": "success",
+      "startedAt": "2026-11-28T18:38:21Z",
+      "completedAt": "2026-11-28T18:38:28Z"
+    },
+    "workflowId": 416464764,
+    "event": "push",
+    "branch": "ci-run-sf613c24",
+    "runConclusion": "success"
+  },
+  "inputs": [
+    {
+      "role": "main",
+      "gitBlob": "378d3f65224391805cc66341993ac103d89e4c18",
+      "bytes": 184046,
+      "sha256": "608aa9885fe9f5a2258eede5267961f457923618d696ffadbc7531851f569808",
+      "lf": 1154,
+      "kind": "ACTUAL_GIT_BLOB"
+    },
+    {
+      "role": "cleanup",
+      "gitBlob": "f91d0fdbfbb8630ff1066f4a0d91a0420dce2f3e",
+      "bytes": 2280,
+      "sha256": "6b5ee3b30ad262361c58f4ea6ce1dbb9cd29a558ba13fa65da87ff9ba45ab9fb",
+      "lf": 39,
+      "kind": "ACTUAL_GIT_BLOB"
+    },
+    {
+      "role": "mainManifest",
+      "gitBlob": "ded5d4fe3664713300567af84c91a78404b219eb",
+      "bytes": 1697,
+      "sha256": "6c290ad96321b13c607168206c6ff60e58ea9da306528c6857252e14566ab3df",
+      "lf": 60,
+      "kind": "ACTUAL_GIT_BLOB"
+    },
+    {
+      "role": "cleanupManifest",
+      "gitBlob": "e81ed719add667167ea055f9043378c0837206b2",
+      "bytes": 1684,
+      "sha256": "1930aa205faf512b1c2b7367dae41fe53408377cd27a5c79873dbe22175d0b3b",
+      "lf": 60,
+      "kind": "ACTUAL_GIT_BLOB"
+    },
+    {
+      "role": "terminal",
+      "gitBlob": "31328655ddf58b97bce756b602373ba8aa37dc5f",
+      "bytes": 26211,
+      "sha256": "64d291d64361df5317e0660b2433be0fc3d0ee5f3338dc597e55b8b5f9995ece",
+      "lf": 567,
+      "kind": "ACTUAL_GIT_BLOB"
+    },
+    {
+      "role": "closure",
+      "gitBlob": "0c7a28195d448d927c44db1716633442c19d0437",
+      "bytes": 2149,
+      "sha256": "86b953ebd0d0a05e3f85f931c41adf36abc5db3f603e53595828a86f25029566",
+      "lf": 69,
+      "kind": "ACTUAL_GIT_BLOB"
+    }
+  ],
+  "originalClosure": {
+    "at": "2026-11-28 18:45:06 UTC",
+    "status": "CLOSED_BEFORE_INTERPRETATION",
+    "originalGetsByRoot": {
+      "main": 1,
+      "cleanup": 1
+    },
+    "zipGetsByRoot": 0,
+    "reviewerOriginalGets": 0,
+    "reviewerZipGets": 0,
+    "originalsPermanentlyClosed": true,
+    "authenticatedBeforeParsing": true,
+    "representation": "Exact decoded original string returned by the GitHub job-log tool, re-encoded to UTF-8 for Git blob and SHA256; no line-ending or BOM normalization.",
+    "mainAndCleanup": {
+      "actualWholeBlobCreated": true,
+      "partsEach": 1,
+      "partIsWhole": true,
+      "recompositionLiteral": true,
+      "finalLF": true,
+      "bomByteOffsetsEach": [
+        0
+      ]
+    },
+    "metadataCut": {
+      "current_time": "2026-11-28 18:38:56 UTC"
+    },
+    "artifacts": 0,
+    "exactBranchAbsentAtMetadataCut": true,
+    "cleanupLimit": "The cleanup job and deletion step passed. Exact branch absence is separately recorded by root terminal metadata; it is not inferred solely from the deletion command ending with || true."
+  },
+  "priorReviews": {
+    "independentStatic": {
+      "gitBlob": "15404bab9509d9d7dc713f8fb33767906b511d9c",
+      "bytes": 42689,
+      "sha256": "ff4007f409265bcb84366cf6b6f51649a04d366f3c79175ad758122d55773112",
+      "lf": 1169
+    },
+    "independentActualObjects": {
+      "gitBlob": "c78fce4e5baaaa2738834268a08e5d9ad2601e73",
+      "bytes": 12490,
+      "sha256": "8adc8eb4bd4876d9bf496e62473ac3a235987a0a4103bc9245c7f083ce1ec41b",
+      "lf": 386
+    },
+    "previousC23Intake": {
+      "gitBlob": "0a914097cdd298d6ad45b39b84217e1b0591d790",
+      "bytes": 36403,
+      "sha256": "0c4e38723d32ed919a5d6a4a6408d17693ef6c2a563dc33096da8994be3f1cb6",
+      "lf": 1170
+    },
+    "previousC23Main": {
+      "gitBlob": "3ac2d51adf55068b73ae21c45f91703ee03ea313",
+      "bytes": 127540,
+      "sha256": "56c238b9482aebea9006cccbb5a37af06aa5ed3c22caa2ef3b28125cf1f7c31f",
+      "lf": 987
+    },
+    "rootC24IntakeNotUsedToDeriveThisReceipt": true
+  },
+  "method": {
+    "acquisition": "Git blobs only. Each actual input was authenticated with Git blob SHA-1, UTF-8 byte length, SHA-256 and LF count; timestamps/BOM were stripped only in the separate parsing view, never in preserved bytes.",
+    "decoding": "Seven child envelopes were decoded independently from canonical base64, validated as strict UTF-8 and checked against declared per-stream byte counts and truncation flags before interpreting their reports and footers.",
+    "footerAttribution": "Each process footer was associated with its own output/test identity. The outer footer is line 1124, with its own 13 declared tests and following Omni line; it is a separate population from the nine functional processes and seven isolated children.",
+    "comparisons": "The current first eleven report lines were compared literally to the actual preserved C23 main, including the three C22 scenarios. Guard findings and all fields except the file count were compared literally to that same C23 copy.",
+    "localRepositoryExecution": false,
+    "testsOrRunsTriggered": false,
+    "treeCommitOrRefMutations": false
+  },
+  "checks": {
+    "count": 78,
+    "passed": 78,
+    "failed": 0,
+    "items": [
+      {
+        "id": "main-literal-whole-pin",
+        "pass": true
+      },
+      {
+        "id": "main-single-part-recomposition",
+        "pass": true
+      },
+      {
+        "id": "main-bom-preserved",
+        "pass": true
+      },
+      {
+        "id": "main-permanent-close",
+        "pass": true
+      },
+      {
+        "id": "cleanup-literal-whole-pin",
+        "pass": true
+      },
+      {
+        "id": "cleanup-single-part-recomposition",
+        "pass": true
+      },
+      {
+        "id": "cleanup-bom-preserved",
+        "pass": true
+      },
+      {
+        "id": "cleanup-permanent-close",
+        "pass": true
+      },
+      {
+        "id": "closure-before-interpretation",
+        "pass": true
+      },
+      {
+        "id": "terminal-run-tuple",
+        "pass": true
+      },
+      {
+        "id": "terminal-success",
+        "pass": true
+      },
+      {
+        "id": "terminal-two-jobs",
+        "pass": true
+      },
+      {
+        "id": "jobs-identities",
+        "pass": true
+      },
+      {
+        "id": "metadata-source-tuple",
+        "pass": true
+      },
+      {
+        "id": "zero-artifacts-and-closed-zip",
+        "pass": true
+      },
+      {
+        "id": "exact-branch-absent-at-root-cut",
+        "pass": true
+      },
+      {
+        "id": "13-current-host-identities",
+        "pass": true
+      },
+      {
+        "id": "19-current-command-identities",
+        "pass": true
+      },
+      {
+        "id": "command:1",
+        "pass": true
+      },
+      {
+        "id": "command:2",
+        "pass": true
+      },
+      {
+        "id": "command:3",
+        "pass": true
+      },
+      {
+        "id": "command:4",
+        "pass": true
+      },
+      {
+        "id": "command:5",
+        "pass": true
+      },
+      {
+        "id": "command:6",
+        "pass": true
+      },
+      {
+        "id": "command:7",
+        "pass": true
+      },
+      {
+        "id": "command:8",
+        "pass": true
+      },
+      {
+        "id": "command:9",
+        "pass": true
+      },
+      {
+        "id": "command:10",
+        "pass": true
+      },
+      {
+        "id": "command:11",
+        "pass": true
+      },
+      {
+        "id": "command:12",
+        "pass": true
+      },
+      {
+        "id": "command:13",
+        "pass": true
+      },
+      {
+        "id": "command:14",
+        "pass": true
+      },
+      {
+        "id": "command:15",
+        "pass": true
+      },
+      {
+        "id": "command:16",
+        "pass": true
+      },
+      {
+        "id": "command:17",
+        "pass": true
+      },
+      {
+        "id": "command:18",
+        "pass": true
+      },
+      {
+        "id": "command:19",
+        "pass": true
+      },
+      {
+        "id": "38-pins-in-reviewed-order",
+        "pass": true
+      },
+      {
+        "id": "current-carrier-manifest",
+        "pass": true
+      },
+      {
+        "id": "budgets-stayed",
+        "pass": true
+      },
+      {
+        "id": "functional-footer-population",
+        "pass": true
+      },
+      {
+        "id": "outer-footer-separate",
+        "pass": true
+      },
+      {
+        "id": "both-typechecks-passed",
+        "pass": true
+      },
+      {
+        "id": "seven-child-envelopes",
+        "pass": true
+      },
+      {
+        "id": "children-separate-footers",
+        "pass": true
+      },
+      {
+        "id": "child-mirror:1071",
+        "pass": true
+      },
+      {
+        "id": "child-mirror:1073",
+        "pass": true
+      },
+      {
+        "id": "child-mirror:1075",
+        "pass": true
+      },
+      {
+        "id": "child-mirror:1077",
+        "pass": true
+      },
+      {
+        "id": "child-mirror:1079",
+        "pass": true
+      },
+      {
+        "id": "child-mirror:1081",
+        "pass": true
+      },
+      {
+        "id": "child-mirror:1108",
+        "pass": true
+      },
+      {
+        "id": "children-have-no-standalone-omni-footers",
+        "pass": true
+      },
+      {
+        "id": "18-parent-report-emissions",
+        "pass": true
+      },
+      {
+        "id": "inherited-report:1",
+        "pass": true
+      },
+      {
+        "id": "inherited-report:2",
+        "pass": true
+      },
+      {
+        "id": "inherited-report:3",
+        "pass": true
+      },
+      {
+        "id": "inherited-report:4",
+        "pass": true
+      },
+      {
+        "id": "inherited-report:5",
+        "pass": true
+      },
+      {
+        "id": "inherited-report:6",
+        "pass": true
+      },
+      {
+        "id": "inherited-report:7",
+        "pass": true
+      },
+      {
+        "id": "inherited-report:8",
+        "pass": true
+      },
+      {
+        "id": "inherited-report:9",
+        "pass": true
+      },
+      {
+        "id": "inherited-report:10",
+        "pass": true
+      },
+      {
+        "id": "inherited-report:11",
+        "pass": true
+      },
+      {
+        "id": "five-admission-modes",
+        "pass": true
+      },
+      {
+        "id": "new-report-invariants",
+        "pass": true
+      },
+      {
+        "id": "new-report-cap",
+        "pass": true
+      },
+      {
+        "id": "new-child87-parent7",
+        "pass": true
+      },
+      {
+        "id": "guards-current-merge-base",
+        "pass": true
+      },
+      {
+        "id": "guards-pass",
+        "pass": true
+      },
+      {
+        "id": "guard-findings40-preserved",
+        "pass": true
+      },
+      {
+        "id": "guard-rule-populations",
+        "pass": true
+      },
+      {
+        "id": "outer-omni-current",
+        "pass": true
+      },
+      {
+        "id": "outer-omni-nonce-matches-env",
+        "pass": true
+      },
+      {
+        "id": "main-phase-pairs",
+        "pass": true
+      },
+      {
+        "id": "bun-version-display",
+        "pass": true
+      },
+      {
+        "id": "no-r6-composition-trace",
+        "pass": true
+      }
+    ]
+  },
+  "findings": [],
+  "commands": {
+    "count": 19,
+    "exitZero": 19,
+    "truncationFlags": 38,
+    "allTruncationFlagsFalse": true,
+    "argvAndCwdExactToReviewedCarrier": true,
+    "records": [
+      {
+        "ordinal": 1,
+        "line": 770,
+        "gate": "fetch source parent",
+        "exactCommandAndCwd": true,
+        "exitCode": 0,
+        "stdoutTruncated": false,
+        "stderrTruncated": false,
+        "durationMs": 405,
+        "configuredCapMs": 60000
+      },
+      {
+        "ordinal": 2,
+        "line": 774,
+        "gate": "snapshot identity",
+        "exactCommandAndCwd": true,
+        "exitCode": 0,
+        "stdoutTruncated": false,
+        "stderrTruncated": false,
+        "durationMs": 4,
+        "configuredCapMs": 30000
+      },
+      {
+        "ordinal": 3,
+        "line": 777,
+        "gate": "source identity",
+        "exactCommandAndCwd": true,
+        "exitCode": 0,
+        "stdoutTruncated": false,
+        "stderrTruncated": false,
+        "durationMs": 22,
+        "configuredCapMs": 30000
+      },
+      {
+        "ordinal": 4,
+        "line": 784,
+        "gate": "complete cases read-set contract whole-file",
+        "exactCommandAndCwd": true,
+        "exitCode": 0,
+        "stdoutTruncated": false,
+        "stderrTruncated": false,
+        "durationMs": 531,
+        "configuredCapMs": 120000
+      },
+      {
+        "ordinal": 5,
+        "line": 803,
+        "gate": "C14/C15/C16/C17 snapshot projection and closed case selection",
+        "exactCommandAndCwd": true,
+        "exitCode": 0,
+        "stdoutTruncated": false,
+        "stderrTruncated": false,
+        "durationMs": 1950,
+        "configuredCapMs": 300000
+      },
+      {
+        "ordinal": 6,
+        "line": 825,
+        "gate": "CLI package typecheck",
+        "exactCommandAndCwd": true,
+        "exitCode": 0,
+        "stdoutTruncated": false,
+        "stderrTruncated": false,
+        "durationMs": 46628,
+        "configuredCapMs": 240000
+      },
+      {
+        "ordinal": 7,
+        "line": 830,
+        "gate": "Sucafina package typecheck",
+        "exactCommandAndCwd": true,
+        "exitCode": 0,
+        "stdoutTruncated": false,
+        "stderrTruncated": false,
+        "durationMs": 41421,
+        "configuredCapMs": 240000
+      },
+      {
+        "ordinal": 8,
+        "line": 835,
+        "gate": "inspect history completeness",
+        "exactCommandAndCwd": true,
+        "exitCode": 0,
+        "stdoutTruncated": false,
+        "stderrTruncated": false,
+        "durationMs": 5,
+        "configuredCapMs": 30000
+      },
+      {
+        "ordinal": 9,
+        "line": 838,
+        "gate": "fetch current dev and source ancestry",
+        "exactCommandAndCwd": true,
+        "exitCode": 0,
+        "stdoutTruncated": false,
+        "stderrTruncated": false,
+        "durationMs": 32320,
+        "configuredCapMs": 120000
+      },
+      {
+        "ordinal": 10,
+        "line": 843,
+        "gate": "current dev identity",
+        "exactCommandAndCwd": true,
+        "exitCode": 0,
+        "stdoutTruncated": false,
+        "stderrTruncated": false,
+        "durationMs": 4,
+        "configuredCapMs": 30000
+      },
+      {
+        "ordinal": 11,
+        "line": 846,
+        "gate": "actual guard merge base",
+        "exactCommandAndCwd": true,
+        "exitCode": 0,
+        "stdoutTruncated": false,
+        "stderrTruncated": false,
+        "durationMs": 9,
+        "configuredCapMs": 30000
+      },
+      {
+        "ordinal": 12,
+        "line": 850,
+        "gate": "canonical guardrails",
+        "exactCommandAndCwd": true,
+        "exitCode": 0,
+        "stdoutTruncated": false,
+        "stderrTruncated": false,
+        "durationMs": 3318,
+        "configuredCapMs": 180000
+      },
+      {
+        "ordinal": 13,
+        "line": 857,
+        "gate": "Portfolio selection cases and preferences whole-file",
+        "exactCommandAndCwd": true,
+        "exitCode": 0,
+        "stdoutTruncated": false,
+        "stderrTruncated": false,
+        "durationMs": 343,
+        "configuredCapMs": 120000
+      },
+      {
+        "ordinal": 14,
+        "line": 873,
+        "gate": "Scenario lookup complete candidates whole-file",
+        "exactCommandAndCwd": true,
+        "exitCode": 0,
+        "stdoutTruncated": false,
+        "stderrTruncated": false,
+        "durationMs": 233,
+        "configuredCapMs": 45000
+      },
+      {
+        "ordinal": 15,
+        "line": 886,
+        "gate": "Native scenario candidates selection whole-file",
+        "exactCommandAndCwd": true,
+        "exitCode": 0,
+        "stdoutTruncated": false,
+        "stderrTruncated": false,
+        "durationMs": 621,
+        "configuredCapMs": 45000
+      },
+      {
+        "ordinal": 16,
+        "line": 900,
+        "gate": "Comparison criterion observation whole-file",
+        "exactCommandAndCwd": true,
+        "exitCode": 0,
+        "stdoutTruncated": false,
+        "stderrTruncated": false,
+        "durationMs": 306523,
+        "configuredCapMs": 450000
+      },
+      {
+        "ordinal": 17,
+        "line": 986,
+        "gate": "4 original Portfolio criteria and sibling controls",
+        "exactCommandAndCwd": true,
+        "exitCode": 0,
+        "stdoutTruncated": false,
+        "stderrTruncated": false,
+        "durationMs": 103709,
+        "configuredCapMs": 600000
+      },
+      {
+        "ordinal": 18,
+        "line": 1014,
+        "gate": "10 Planner proof parent controls; six isolated children declared",
+        "exactCommandAndCwd": true,
+        "exitCode": 0,
+        "stdoutTruncated": false,
+        "stderrTruncated": false,
+        "durationMs": 84744,
+        "configuredCapMs": 600000
+      },
+      {
+        "ordinal": 19,
+        "line": 1106,
+        "gate": "Planner scenario work lease whole-file with one isolated child",
+        "exactCommandAndCwd": true,
+        "exitCode": 0,
+        "stdoutTruncated": false,
+        "stderrTruncated": false,
+        "durationMs": 13417,
+        "configuredCapMs": 180000
+      }
+    ],
+    "bothTypechecksPassed": true,
+    "hostIdentityCount": 13,
+    "hostLines": [
+      768,
+      783,
+      802,
+      824,
+      829,
+      834,
+      855,
+      871,
+      885,
+      899,
+      985,
+      1013,
+      1105
+    ],
+    "hostVerification": "sf613-c24-planner-scenario-work-focal",
+    "allHostAndCommandTuplesCurrent": true,
+    "workingPinCount": 38,
+    "workingPinsExactToReviewedOrder": true,
+    "pins": [
+      {
+        "path": "modules/sucafina/Sucafinav1/product/decisions/current-choice-preview.ts",
+        "gitBlob": "1017609000bdbdb39fc0510b045dc6dfde371faf"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/integration/source-lifecycle.ts",
+        "gitBlob": "b7de9404461591ce0162d496ec917a47fb72a479"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/runtime/local-store.ts",
+        "gitBlob": "91413a24723c27cc5102368c3fe9a6090d9cdcea"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/planner-calculation-root.ts",
+        "gitBlob": "244d46ee41e9ce288a7260938174a57161137bab"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/integration/source-inventory.ts",
+        "gitBlob": "eac8e0b28e591b7cc50ef5cb7fb1ebe768526509"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/integration/source-projections.ts",
+        "gitBlob": "ccc5ea87046144843e1751b1288e907974d24ca5"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/host-binding/acl-state-authorize.ts",
+        "gitBlob": "f183dd1049ef205c38395bda99c83efa8eddc80a"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/integration/product-authority.ts",
+        "gitBlob": "dc483ab92936e410f529bf5c5d2bd52fbc6ffffb"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/host-binding/state-provider.ts",
+        "gitBlob": "6287eedc5387f5e7495963a12364bc31157a7789"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/runtime/contract.ts",
+        "gitBlob": "b3bcbd8e9842ce3e8f966eb7e988474e3ba3f149"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/c08-snapshot-projection.test.ts",
+        "gitBlob": "6bef21db9129db064b018f5f0bf632306e3a16ec"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/host-binding/captured-context-identity.ts",
+        "gitBlob": "11661b32f4dc782558b39902c0f396145cbe8a4a"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/decisions/portfolio-selection.ts",
+        "gitBlob": "44cff7d70fca11ca022f863d7811b9a2610186fd"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/cases-read-contract.test.ts",
+        "gitBlob": "b6938565cb8b468a454178688ea88a4ec88da9fa"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/portfolio-selection-preferences-read.test.ts",
+        "gitBlob": "68ae48f9a039180824f5471a1de27c0ca34be088"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/decisions/scenario-lookup.ts",
+        "gitBlob": "c8dd1c26b46ea7c287db80d0ca5746205e45f1ef"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/scenario-lookup-selection.test.ts",
+        "gitBlob": "1c4b73e4d170a358c0065bd674817f98edd6e86f"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/scenario-candidates-native-projection.test.ts",
+        "gitBlob": "b62d93080073964d7adc993c3a5c02277abab38a"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/decisions/criterion-comparison.ts",
+        "gitBlob": "0b03c45e7288985b99914c186522bf062f9e3595"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-authority.ts",
+        "gitBlob": "05f6f4fd963dd2746220a44ec8115ea4c0a40e1a"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/criterion-comparison-preferences-read.test.ts",
+        "gitBlob": "1f4aeea29d8b730698c64f538b6015f5ef4b874b"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-comparison-observation.ts",
+        "gitBlob": "6c34520bf11aa42c0d42244a830bf00433894757"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/sensitivity-observation-fixture.ts",
+        "gitBlob": "120f4169cec2e5e82a961399230476a83a5425b7"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/composition-test-deadline.ts",
+        "gitBlob": "3eb140557b597156baf52578d8981d332e52aef3"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-services.ts",
+        "gitBlob": "ee6a5c7a9476ce1786d3532985571f7097becc35"
+      },
+      {
+        "path": "packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts",
+        "gitBlob": "8441167f6857c6517db863f353cc9a158a153b7f"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/planner-record-proof-scope.ts",
+        "gitBlob": "5d28257b3867825adee4fc09e10f996f6fcacbab"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/finance-pair-observation.ts",
+        "gitBlob": "ae9f30104fab5f16413c6409f4b85f5b9cb4872c"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/business-services.ts",
+        "gitBlob": "52b19af5ce623b92190df013351295e0a56305d7"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-comparison-scope.ts",
+        "gitBlob": "a36e7efc3709dc03ef30be2c923efeb698ecde7d"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/portfolio-criteria-invocation.test.ts",
+        "gitBlob": "abcf80346b94fe2dd5fa727b3aba212b21dd4a1d"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/planner-record-proof-scope.test.ts",
+        "gitBlob": "3fa4b1344593e40d830f1abb1d92e43cf90a56a1"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/planner-record-proof-wiring.test.ts",
+        "gitBlob": "1ffa2d55d2fee0b1d02d0c4311b13e54030b3c77"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/planner-record-proof-admission.test.ts",
+        "gitBlob": "175c580509bf0363f709eeb272ab8cf2213482ba"
+      },
+      {
+        "path": "apps/cli/test/fixture/sucafina-planner-record-admission.test.ts",
+        "gitBlob": "c6f206095a855f9e2a967c66764cc750ac451f60"
+      },
+      {
+        "path": "apps/cli/test/fixture/sucafina-planner-record-wiring.test.ts",
+        "gitBlob": "699c7ca4793d46ed5a90d880a6d8412ab19cd79d"
+      },
+      {
+        "path": "apps/cli/test/sucafina-planner-scenario-work.test.ts",
+        "gitBlob": "0dd289777e88e2a344bff30989bbe78322db4c9e"
+      },
+      {
+        "path": "apps/cli/test/fixture/sucafina-planner-scenario-work.test.ts",
+        "gitBlob": "b1f9ffd23c41ae9857b6cd79f538bb717a3abf11"
+      }
+    ]
+  },
+  "populations": {
+    "functionalParents": {
+      "processes": 9,
+      "tests": 37,
+      "pass": 37,
+      "fail": 0,
+      "assertions": 3347,
+      "footers": [
+        {
+          "line": 800,
+          "gate": "complete cases read-set contract whole-file",
+          "pass": 7,
+          "fail": 0,
+          "assertions": 843,
+          "tests": 7,
+          "files": 1,
+          "duration": "519.00ms"
+        },
+        {
+          "line": 821,
+          "gate": "C14/C15/C16/C17 snapshot projection and closed case selection",
+          "pass": 5,
+          "fail": 0,
+          "assertions": 757,
+          "tests": 5,
+          "files": 1,
+          "duration": "1.93s"
+        },
+        {
+          "line": 869,
+          "gate": "Portfolio selection cases and preferences whole-file",
+          "pass": 3,
+          "fail": 0,
+          "assertions": 503,
+          "tests": 3,
+          "files": 1,
+          "duration": "329.00ms"
+        },
+        {
+          "line": 883,
+          "gate": "Scenario lookup complete candidates whole-file",
+          "pass": 1,
+          "fail": 0,
+          "assertions": 147,
+          "tests": 1,
+          "files": 1,
+          "duration": "222.00ms"
+        },
+        {
+          "line": 897,
+          "gate": "Native scenario candidates selection whole-file",
+          "pass": 1,
+          "fail": 0,
+          "assertions": 157,
+          "tests": 1,
+          "files": 1,
+          "duration": "600.00ms"
+        },
+        {
+          "line": 983,
+          "gate": "Comparison criterion observation whole-file",
+          "pass": 5,
+          "fail": 0,
+          "assertions": 287,
+          "tests": 5,
+          "files": 1,
+          "duration": "306.48s"
+        },
+        {
+          "line": 1010,
+          "gate": "4 original Portfolio criteria and sibling controls",
+          "pass": 4,
+          "fail": 0,
+          "assertions": 75,
+          "tests": 4,
+          "files": 1,
+          "duration": "103.67s"
+        },
+        {
+          "line": 1103,
+          "gate": "10 Planner proof parent controls; six isolated children declared",
+          "pass": 10,
+          "fail": 0,
+          "assertions": 571,
+          "tests": 10,
+          "files": 3,
+          "duration": "84.72s"
+        },
+        {
+          "line": 1117,
+          "gate": "Planner scenario work lease whole-file with one isolated child",
+          "pass": 1,
+          "fail": 0,
+          "assertions": 7,
+          "tests": 1,
+          "files": 1,
+          "duration": "13.40s"
+        }
+      ]
+    },
+    "knownIsolatedChildren": {
+      "processes": 7,
+      "tests": 7,
+      "pass": 7,
+      "fail": 0,
+      "assertions": 1338
+    },
+    "outerDriver": {
+      "line": 1124,
+      "tests": 13,
+      "pass": 13,
+      "fail": 0,
+      "assertions": 67,
+      "files": 1,
+      "duration": "636.59s"
+    },
+    "rule": "These are separate, explicitly named populations. No universal subprocess count or combined assertion total is inferred by summing them."
+  },
+  "children": [
+    {
+      "envelopeLine": 1071,
+      "envelopePrefix": "SF_PLANNER_RECORD_WIRING_OUTPUT",
+      "mode": null,
+      "pid": 4253,
+      "exitCode": 0,
+      "stdoutTruncated": false,
+      "stderrTruncated": false,
+      "stdout": {
+        "bytes": 2730,
+        "sha256": "2ebd7ed2e28c12ecd9dc488bfb5368e2e10609917f391070e8e025a3cb4e775e",
+        "lf": 14,
+        "derivedFromEnvelope": true,
+        "standaloneGitObjectClaim": false
+      },
+      "stderr": {
+        "bytes": 230,
+        "sha256": "292926244951156c7358f458ba0bc6dce7ada9fa7821176d1e2d813c2388e772",
+        "lf": 8,
+        "derivedFromEnvelope": true,
+        "standaloneGitObjectClaim": false
+      },
+      "canonicalBase64": true,
+      "byteCountsExact": true,
+      "strictUtf8": true,
+      "footers": [
+        {
+          "stream": "stderr",
+          "line": 8,
+          "pass": 1,
+          "fail": 0,
+          "assertions": 929,
+          "tests": 1,
+          "files": 1,
+          "duration": "15.23s"
+        }
+      ],
+      "parentMirror": {
+        "line": 1072,
+        "prefix": "SF_PLANNER_RECORD_WIRING_PARENT",
+        "childPrefix": "SF_PLANNER_RECORD_WIRING",
+        "samePid": true,
+        "exactPayloadAfterRemovingOnlyOmniFields": true,
+        "omniSpawns": 1,
+        "omniDelegations": 0,
+        "childReport": {
+          "bytes": 677,
+          "sha256": "49d20d5a52b66e80469f600d966577f3953b60b4d7ca7e3f76c9413a16e2f713",
+          "lf": 1
+        },
+        "parentReport": {
+          "bytes": 719,
+          "sha256": "0b9b5d819abbb4a966e3fe1339dcef8e74644a55825d7d8a5889ed32913bfee5",
+          "lf": 1
+        }
+      },
+      "standaloneChildOmniFooters": 0
+    },
+    {
+      "envelopeLine": 1073,
+      "envelopePrefix": "SF_PLANNER_RECORD_ADMISSION_OUTPUT",
+      "mode": "canonical",
+      "pid": 4271,
+      "exitCode": 0,
+      "stdoutTruncated": false,
+      "stderrTruncated": false,
+      "stdout": {
+        "bytes": 5347,
+        "sha256": "8b94afe013738ab4b6ec7ed8436ce432031e0e5950112bc2d5b5b2dd56cc0b65",
+        "lf": 22,
+        "derivedFromEnvelope": true,
+        "standaloneGitObjectClaim": false
+      },
+      "stderr": {
+        "bytes": 200,
+        "sha256": "a9f809bfe7c5408f8fda4c216bf64f2c2d7bae05e5fce614267beef5393e3465",
+        "lf": 8,
+        "derivedFromEnvelope": true,
+        "standaloneGitObjectClaim": false
+      },
+      "canonicalBase64": true,
+      "byteCountsExact": true,
+      "strictUtf8": true,
+      "footers": [
+        {
+          "stream": "stderr",
+          "line": 8,
+          "pass": 1,
+          "fail": 0,
+          "assertions": 176,
+          "tests": 1,
+          "files": 1,
+          "duration": "8.31s"
+        }
+      ],
+      "parentMirror": {
+        "line": 1074,
+        "prefix": "SF_PLANNER_RECORD_ADMISSION_PARENT",
+        "childPrefix": "SF_PLANNER_RECORD_ADMISSION",
+        "samePid": true,
+        "exactPayloadAfterRemovingOnlyOmniFields": true,
+        "omniSpawns": 1,
+        "omniDelegations": 0,
+        "childReport": {
+          "bytes": 1729,
+          "sha256": "49b170079d5d246c23d7ba89e43a30015a31b9948c775b922a708d37e4bfc9de",
+          "lf": 1
+        },
+        "parentReport": {
+          "bytes": 1771,
+          "sha256": "4d00cfea28f1012f338b3a8f276da638d2dcb95d122c37b13c90fb78d5913fee",
+          "lf": 1
+        }
+      },
+      "standaloneChildOmniFooters": 0
+    },
+    {
+      "envelopeLine": 1075,
+      "envelopePrefix": "SF_PLANNER_RECORD_ADMISSION_OUTPUT",
+      "mode": "custom-projector",
+      "pid": 4286,
+      "exitCode": 0,
+      "stdoutTruncated": false,
+      "stderrTruncated": false,
+      "stdout": {
+        "bytes": 1489,
+        "sha256": "936f4c0193283a2fd8a11aa6b2b570943d556faf9ed1124e97176ece0c885fcf",
+        "lf": 6,
+        "derivedFromEnvelope": true,
+        "standaloneGitObjectClaim": false
+      },
+      "stderr": {
+        "bytes": 206,
+        "sha256": "6d0b15451718af0bbe8ed639f751a354602c5ee5e4cd935c2134ea806f9ad355",
+        "lf": 8,
+        "derivedFromEnvelope": true,
+        "standaloneGitObjectClaim": false
+      },
+      "canonicalBase64": true,
+      "byteCountsExact": true,
+      "strictUtf8": true,
+      "footers": [
+        {
+          "stream": "stderr",
+          "line": 8,
+          "pass": 1,
+          "fail": 0,
+          "assertions": 36,
+          "tests": 1,
+          "files": 1,
+          "duration": "7.83s"
+        }
+      ],
+      "parentMirror": {
+        "line": 1076,
+        "prefix": "SF_PLANNER_RECORD_ADMISSION_PARENT",
+        "childPrefix": "SF_PLANNER_RECORD_ADMISSION",
+        "samePid": true,
+        "exactPayloadAfterRemovingOnlyOmniFields": true,
+        "omniSpawns": 1,
+        "omniDelegations": 0,
+        "childReport": {
+          "bytes": 789,
+          "sha256": "fb25aa42dddf8b8cbdb484fcb71d9d5caa651e11f715e0e494d79b617251ded2",
+          "lf": 1
+        },
+        "parentReport": {
+          "bytes": 831,
+          "sha256": "6bcd4e9499c873951ac2e5c8648f8e59fd280cf17eff8cff4b7826fa879dee85",
+          "lf": 1
+        }
+      },
+      "standaloneChildOmniFooters": 0
+    },
+    {
+      "envelopeLine": 1077,
+      "envelopePrefix": "SF_PLANNER_RECORD_ADMISSION_OUTPUT",
+      "mode": "custom-clock",
+      "pid": 4301,
+      "exitCode": 0,
+      "stdoutTruncated": false,
+      "stderrTruncated": false,
+      "stdout": {
+        "bytes": 1469,
+        "sha256": "8badd6c5f72bb26dcd114041da062b96a003248b9ce825bf9df686d4e1bdb7fe",
+        "lf": 6,
+        "derivedFromEnvelope": true,
+        "standaloneGitObjectClaim": false
+      },
+      "stderr": {
+        "bytes": 202,
+        "sha256": "304ccaaee51bf27254a46b489288cdbf3426ee0c68d6f61258f7d0a492c6aefe",
+        "lf": 8,
+        "derivedFromEnvelope": true,
+        "standaloneGitObjectClaim": false
+      },
+      "canonicalBase64": true,
+      "byteCountsExact": true,
+      "strictUtf8": true,
+      "footers": [
+        {
+          "stream": "stderr",
+          "line": 8,
+          "pass": 1,
+          "fail": 0,
+          "assertions": 37,
+          "tests": 1,
+          "files": 1,
+          "duration": "7.96s"
+        }
+      ],
+      "parentMirror": {
+        "line": 1078,
+        "prefix": "SF_PLANNER_RECORD_ADMISSION_PARENT",
+        "childPrefix": "SF_PLANNER_RECORD_ADMISSION",
+        "samePid": true,
+        "exactPayloadAfterRemovingOnlyOmniFields": true,
+        "omniSpawns": 1,
+        "omniDelegations": 0,
+        "childReport": {
+          "bytes": 785,
+          "sha256": "077d34679926bb9a9c74cb5784d8e76c349b5e90bca1dcf50c9d7a5f92262cdf",
+          "lf": 1
+        },
+        "parentReport": {
+          "bytes": 827,
+          "sha256": "93d75d838f4981f2133b2a0fa93f423682bf5a88b340784541ffb4bba240b229",
+          "lf": 1
+        }
+      },
+      "standaloneChildOmniFooters": 0
+    },
+    {
+      "envelopeLine": 1079,
+      "envelopePrefix": "SF_PLANNER_RECORD_ADMISSION_OUTPUT",
+      "mode": "custom-enumerate",
+      "pid": 4316,
+      "exitCode": 0,
+      "stdoutTruncated": false,
+      "stderrTruncated": false,
+      "stdout": {
+        "bytes": 1482,
+        "sha256": "20ff1499ab78cc6c19e4b5dbd0c943de8d33bc8f08789f195f5b4672b87712b4",
+        "lf": 6,
+        "derivedFromEnvelope": true,
+        "standaloneGitObjectClaim": false
+      },
+      "stderr": {
+        "bytes": 206,
+        "sha256": "5f3537ab6233b5fe8dcda6b37bc9861e29fe2928ac6ba9c4c0b57c9b14860e09",
+        "lf": 8,
+        "derivedFromEnvelope": true,
+        "standaloneGitObjectClaim": false
+      },
+      "canonicalBase64": true,
+      "byteCountsExact": true,
+      "strictUtf8": true,
+      "footers": [
+        {
+          "stream": "stderr",
+          "line": 8,
+          "pass": 1,
+          "fail": 0,
+          "assertions": 35,
+          "tests": 1,
+          "files": 1,
+          "duration": "7.86s"
+        }
+      ],
+      "parentMirror": {
+        "line": 1080,
+        "prefix": "SF_PLANNER_RECORD_ADMISSION_PARENT",
+        "childPrefix": "SF_PLANNER_RECORD_ADMISSION",
+        "samePid": true,
+        "exactPayloadAfterRemovingOnlyOmniFields": true,
+        "omniSpawns": 1,
+        "omniDelegations": 0,
+        "childReport": {
+          "bytes": 782,
+          "sha256": "2c8b1dd59d4d4c38ad3ada834c09ed4faa6c536af47afa8de224fa735cfd9c9c",
+          "lf": 1
+        },
+        "parentReport": {
+          "bytes": 824,
+          "sha256": "21c3afd184e5c693c24a977b5ce6c5acb12c4a8d55591389fd6998e42522f46a",
+          "lf": 1
+        }
+      },
+      "standaloneChildOmniFooters": 0
+    },
+    {
+      "envelopeLine": 1081,
+      "envelopePrefix": "SF_PLANNER_RECORD_ADMISSION_OUTPUT",
+      "mode": "runtime-before-factory",
+      "pid": 4332,
+      "exitCode": 0,
+      "stdoutTruncated": false,
+      "stderrTruncated": false,
+      "stdout": {
+        "bytes": 1568,
+        "sha256": "d6c9e199ea8baab2407aeba760879ac17c5ef120a1650a210608a16f4754f3d3",
+        "lf": 6,
+        "derivedFromEnvelope": true,
+        "standaloneGitObjectClaim": false
+      },
+      "stderr": {
+        "bytes": 212,
+        "sha256": "7ae635a08c96c55f296e4c0c60fa678717bc7ac6c4fc7897d54494b98c37b4cc",
+        "lf": 8,
+        "derivedFromEnvelope": true,
+        "standaloneGitObjectClaim": false
+      },
+      "canonicalBase64": true,
+      "byteCountsExact": true,
+      "strictUtf8": true,
+      "footers": [
+        {
+          "stream": "stderr",
+          "line": 8,
+          "pass": 1,
+          "fail": 0,
+          "assertions": 38,
+          "tests": 1,
+          "files": 1,
+          "duration": "7.85s"
+        }
+      ],
+      "parentMirror": {
+        "line": 1082,
+        "prefix": "SF_PLANNER_RECORD_ADMISSION_PARENT",
+        "childPrefix": "SF_PLANNER_RECORD_ADMISSION",
+        "samePid": true,
+        "exactPayloadAfterRemovingOnlyOmniFields": true,
+        "omniSpawns": 1,
+        "omniDelegations": 0,
+        "childReport": {
+          "bytes": 844,
+          "sha256": "f5e817b8887443939896bed344b6c7174ba4cef4afd3bdf79a24989ff1b07617",
+          "lf": 1
+        },
+        "parentReport": {
+          "bytes": 886,
+          "sha256": "2c705f7fdee3d7dbc9653f809d9cb66a82bce0b766227cf7a2a16e20dd0ad74c",
+          "lf": 1
+        }
+      },
+      "standaloneChildOmniFooters": 0
+    },
+    {
+      "envelopeLine": 1108,
+      "envelopePrefix": "SF_PLANNER_SCENARIO_WORK_OUTPUT",
+      "mode": null,
+      "pid": 4377,
+      "exitCode": 0,
+      "stdoutTruncated": false,
+      "stderrTruncated": false,
+      "stdout": {
+        "bytes": 2689,
+        "sha256": "040c1cf5b125c44a5b6e7128ff9fabcead231d838bea52b5abcae3c48e4d46b2",
+        "lf": 14,
+        "derivedFromEnvelope": true,
+        "standaloneGitObjectClaim": false
+      },
+      "stderr": {
+        "bytes": 236,
+        "sha256": "d57ef5e09cc7fadf3ac8187d366af73870c12a0ce61a4d11d5c64fdf6c5ffe91",
+        "lf": 8,
+        "derivedFromEnvelope": true,
+        "standaloneGitObjectClaim": false
+      },
+      "canonicalBase64": true,
+      "byteCountsExact": true,
+      "strictUtf8": true,
+      "footers": [
+        {
+          "stream": "stderr",
+          "line": 8,
+          "pass": 1,
+          "fail": 0,
+          "assertions": 87,
+          "tests": 1,
+          "files": 1,
+          "duration": "13.00s"
+        }
+      ],
+      "parentMirror": {
+        "line": 1109,
+        "prefix": "SF_PLANNER_SCENARIO_WORK_LEASE",
+        "childPrefix": "SF_PLANNER_SCENARIO_WORK_LEASE",
+        "samePid": true,
+        "exactPayloadAfterRemovingOnlyOmniFields": true,
+        "omniSpawns": 1,
+        "omniDelegations": 0,
+        "childReport": {
+          "bytes": 698,
+          "sha256": "c04045b24ca09e805a2711f4b2913915fb35707fc17a8686d8876d599399e117",
+          "lf": 1
+        },
+        "parentReport": {
+          "bytes": 733,
+          "sha256": "cc7ac3febfa60f12ac41fa2dc8aae0d055abbb76ca815eb1c836ac528902fbc1",
+          "lf": 1
+        }
+      },
+      "standaloneChildOmniFooters": 0
+    }
+  ],
+  "reports": {
+    "emissions": 18,
+    "rule": "Emission count, not distinct report-family count. Parent mirrors are compared to their decoded child report rather than treated as additional independent controls.",
+    "rows": [
+      {
+        "ordinal": 1,
+        "line": 805,
+        "prefix": "SF_C14_SNAPSHOT_CONTROL",
+        "bytes": 585,
+        "sha256": "4b26dc61cc6f0f0f33fcc2727faad9ec7e9b9dc5608954658ef210a2ab04c977",
+        "lf": 1,
+        "endsWithLF": true,
+        "scenario": "complete-product-and-fresh-authorization",
+        "pid": null,
+        "standaloneGitObjectClaim": false
+      },
+      {
+        "ordinal": 2,
+        "line": 806,
+        "prefix": "SF_C14_SNAPSHOT_CONTROL",
+        "bytes": 1581,
+        "sha256": "178661688acccc8be65a0fc0d435ad070b2487d82a4f491d108d10b133aef9a3",
+        "lf": 1,
+        "endsWithLF": true,
+        "scenario": "opaque-equivalence-and-live-refusal",
+        "pid": null,
+        "standaloneGitObjectClaim": false
+      },
+      {
+        "ordinal": 3,
+        "line": 807,
+        "prefix": "SF_C15_SELECTION_CONTROL",
+        "bytes": 591,
+        "sha256": "e6a13b7deddc596bc7eb7bbaaf642fc593cc90c46ef96fee0cff162ff823517a",
+        "lf": 1,
+        "endsWithLF": true,
+        "scenario": "whole-graphs-and-shape",
+        "pid": null,
+        "standaloneGitObjectClaim": false
+      },
+      {
+        "ordinal": 4,
+        "line": 808,
+        "prefix": "SF_C15_SELECTION_CONTROL",
+        "bytes": 1937,
+        "sha256": "59a3294a3386606a3153a9798a80ad576eec21b1fb9cf2c2b3dc5fbf69674c22",
+        "lf": 1,
+        "endsWithLF": true,
+        "scenario": "shape-precedence-and-drift",
+        "pid": null,
+        "standaloneGitObjectClaim": false
+      },
+      {
+        "ordinal": 5,
+        "line": 809,
+        "prefix": "SF_C16_SELECTION_CONTROL",
+        "bytes": 4407,
+        "sha256": "28ae0d25800202dcb4b9ba32a2c25b305ca3df65591a1a2f5df3793a9c3a82c0",
+        "lf": 1,
+        "endsWithLF": true,
+        "scenario": "closed-case-factories",
+        "pid": null,
+        "standaloneGitObjectClaim": false
+      },
+      {
+        "ordinal": 6,
+        "line": 859,
+        "prefix": "SF_C19_PORTFOLIO_CASES",
+        "bytes": 150,
+        "sha256": "361f33924b2654e03c112c3fa163165b67c1983ab3b2c058cf12f81270f1bc2c",
+        "lf": 1,
+        "endsWithLF": true,
+        "scenario": null,
+        "pid": null,
+        "standaloneGitObjectClaim": false
+      },
+      {
+        "ordinal": 7,
+        "line": 875,
+        "prefix": "SF_C20_SCENARIO_LOOKUP",
+        "bytes": 564,
+        "sha256": "4a1128cbf4c9ba67274aee658012244e8cebab175d7dd559a4bea519322dd913",
+        "lf": 1,
+        "endsWithLF": true,
+        "scenario": null,
+        "pid": null,
+        "standaloneGitObjectClaim": false
+      },
+      {
+        "ordinal": 8,
+        "line": 889,
+        "prefix": "SF_C21_NATIVE_SCENARIO_SELECTION",
+        "bytes": 876,
+        "sha256": "461277e50e6f2c7efde533e40738040a2c3f5ae56629b4575dc3848f314e2ab5",
+        "lf": 1,
+        "endsWithLF": true,
+        "scenario": null,
+        "pid": null,
+        "standaloneGitObjectClaim": false
+      },
+      {
+        "ordinal": 9,
+        "line": 943,
+        "prefix": "SF_C22_COMPARISON_CRITERIA_OBSERVATION",
+        "bytes": 623,
+        "sha256": "618effd8bc9a7bdcb086cb8deb6a30f56816dfa1b65bdec751c9f144a714932e",
+        "lf": 1,
+        "endsWithLF": true,
+        "scenario": "single-criterion-and-protocol",
+        "pid": null,
+        "standaloneGitObjectClaim": false
+      },
+      {
+        "ordinal": 10,
+        "line": 960,
+        "prefix": "SF_C22_COMPARISON_CRITERIA_OBSERVATION",
+        "bytes": 316,
+        "sha256": "ed8d1285741c5117527eff39a1f6712d0d0e7222e61f977a4592c2ef29fe2907",
+        "lf": 1,
+        "endsWithLF": true,
+        "scenario": "multiple-criteria-shared-source",
+        "pid": null,
+        "standaloneGitObjectClaim": false
+      },
+      {
+        "ordinal": 11,
+        "line": 971,
+        "prefix": "SF_C22_COMPARISON_CRITERIA_OBSERVATION",
+        "bytes": 296,
+        "sha256": "b7f9e4df187383d5682d91b7763bd120daec6d8a7a266bfc62f14cb41b7bf91f",
+        "lf": 1,
+        "endsWithLF": true,
+        "scenario": "unsupported-planner-closure",
+        "pid": null,
+        "standaloneGitObjectClaim": false
+      },
+      {
+        "ordinal": 12,
+        "line": 1072,
+        "prefix": "SF_PLANNER_RECORD_WIRING_PARENT",
+        "bytes": 719,
+        "sha256": "0b9b5d819abbb4a966e3fe1339dcef8e74644a55825d7d8a5889ed32913bfee5",
+        "lf": 1,
+        "endsWithLF": true,
+        "scenario": null,
+        "pid": 4253,
+        "standaloneGitObjectClaim": false
+      },
+      {
+        "ordinal": 13,
+        "line": 1074,
+        "prefix": "SF_PLANNER_RECORD_ADMISSION_PARENT",
+        "bytes": 1771,
+        "sha256": "4d00cfea28f1012f338b3a8f276da638d2dcb95d122c37b13c90fb78d5913fee",
+        "lf": 1,
+        "endsWithLF": true,
+        "scenario": "canonical",
+        "pid": 4271,
+        "standaloneGitObjectClaim": false
+      },
+      {
+        "ordinal": 14,
+        "line": 1076,
+        "prefix": "SF_PLANNER_RECORD_ADMISSION_PARENT",
+        "bytes": 831,
+        "sha256": "6bcd4e9499c873951ac2e5c8648f8e59fd280cf17eff8cff4b7826fa879dee85",
+        "lf": 1,
+        "endsWithLF": true,
+        "scenario": "custom-projector",
+        "pid": 4286,
+        "standaloneGitObjectClaim": false
+      },
+      {
+        "ordinal": 15,
+        "line": 1078,
+        "prefix": "SF_PLANNER_RECORD_ADMISSION_PARENT",
+        "bytes": 827,
+        "sha256": "93d75d838f4981f2133b2a0fa93f423682bf5a88b340784541ffb4bba240b229",
+        "lf": 1,
+        "endsWithLF": true,
+        "scenario": "custom-clock",
+        "pid": 4301,
+        "standaloneGitObjectClaim": false
+      },
+      {
+        "ordinal": 16,
+        "line": 1080,
+        "prefix": "SF_PLANNER_RECORD_ADMISSION_PARENT",
+        "bytes": 824,
+        "sha256": "21c3afd184e5c693c24a977b5ce6c5acb12c4a8d55591389fd6998e42522f46a",
+        "lf": 1,
+        "endsWithLF": true,
+        "scenario": "custom-enumerate",
+        "pid": 4316,
+        "standaloneGitObjectClaim": false
+      },
+      {
+        "ordinal": 17,
+        "line": 1082,
+        "prefix": "SF_PLANNER_RECORD_ADMISSION_PARENT",
+        "bytes": 886,
+        "sha256": "2c705f7fdee3d7dbc9653f809d9cb66a82bce0b766227cf7a2a16e20dd0ad74c",
+        "lf": 1,
+        "endsWithLF": true,
+        "scenario": "runtime-before-factory",
+        "pid": 4332,
+        "standaloneGitObjectClaim": false
+      },
+      {
+        "ordinal": 18,
+        "line": 1109,
+        "prefix": "SF_PLANNER_SCENARIO_WORK_LEASE",
+        "bytes": 733,
+        "sha256": "cc7ac3febfa60f12ac41fa2dc8aae0d055abbb76ca815eb1c836ac528902fbc1",
+        "lf": 1,
+        "endsWithLF": true,
+        "scenario": null,
+        "pid": 4377,
+        "standaloneGitObjectClaim": false
+      }
+    ],
+    "inheritedFirstEleven": [
+      {
+        "ordinal": 1,
+        "prefix": "SF_C14_SNAPSHOT_CONTROL",
+        "currentLine": 805,
+        "previousLine": 774,
+        "literalWire": true,
+        "literalPayload": true,
+        "bytes": 585,
+        "sha256": "4b26dc61cc6f0f0f33fcc2727faad9ec7e9b9dc5608954658ef210a2ab04c977"
+      },
+      {
+        "ordinal": 2,
+        "prefix": "SF_C14_SNAPSHOT_CONTROL",
+        "currentLine": 806,
+        "previousLine": 775,
+        "literalWire": true,
+        "literalPayload": true,
+        "bytes": 1581,
+        "sha256": "178661688acccc8be65a0fc0d435ad070b2487d82a4f491d108d10b133aef9a3"
+      },
+      {
+        "ordinal": 3,
+        "prefix": "SF_C15_SELECTION_CONTROL",
+        "currentLine": 807,
+        "previousLine": 776,
+        "literalWire": true,
+        "literalPayload": true,
+        "bytes": 591,
+        "sha256": "e6a13b7deddc596bc7eb7bbaaf642fc593cc90c46ef96fee0cff162ff823517a"
+      },
+      {
+        "ordinal": 4,
+        "prefix": "SF_C15_SELECTION_CONTROL",
+        "currentLine": 808,
+        "previousLine": 777,
+        "literalWire": true,
+        "literalPayload": true,
+        "bytes": 1937,
+        "sha256": "59a3294a3386606a3153a9798a80ad576eec21b1fb9cf2c2b3dc5fbf69674c22"
+      },
+      {
+        "ordinal": 5,
+        "prefix": "SF_C16_SELECTION_CONTROL",
+        "currentLine": 809,
+        "previousLine": 778,
+        "literalWire": true,
+        "literalPayload": true,
+        "bytes": 4407,
+        "sha256": "28ae0d25800202dcb4b9ba32a2c25b305ca3df65591a1a2f5df3793a9c3a82c0"
+      },
+      {
+        "ordinal": 6,
+        "prefix": "SF_C19_PORTFOLIO_CASES",
+        "currentLine": 859,
+        "previousLine": 826,
+        "literalWire": true,
+        "literalPayload": true,
+        "bytes": 150,
+        "sha256": "361f33924b2654e03c112c3fa163165b67c1983ab3b2c058cf12f81270f1bc2c"
+      },
+      {
+        "ordinal": 7,
+        "prefix": "SF_C20_SCENARIO_LOOKUP",
+        "currentLine": 875,
+        "previousLine": 843,
+        "literalWire": true,
+        "literalPayload": true,
+        "bytes": 564,
+        "sha256": "4a1128cbf4c9ba67274aee658012244e8cebab175d7dd559a4bea519322dd913"
+      },
+      {
+        "ordinal": 8,
+        "prefix": "SF_C21_NATIVE_SCENARIO_SELECTION",
+        "currentLine": 889,
+        "previousLine": 856,
+        "literalWire": true,
+        "literalPayload": true,
+        "bytes": 876,
+        "sha256": "461277e50e6f2c7efde533e40738040a2c3f5ae56629b4575dc3848f314e2ab5"
+      },
+      {
+        "ordinal": 9,
+        "prefix": "SF_C22_COMPARISON_CRITERIA_OBSERVATION",
+        "currentLine": 943,
+        "previousLine": 916,
+        "literalWire": true,
+        "literalPayload": true,
+        "bytes": 623,
+        "sha256": "618effd8bc9a7bdcb086cb8deb6a30f56816dfa1b65bdec751c9f144a714932e"
+      },
+      {
+        "ordinal": 10,
+        "prefix": "SF_C22_COMPARISON_CRITERIA_OBSERVATION",
+        "currentLine": 960,
+        "previousLine": 933,
+        "literalWire": true,
+        "literalPayload": true,
+        "bytes": 316,
+        "sha256": "ed8d1285741c5117527eff39a1f6712d0d0e7222e61f977a4592c2ef29fe2907"
+      },
+      {
+        "ordinal": 11,
+        "prefix": "SF_C22_COMPARISON_CRITERIA_OBSERVATION",
+        "currentLine": 971,
+        "previousLine": 944,
+        "literalWire": true,
+        "literalPayload": true,
+        "bytes": 296,
+        "sha256": "b7f9e4df187383d5682d91b7763bd120daec6d8a7a266bfc62f14cb41b7bf91f"
+      }
+    ],
+    "c22": {
+      "emissions": 3,
+      "scenarios": [
+        "single-criterion-and-protocol",
+        "multiple-criteria-shared-source",
+        "unsupported-planner-closure"
+      ],
+      "outcomePopulation": 17,
+      "allThreeLiteralToC23": true,
+      "payloads": [
+        {
+          "line": 943,
+          "payload": {
+            "schema": "sf-c22-comparison-criteria-observation-v2",
+            "scenario": "single-criterion-and-protocol",
+            "qualification": false,
+            "singleCriterion": {
+              "bindingBatches": 3,
+              "readBatches": 2,
+              "nativeScope": true
+            },
+            "outcomes": [
+              "absent-opt-in-order-and-receiver",
+              "single-work-private-checks",
+              "no-work",
+              "refused-after-work",
+              "double-work",
+              "late-work",
+              "hook-drift",
+              "registry-drift",
+              "method-drift",
+              "binding-drift",
+              "throw-undefined-not-converted-or-replayed",
+              "original-check-status",
+              "native-single-criterion-post-proof-and-durable-bind",
+              "native-evaluator-identity-drift",
+              "native-authority-revoked-after-batch"
+            ]
+          }
+        },
+        {
+          "line": 960,
+          "payload": {
+            "schema": "sf-c22-comparison-criteria-observation-v2",
+            "scenario": "multiple-criteria-shared-source",
+            "qualification": false,
+            "multipleCriteria": {
+              "criteria": 2,
+              "sharedPlannerSources": true,
+              "newBatchObservations": 0
+            },
+            "outcomes": [
+              "multiple-planner-criteria-original-parallel-fallback"
+            ]
+          }
+        },
+        {
+          "line": 971,
+          "payload": {
+            "schema": "sf-c22-comparison-criteria-observation-v2",
+            "scenario": "unsupported-planner-closure",
+            "qualification": false,
+            "unsupportedClosure": {
+              "bindingBatches": 3,
+              "readBatches": 2,
+              "nativeScope": false
+            },
+            "outcomes": [
+              "unsupported-planner-closure-complete-fallback"
+            ]
+          }
+        }
+      ]
+    },
+    "newPlannerWork": {
+      "line": 1109,
+      "payload": {
+        "schema": "sf-planner-scenario-work-v1",
+        "qualification": false,
+        "pid": 4377,
+        "nativeFinanceWorks": 1,
+        "positiveCanonicalBatches": 2,
+        "absentCanonicalBatches": 1,
+        "replacedFrameBatches": 1,
+        "poisonedFrameBatches": 1,
+        "mutatedPairBatches": 1,
+        "refusedNestedWorks": 0,
+        "outcomes": [
+          "absent-keeps-original-logical-route",
+          "real-finance-owner",
+          "original-factory-reader",
+          "full-reader-once-per-call",
+          "unregistered-scope-absent",
+          "foreign-host-reader-call-refused",
+          "ordered-pair-only",
+          "work-lease-closes",
+          "exact-frame-not-compatible-replacement",
+          "late-read-denied-without-replay",
+          "reentrant-frame-denied-without-work-or-replay",
+          "caller-pair-change-denied-after-await",
+          "native-resources-closed"
+        ],
+        "omniSpawns": 1,
+        "omniDelegations": 0
+      },
+      "childAssertions": 87,
+      "parentAssertions": 7,
+      "childWireBytes": 698,
+      "parentWireBytes": 733,
+      "configuredReportCapBytes": 8192,
+      "scope": "The completed control proves the finite native Finance positive and the stated exact-frame, work-lease, reader and ordered-pair refusals. Controlled negative frames do not become a separate full Finance witness or installed UI qualification."
+    },
+    "additionalSevenNotComparedAsC23Reports": true,
+    "dynamicPids": "The seven isolated-child PIDs are actual run data and are joined to the corresponding parent mirrors; maximum-PID static report models are not claimed literal to this run."
+  },
+  "guard": {
+    "line": 852,
+    "commandExitCode": 0,
+    "currentDev": "c0bc0f22a4f2f5a2bdfa64407cd35769fd877886",
+    "actualMergeBase": "490a1e1352081d28c0eb22afcd05fffea8b5323f",
+    "rules": 78,
+    "files": 862,
+    "findings": 40,
+    "errors": 0,
+    "approved": 0,
+    "warningsByRule": {
+      "test-globalthis": 2,
+      "test-timeout-raised": 38
+    },
+    "bootstrap": false,
+    "touchesGuards": false,
+    "comparison": {
+      "previousMain": {
+        "gitBlob": "3ac2d51adf55068b73ae21c45f91703ee03ea313",
+        "bytes": 127540,
+        "sha256": "56c238b9482aebea9006cccbb5a37af06aa5ed3c22caa2ef3b28125cf1f7c31f"
+      },
+      "oldLine": 819,
+      "newLine": 852,
+      "previousFiles": 860,
+      "currentFiles": 862,
+      "fileCountDelta": 2,
+      "findingsLiteral": true,
+      "allExceptFileCountLiteral": true
+    },
+    "findingArrayFingerprint": {
+      "bytes": 13929,
+      "sha256": "69ccfaa1cdd051b797d3d275a044930fb8f79a6cb74d0839a5ab4b5121d4ce55",
+      "lf": 0
+    },
+    "unit": "Fingerprint is over JSON.stringify of the parsed finding array; not a separately created Git blob.",
+    "note": "The C23-to-C24 comparison is literal for all 40 finding objects, including the already-shifted Analytics lines 617 and 662. The only whole-guard-object difference is files 860 to 862."
+  },
+  "omni": {
+    "outer": {
+      "line": 1125,
+      "nonce": "2d25d1cb048f3b3b652862376f7f3b05",
+      "declared": 13,
+      "file": "test/sucafina-proof-verification.test.ts",
+      "spawned": 19,
+      "delegated": 0,
+      "status": "pass"
+    },
+    "nonceMatchesEnvironmentLine": 758,
+    "childParentObservations": [
+      {
+        "envelopeLine": 1071,
+        "pid": 4253,
+        "spawned": 1,
+        "delegated": 0
+      },
+      {
+        "envelopeLine": 1073,
+        "pid": 4271,
+        "spawned": 1,
+        "delegated": 0
+      },
+      {
+        "envelopeLine": 1075,
+        "pid": 4286,
+        "spawned": 1,
+        "delegated": 0
+      },
+      {
+        "envelopeLine": 1077,
+        "pid": 4301,
+        "spawned": 1,
+        "delegated": 0
+      },
+      {
+        "envelopeLine": 1079,
+        "pid": 4316,
+        "spawned": 1,
+        "delegated": 0
+      },
+      {
+        "envelopeLine": 1081,
+        "pid": 4332,
+        "spawned": 1,
+        "delegated": 0
+      },
+      {
+        "envelopeLine": 1108,
+        "pid": 4377,
+        "spawned": 1,
+        "delegated": 0
+      }
+    ],
+    "childStandaloneFootersObserved": 0,
+    "limitation": "Each parent declares one observed child spawn and zero delegation. No standalone Omni footer exists inside the seven decoded child streams; absence is not interpreted as a child-spawn count of zero or merged into the outer population."
+  },
+  "phasesAndRuntime": {
+    "mainPhaseRecords": 132,
+    "mainCompletePairs": 66,
+    "mainUnclosedPairs": 0,
+    "mainPairErrors": 0,
+    "mainAbortedRecords": 0,
+    "oldR6ProgressRecords": 0,
+    "phaseMeaning": "A phase state named returned is emitted from a finally and alone does not prove operation success. The completed test footers and reports provide the acceptance evidence here.",
+    "bunInstallerDisplay": "1.3.14+0d9b296af",
+    "bunTestHeader": "bun test v1.3.14 (0d9b296a)",
+    "visibleBunTestHeaders": 10,
+    "currentNativeC22CaseDurationsMs": {
+      "single": 41247.46,
+      "multiple": 43593.05,
+      "unsupported": 220977.57
+    },
+    "performanceInference": "Observed wall durations only; no exclusive CPU attribution, causal comparison to C23 or future-duration guarantee."
+  },
+  "configuredBounds": {
+    "groups": 13,
+    "commands": 19,
+    "commandFlags": 38,
+    "workingPins": 38,
+    "parentFunctionalDeclarations": 37,
+    "knownIsolatedChildren": 7,
+    "reportEmissions": 18,
+    "commandCapsSumMs": 3450000,
+    "parentCapsSumMs": 4290000,
+    "workflowCapMs": 2700000,
+    "preserved": true,
+    "scope": "Sums are configured ceilings, not estimated duration or a guarantee that all maximums fit the job.",
+    "encodedChildWorstCase": "The statically allowed encoded child envelope may exceed the outer 1 MiB capture; the existing carrier fails closed on truncation. This run's actual seven envelopes fit and all corresponding flags are false.",
+    "noCaptureOrDeadlineRelaxation": true
+  },
+  "conclusion": {
+    "focalAccepted": true,
+    "qualification": "FOCAL_ONLY_ON_EXACT_SOURCE_AND_SNAPSHOT",
+    "actualSourceRuntimeCovered": true,
+    "installedAnalyticsAccepted": false,
+    "ui42Accepted": false,
+    "ui43Accepted": false,
+    "ui44Accepted": false,
+    "biAccepted": false,
+    "performanceQualified": false,
+    "goLiveAuthorized": false,
+    "migrationQualified": false,
+    "laterAnalyticsRequiresSeparateObjectReviewAndRootAuthority": true,
+    "nextRunAuthorizedByThisReceipt": false
+  }
+}

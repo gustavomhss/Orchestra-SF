@@ -1,0 +1,297 @@
+{
+  "schema": "sf613-c24-source-focal-driver-binding-v1",
+  "status": "ACTUAL_SOURCE_BOUND_DRIVER_FOCAL_NOT_CREATED",
+  "at": {
+    "current_time": "2026-11-28 18:21:50 UTC"
+  },
+  "source": {
+    "sha": "ff1dc37ddd004ee35b53170c41c4d1fdc56866d3",
+    "tree": "05155baf56c3e9a6e52c88d9387855f72815cf14",
+    "parent": "cc387c4b707f3b110a787634293d9ee93825fb58"
+  },
+  "template": {
+    "gitBlob": "abacff5586d284f5be2a5e2122da0d605c1da394",
+    "bytes": 19395,
+    "sha256": "709f578d6ebeced43280bb0de8ff21b0d933503dc7978741a5e4975436dd9e48",
+    "lf": 262,
+    "endsWithLF": true
+  },
+  "driver": {
+    "gitBlob": "aacbfa5fb386b39b27793f21fe622f82931328ed",
+    "bytes": 19434,
+    "sha256": "a4475c31ec180e2dced60812d1b027a437c82474983912a15ffdac1b6a3906b2",
+    "lf": 262,
+    "endsWithLF": true
+  },
+  "operations": [
+    {
+      "before": "__SF613_SOURCE_SHA__",
+      "after": "ff1dc37ddd004ee35b53170c41c4d1fdc56866d3"
+    },
+    {
+      "before": "__SF613_SOURCE_TREE__",
+      "after": "05155baf56c3e9a6e52c88d9387855f72815cf14"
+    }
+  ],
+  "exactSubstitutions": 2,
+  "deltaBytes": 39,
+  "deltaLF": 0,
+  "inverseLiteral": true,
+  "sourcePinsResolved": [
+    {
+      "path": "modules/sucafina/Sucafinav1/product/decisions/current-choice-preview.ts",
+      "sha": "1017609000bdbdb39fc0510b045dc6dfde371faf",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/product/integration/source-lifecycle.ts",
+      "sha": "b7de9404461591ce0162d496ec917a47fb72a479",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/runtime/local-store.ts",
+      "sha": "91413a24723c27cc5102368c3fe9a6090d9cdcea",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/planner-calculation-root.ts",
+      "sha": "244d46ee41e9ce288a7260938174a57161137bab",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/product/integration/source-inventory.ts",
+      "sha": "eac8e0b28e591b7cc50ef5cb7fb1ebe768526509",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/product/integration/source-projections.ts",
+      "sha": "ccc5ea87046144843e1751b1288e907974d24ca5",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/product/host-binding/acl-state-authorize.ts",
+      "sha": "f183dd1049ef205c38395bda99c83efa8eddc80a",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/product/integration/product-authority.ts",
+      "sha": "dc483ab92936e410f529bf5c5d2bd52fbc6ffffb",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/product/host-binding/state-provider.ts",
+      "sha": "6287eedc5387f5e7495963a12364bc31157a7789",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/runtime/contract.ts",
+      "sha": "b3bcbd8e9842ce3e8f966eb7e988474e3ba3f149",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/c08-snapshot-projection.test.ts",
+      "sha": "6bef21db9129db064b018f5f0bf632306e3a16ec",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/product/host-binding/captured-context-identity.ts",
+      "sha": "11661b32f4dc782558b39902c0f396145cbe8a4a",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/product/decisions/portfolio-selection.ts",
+      "sha": "44cff7d70fca11ca022f863d7811b9a2610186fd",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/cases-read-contract.test.ts",
+      "sha": "b6938565cb8b468a454178688ea88a4ec88da9fa",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/portfolio-selection-preferences-read.test.ts",
+      "sha": "68ae48f9a039180824f5471a1de27c0ca34be088",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/product/decisions/scenario-lookup.ts",
+      "sha": "c8dd1c26b46ea7c287db80d0ca5746205e45f1ef",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/scenario-lookup-selection.test.ts",
+      "sha": "1c4b73e4d170a358c0065bd674817f98edd6e86f",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/scenario-candidates-native-projection.test.ts",
+      "sha": "b62d93080073964d7adc993c3a5c02277abab38a",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/product/decisions/criterion-comparison.ts",
+      "sha": "0b03c45e7288985b99914c186522bf062f9e3595",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/portfolio-authority.ts",
+      "sha": "05f6f4fd963dd2746220a44ec8115ea4c0a40e1a",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/criterion-comparison-preferences-read.test.ts",
+      "sha": "1f4aeea29d8b730698c64f538b6015f5ef4b874b",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/portfolio-comparison-observation.ts",
+      "sha": "6c34520bf11aa42c0d42244a830bf00433894757",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/sensitivity-observation-fixture.ts",
+      "sha": "120f4169cec2e5e82a961399230476a83a5425b7",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/composition-test-deadline.ts",
+      "sha": "3eb140557b597156baf52578d8981d332e52aef3",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/portfolio-services.ts",
+      "sha": "ee6a5c7a9476ce1786d3532985571f7097becc35",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts",
+      "sha": "8441167f6857c6517db863f353cc9a158a153b7f",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/planner-record-proof-scope.ts",
+      "sha": "5d28257b3867825adee4fc09e10f996f6fcacbab",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/finance-pair-observation.ts",
+      "sha": "ae9f30104fab5f16413c6409f4b85f5b9cb4872c",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/business-services.ts",
+      "sha": "52b19af5ce623b92190df013351295e0a56305d7",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/portfolio-comparison-scope.ts",
+      "sha": "a36e7efc3709dc03ef30be2c923efeb698ecde7d",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/portfolio-criteria-invocation.test.ts",
+      "sha": "abcf80346b94fe2dd5fa727b3aba212b21dd4a1d",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/planner-record-proof-scope.test.ts",
+      "sha": "3fa4b1344593e40d830f1abb1d92e43cf90a56a1",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/planner-record-proof-wiring.test.ts",
+      "sha": "1ffa2d55d2fee0b1d02d0c4311b13e54030b3c77",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/planner-record-proof-admission.test.ts",
+      "sha": "175c580509bf0363f709eeb272ab8cf2213482ba",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "apps/cli/test/fixture/sucafina-planner-record-admission.test.ts",
+      "sha": "c6f206095a855f9e2a967c66764cc750ac451f60",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "apps/cli/test/fixture/sucafina-planner-record-wiring.test.ts",
+      "sha": "699c7ca4793d46ed5a90d880a6d8412ab19cd79d",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "apps/cli/test/sucafina-planner-scenario-work.test.ts",
+      "sha": "0dd289777e88e2a344bff30989bbe78322db4c9e",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "apps/cli/test/fixture/sucafina-planner-scenario-work.test.ts",
+      "sha": "b1f9ffd23c41ae9857b6cd79f538bb717a3abf11",
+      "mode": "100644",
+      "type": "blob"
+    }
+  ],
+  "sourceAbsences": [
+    {
+      "path": ".ci-run.json",
+      "present": false
+    },
+    {
+      "path": "apps/cli/test/sucafina-proof-verification.test.ts",
+      "present": false
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/runtime/preview-progress-e16-diagnostic.ts",
+      "present": false
+    },
+    {
+      "path": "apps/cli/test/fixture/sucafina-preview-route-e16-diagnostic.ts",
+      "present": false
+    }
+  ],
+  "staticPeer": {
+    "gitBlob": "15404bab9509d9d7dc713f8fb33767906b511d9c",
+    "bytes": 42689,
+    "sha256": "ff4007f409265bcb84366cf6b6f51649a04d366f3c79175ad758122d55773112",
+    "lf": 1169,
+    "endsWithLF": true
+  },
+  "focal": null,
+  "run": null
+}

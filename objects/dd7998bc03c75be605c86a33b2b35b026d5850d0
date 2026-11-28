@@ -1,0 +1,51 @@
+diff --git a/apps/cli/test/sucafina-proof-verification.test.ts b/apps/cli/test/sucafina-proof-verification.test.ts
+--- a/apps/cli/test/sucafina-proof-verification.test.ts
++++ b/apps/cli/test/sucafina-proof-verification.test.ts
+@@ -18,7 +18,7 @@
+ 
+ function requireHostedCandidate() {
+   if (!/^[a-f0-9]{40}$/.test(source) || !/^[a-f0-9]{40}$/.test(sourceTree))
+-    throw new Error("C22 R7 source and tree must be bound to reviewed Git objects before execution")
++    throw new Error("C23 composition source and tree must be bound to reviewed Git objects before execution")
+   if (process.env.CI !== "true" || process.env.RUNNER_OS !== "Linux" ||
+       process.env.GITHUB_REPOSITORY !== "gustavomhss/Orchestra-SF" ||
+       !/^\d+$/.test(process.env.GITHUB_RUN_ID ?? "") ||
+@@ -26,7 +26,7 @@
+     throw new Error("This verification requires its actual Linux GitHub Actions snapshot")
+   }
+   process.stdout.write(JSON.stringify({
+-    verification: "sf613-c22r7-comparison-criteria-observation-focal", source, sourceTree,
++    verification: "sf613-c23-native-comparison-invocation-focal", source, sourceTree,
+     snapshot: process.env.GITHUB_SHA, run: process.env.GITHUB_RUN_ID,
+     historicalCompositionBase,
+   }) + "\n")
+@@ -60,12 +60,12 @@
+   requireHostedCandidate()
+   expectSpawn(import.meta.path)
+   process.stdout.write(JSON.stringify({ criterionChecksManifest: {
+-    source, sourceTree, qualification: false, sourcePaths: 25, productDeltaPaths: 2, candidateDeltaPaths: 3,
+-    deltaBase: "29374ab6a0f38dd9ff8848a083c61ea35dcecdfb",
++    source, sourceTree, qualification: false, sourcePaths: 26, productDeltaPaths: 0, testDeltaPaths: 2, candidateDeltaPaths: 2,
++    deltaBase: "ad3a4a7527baf1e092e87b5478626b2f0a3be57c",
+     expectedGroups: 10, expectedCommands: 16, functionalProcessesLaunched: 6,
+     staticDeclarationSites: { casesContract: 7, projection: 5, portfolioSelection: 3, scenarioLookup: 1, nativeScenarioSelection: 1, criterionChecks: 5 },
+     expectedControlReports: 11, preservedC16Outcomes: 31, identityProjectionOracles: 9, nameFilter: null,
+-    mechanism: "canonical composition observes only a single-criterion validation batch after verifyBinding; zero or multiple criteria retain original work, and every validation, replay, write and readback remains",
++    mechanism: "one existing native positive case uses the same admitted call and recomposed portfolio for preparation, durable bind and read under withCase and withComparisonObservation; original 3+2 post-proof batches and later drift/revocation remain",
+     callbackIdentity: "private checks require one completed callback, original rules.evaluate receiver, unchanged hook/registry/evaluate/binding and true observer egress; no observer can supply checks",
+     assertions: "whole-file cases contract, C08 projection, Portfolio, scenario lookup, native scenario selection and comparison criterion observation controls; observed test and assertion totals require actual footers",
+     casesControlsMs: { cooperativePerTest: 12000, bunPerTest: 15000, declaredTests: 7, nominalSum: 105000, process: 120000, parent: 180000 },
+@@ -110,11 +110,12 @@
+     ["modules/sucafina/Sucafinav1/test/product/wp10/integration/scenario-candidates-native-projection.test.ts","b62d93080073964d7adc993c3a5c02277abab38a"],
+     ["modules/sucafina/Sucafinav1/product/decisions/criterion-comparison.ts","0b03c45e7288985b99914c186522bf062f9e3595"],
+     ["apps/cli/src/sucafina-product/portfolio-authority.ts","05f6f4fd963dd2746220a44ec8115ea4c0a40e1a"],
+-    ["modules/sucafina/Sucafinav1/test/product/wp10/integration/criterion-comparison-preferences-read.test.ts","b8f59389f0de1be542e36f375f1674c3bc75bd75"],
++    ["modules/sucafina/Sucafinav1/test/product/wp10/integration/criterion-comparison-preferences-read.test.ts","1f4aeea29d8b730698c64f538b6015f5ef4b874b"],
+     ["apps/cli/src/sucafina-product/portfolio-comparison-observation.ts","6c34520bf11aa42c0d42244a830bf00433894757"],
+     ["modules/sucafina/Sucafinav1/test/product/wp10/integration/sensitivity-observation-fixture.ts","120f4169cec2e5e82a961399230476a83a5425b7"],
+     ["modules/sucafina/Sucafinav1/test/product/wp10/integration/composition-test-deadline.ts","3eb140557b597156baf52578d8981d332e52aef3"],
+     ["apps/cli/src/sucafina-product/portfolio-services.ts","ee6a5c7a9476ce1786d3532985571f7097becc35"],
++    ["packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts","8441167f6857c6517db863f353cc9a158a153b7f"],
+   ] as const
+   const observed: { path: string; sha: string }[] = []
+   const gitBlob = (bytes: Uint8Array) => new Bun.CryptoHasher("sha1")

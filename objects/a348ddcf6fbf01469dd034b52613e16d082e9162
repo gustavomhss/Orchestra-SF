@@ -1,0 +1,759 @@
+{
+  "schema": "sf613-c23-root-static-and-actual-review-v1",
+  "status": "ACTUAL_SOURCE_AND_SNAPSHOT_REVIEWED_NO_EXECUTION",
+  "at": {
+    "current_time": "2026-11-28 17:15:48 UTC"
+  },
+  "base": {
+    "sha": "ad3a4a7527baf1e092e87b5478626b2f0a3be57c",
+    "tree": "11bf210f469be26630c39db586bcfcce87e0de1b",
+    "acceptedFocal": {
+      "gitBlob": "581e7295a9ef05c23e14e8536cfca4ed46122d99",
+      "bytes": 9245,
+      "sha256": "5dd7dbbf41580ba48c2791b59fac7938fbf3b6f5a4d19b634c28d1c8e66e3f55",
+      "lf": 306,
+      "endsWithLF": true
+    }
+  },
+  "source": {
+    "sha": "cc387c4b707f3b110a787634293d9ee93825fb58",
+    "tree": "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+    "parents": [
+      "ad3a4a7527baf1e092e87b5478626b2f0a3be57c"
+    ],
+    "audit": {
+      "before": "11bf210f469be26630c39db586bcfcce87e0de1b",
+      "after": "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+      "complete": true,
+      "pairs": [
+        {
+          "path": "",
+          "before": "11bf210f469be26630c39db586bcfcce87e0de1b",
+          "after": "570ca2fb9e2efe055016f8bd1002b63c8d81879f"
+        },
+        {
+          "path": "modules",
+          "before": "90066f09715917022f807ac6b12668da5eca4da7",
+          "after": "6e7085c7df8261236216137aab72e3865fddb8f7"
+        },
+        {
+          "path": "modules/sucafina",
+          "before": "a11acf8463349e7bc7a5f444f4350c573be063fc",
+          "after": "63dfd62b3572bd852da0725644b81d33d86f1557"
+        },
+        {
+          "path": "modules/sucafina/Sucafinav1",
+          "before": "0805f83447ea98bcc80a18d9f81784d92e0c3624",
+          "after": "5e4318e24662d7fd8c5732a89a0c7713b6588790"
+        },
+        {
+          "path": "modules/sucafina/Sucafinav1/test",
+          "before": "130fc5a26e75db326b9c8985b78aca93dab3b30e",
+          "after": "74b7aeed6eee8ee20eaa518d7c7daa5d22f692b7"
+        },
+        {
+          "path": "modules/sucafina/Sucafinav1/test/product",
+          "before": "4f03ee04ebae39738671542bf1ce42d95cae579b",
+          "after": "e10ed12776426a7ba9fd09e8b2804c01653beb0d"
+        },
+        {
+          "path": "modules/sucafina/Sucafinav1/test/product/wp10",
+          "before": "726929a87d63c7ca564f29b8266f6c782714b383",
+          "after": "77b1f3af703f65d2fdc012a61cf533da23ff66fa"
+        },
+        {
+          "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration",
+          "before": "915ddd048fd3506131c8160ad361284c4ed60d49",
+          "after": "ce942e1b3e7276b99a810a7ee532eadc64a15615"
+        },
+        {
+          "path": "packages",
+          "before": "a2ae53c79ee905fafd5fae0a4116f3ff2570d6e5",
+          "after": "27f0fc35b1a57a104821af60ef7e90d214baaece"
+        },
+        {
+          "path": "packages/app-shell",
+          "before": "8d29eb009c7e2d6ddfa3f46b9597b0a4f2b741d8",
+          "after": "483fe951deb58412d66e99adb1cafbbb52fcfb83"
+        },
+        {
+          "path": "packages/app-shell/e2e",
+          "before": "54fec8ad1f271d7ef2aacc7f0b2f07b4fcfa3b4f",
+          "after": "187cc8639c38bcbf30290d36fbfe63af1027bba9"
+        },
+        {
+          "path": "packages/app-shell/e2e/sucafina",
+          "before": "70a27499a675203fefe9733f4c8de6be66d27b8b",
+          "after": "1f9e04ea836abeca37b69744da2d2d2f6d3153bf"
+        }
+      ],
+      "literalSiblings": 259,
+      "changes": [
+        {
+          "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/criterion-comparison-preferences-read.test.ts",
+          "kind": "M",
+          "before": {
+            "path": "criterion-comparison-preferences-read.test.ts",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "b8f59389f0de1be542e36f375f1674c3bc75bd75",
+            "size": 44338,
+            "url": "https://api.github.com/repos/gustavomhss/Orchestra-SF/git/blobs/b8f59389f0de1be542e36f375f1674c3bc75bd75"
+          },
+          "after": {
+            "path": "criterion-comparison-preferences-read.test.ts",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "1f4aeea29d8b730698c64f538b6015f5ef4b874b",
+            "size": 45786,
+            "url": "https://api.github.com/repos/gustavomhss/Orchestra-SF/git/blobs/1f4aeea29d8b730698c64f538b6015f5ef4b874b"
+          }
+        },
+        {
+          "path": "packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts",
+          "kind": "M",
+          "before": {
+            "path": "design-wave-five-analytics.spec.ts",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "f8a62baf167a1a4374122552a770f1ec49f56313",
+            "size": 56661,
+            "url": "https://api.github.com/repos/gustavomhss/Orchestra-SF/git/blobs/f8a62baf167a1a4374122552a770f1ec49f56313"
+          },
+          "after": {
+            "path": "design-wave-five-analytics.spec.ts",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "8441167f6857c6517db863f353cc9a158a153b7f",
+            "size": 56668,
+            "url": "https://api.github.com/repos/gustavomhss/Orchestra-SF/git/blobs/8441167f6857c6517db863f353cc9a158a153b7f"
+          }
+        }
+      ]
+    },
+    "pins": [
+      {
+        "path": "modules/sucafina/Sucafinav1/product/decisions/current-choice-preview.ts",
+        "gitBlob": "1017609000bdbdb39fc0510b045dc6dfde371faf",
+        "bytes": 46151,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "6e7085c7df8261236216137aab72e3865fddb8f7",
+          "63dfd62b3572bd852da0725644b81d33d86f1557",
+          "5e4318e24662d7fd8c5732a89a0c7713b6588790",
+          "7d86f06c33ec5f6593ce1cc5576275ceaff35081",
+          "6aaf9dee08f834e073fd6bac561907e1afd09500"
+        ]
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/integration/source-lifecycle.ts",
+        "gitBlob": "b7de9404461591ce0162d496ec917a47fb72a479",
+        "bytes": 60735,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "6e7085c7df8261236216137aab72e3865fddb8f7",
+          "63dfd62b3572bd852da0725644b81d33d86f1557",
+          "5e4318e24662d7fd8c5732a89a0c7713b6588790",
+          "7d86f06c33ec5f6593ce1cc5576275ceaff35081",
+          "506745814fb405edafbce4a275357f2dc38ca6a3"
+        ]
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/runtime/local-store.ts",
+        "gitBlob": "91413a24723c27cc5102368c3fe9a6090d9cdcea",
+        "bytes": 96632,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "6e7085c7df8261236216137aab72e3865fddb8f7",
+          "63dfd62b3572bd852da0725644b81d33d86f1557",
+          "5e4318e24662d7fd8c5732a89a0c7713b6588790",
+          "5c569c9ea017eb57cebe851ec394fcd20e744f8c"
+        ]
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/planner-calculation-root.ts",
+        "gitBlob": "244d46ee41e9ce288a7260938174a57161137bab",
+        "bytes": 12451,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "ecbf5f1e85c082df34ba1bb038df76e576e5e0fd",
+          "ee2ec5fa020c387b2f86c7aa700c6dc245b2d9d3",
+          "130517c5b994519deec6c3a0a0c05c1ddcfc8b8d",
+          "4715fd898c7d127c6799beef3435452af9848667"
+        ]
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/integration/source-inventory.ts",
+        "gitBlob": "eac8e0b28e591b7cc50ef5cb7fb1ebe768526509",
+        "bytes": 4667,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "6e7085c7df8261236216137aab72e3865fddb8f7",
+          "63dfd62b3572bd852da0725644b81d33d86f1557",
+          "5e4318e24662d7fd8c5732a89a0c7713b6588790",
+          "7d86f06c33ec5f6593ce1cc5576275ceaff35081",
+          "506745814fb405edafbce4a275357f2dc38ca6a3"
+        ]
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/integration/source-projections.ts",
+        "gitBlob": "ccc5ea87046144843e1751b1288e907974d24ca5",
+        "bytes": 20985,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "6e7085c7df8261236216137aab72e3865fddb8f7",
+          "63dfd62b3572bd852da0725644b81d33d86f1557",
+          "5e4318e24662d7fd8c5732a89a0c7713b6588790",
+          "7d86f06c33ec5f6593ce1cc5576275ceaff35081",
+          "506745814fb405edafbce4a275357f2dc38ca6a3"
+        ]
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/host-binding/acl-state-authorize.ts",
+        "gitBlob": "f183dd1049ef205c38395bda99c83efa8eddc80a",
+        "bytes": 2037,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "6e7085c7df8261236216137aab72e3865fddb8f7",
+          "63dfd62b3572bd852da0725644b81d33d86f1557",
+          "5e4318e24662d7fd8c5732a89a0c7713b6588790",
+          "7d86f06c33ec5f6593ce1cc5576275ceaff35081",
+          "a1e384b50f2c2d77902b743ae74284dcbf504331"
+        ]
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/integration/product-authority.ts",
+        "gitBlob": "dc483ab92936e410f529bf5c5d2bd52fbc6ffffb",
+        "bytes": 32461,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "6e7085c7df8261236216137aab72e3865fddb8f7",
+          "63dfd62b3572bd852da0725644b81d33d86f1557",
+          "5e4318e24662d7fd8c5732a89a0c7713b6588790",
+          "7d86f06c33ec5f6593ce1cc5576275ceaff35081",
+          "506745814fb405edafbce4a275357f2dc38ca6a3"
+        ]
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/host-binding/state-provider.ts",
+        "gitBlob": "6287eedc5387f5e7495963a12364bc31157a7789",
+        "bytes": 67954,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "6e7085c7df8261236216137aab72e3865fddb8f7",
+          "63dfd62b3572bd852da0725644b81d33d86f1557",
+          "5e4318e24662d7fd8c5732a89a0c7713b6588790",
+          "7d86f06c33ec5f6593ce1cc5576275ceaff35081",
+          "a1e384b50f2c2d77902b743ae74284dcbf504331"
+        ]
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/runtime/contract.ts",
+        "gitBlob": "b3bcbd8e9842ce3e8f966eb7e988474e3ba3f149",
+        "bytes": 8993,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "6e7085c7df8261236216137aab72e3865fddb8f7",
+          "63dfd62b3572bd852da0725644b81d33d86f1557",
+          "5e4318e24662d7fd8c5732a89a0c7713b6588790",
+          "5c569c9ea017eb57cebe851ec394fcd20e744f8c"
+        ]
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/c08-snapshot-projection.test.ts",
+        "gitBlob": "6bef21db9129db064b018f5f0bf632306e3a16ec",
+        "bytes": 87176,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "6e7085c7df8261236216137aab72e3865fddb8f7",
+          "63dfd62b3572bd852da0725644b81d33d86f1557",
+          "5e4318e24662d7fd8c5732a89a0c7713b6588790",
+          "74b7aeed6eee8ee20eaa518d7c7daa5d22f692b7",
+          "e10ed12776426a7ba9fd09e8b2804c01653beb0d",
+          "77b1f3af703f65d2fdc012a61cf533da23ff66fa",
+          "ce942e1b3e7276b99a810a7ee532eadc64a15615"
+        ]
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/host-binding/captured-context-identity.ts",
+        "gitBlob": "11661b32f4dc782558b39902c0f396145cbe8a4a",
+        "bytes": 8386,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "6e7085c7df8261236216137aab72e3865fddb8f7",
+          "63dfd62b3572bd852da0725644b81d33d86f1557",
+          "5e4318e24662d7fd8c5732a89a0c7713b6588790",
+          "7d86f06c33ec5f6593ce1cc5576275ceaff35081",
+          "a1e384b50f2c2d77902b743ae74284dcbf504331"
+        ]
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/decisions/portfolio-selection.ts",
+        "gitBlob": "44cff7d70fca11ca022f863d7811b9a2610186fd",
+        "bytes": 14108,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "6e7085c7df8261236216137aab72e3865fddb8f7",
+          "63dfd62b3572bd852da0725644b81d33d86f1557",
+          "5e4318e24662d7fd8c5732a89a0c7713b6588790",
+          "7d86f06c33ec5f6593ce1cc5576275ceaff35081",
+          "6aaf9dee08f834e073fd6bac561907e1afd09500"
+        ]
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/cases-read-contract.test.ts",
+        "gitBlob": "b6938565cb8b468a454178688ea88a4ec88da9fa",
+        "bytes": 42278,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "6e7085c7df8261236216137aab72e3865fddb8f7",
+          "63dfd62b3572bd852da0725644b81d33d86f1557",
+          "5e4318e24662d7fd8c5732a89a0c7713b6588790",
+          "74b7aeed6eee8ee20eaa518d7c7daa5d22f692b7",
+          "e10ed12776426a7ba9fd09e8b2804c01653beb0d",
+          "77b1f3af703f65d2fdc012a61cf533da23ff66fa",
+          "ce942e1b3e7276b99a810a7ee532eadc64a15615"
+        ]
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/portfolio-selection-preferences-read.test.ts",
+        "gitBlob": "68ae48f9a039180824f5471a1de27c0ca34be088",
+        "bytes": 34160,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "6e7085c7df8261236216137aab72e3865fddb8f7",
+          "63dfd62b3572bd852da0725644b81d33d86f1557",
+          "5e4318e24662d7fd8c5732a89a0c7713b6588790",
+          "74b7aeed6eee8ee20eaa518d7c7daa5d22f692b7",
+          "e10ed12776426a7ba9fd09e8b2804c01653beb0d",
+          "77b1f3af703f65d2fdc012a61cf533da23ff66fa",
+          "ce942e1b3e7276b99a810a7ee532eadc64a15615"
+        ]
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/decisions/scenario-lookup.ts",
+        "gitBlob": "c8dd1c26b46ea7c287db80d0ca5746205e45f1ef",
+        "bytes": 3614,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "6e7085c7df8261236216137aab72e3865fddb8f7",
+          "63dfd62b3572bd852da0725644b81d33d86f1557",
+          "5e4318e24662d7fd8c5732a89a0c7713b6588790",
+          "7d86f06c33ec5f6593ce1cc5576275ceaff35081",
+          "6aaf9dee08f834e073fd6bac561907e1afd09500"
+        ]
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/scenario-lookup-selection.test.ts",
+        "gitBlob": "1c4b73e4d170a358c0065bd674817f98edd6e86f",
+        "bytes": 16889,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "6e7085c7df8261236216137aab72e3865fddb8f7",
+          "63dfd62b3572bd852da0725644b81d33d86f1557",
+          "5e4318e24662d7fd8c5732a89a0c7713b6588790",
+          "74b7aeed6eee8ee20eaa518d7c7daa5d22f692b7",
+          "e10ed12776426a7ba9fd09e8b2804c01653beb0d",
+          "77b1f3af703f65d2fdc012a61cf533da23ff66fa",
+          "ce942e1b3e7276b99a810a7ee532eadc64a15615"
+        ]
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/scenario-candidates-native-projection.test.ts",
+        "gitBlob": "b62d93080073964d7adc993c3a5c02277abab38a",
+        "bytes": 27916,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "6e7085c7df8261236216137aab72e3865fddb8f7",
+          "63dfd62b3572bd852da0725644b81d33d86f1557",
+          "5e4318e24662d7fd8c5732a89a0c7713b6588790",
+          "74b7aeed6eee8ee20eaa518d7c7daa5d22f692b7",
+          "e10ed12776426a7ba9fd09e8b2804c01653beb0d",
+          "77b1f3af703f65d2fdc012a61cf533da23ff66fa",
+          "ce942e1b3e7276b99a810a7ee532eadc64a15615"
+        ]
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/decisions/criterion-comparison.ts",
+        "gitBlob": "0b03c45e7288985b99914c186522bf062f9e3595",
+        "bytes": 15053,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "6e7085c7df8261236216137aab72e3865fddb8f7",
+          "63dfd62b3572bd852da0725644b81d33d86f1557",
+          "5e4318e24662d7fd8c5732a89a0c7713b6588790",
+          "7d86f06c33ec5f6593ce1cc5576275ceaff35081",
+          "6aaf9dee08f834e073fd6bac561907e1afd09500"
+        ]
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-authority.ts",
+        "gitBlob": "05f6f4fd963dd2746220a44ec8115ea4c0a40e1a",
+        "bytes": 15111,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "ecbf5f1e85c082df34ba1bb038df76e576e5e0fd",
+          "ee2ec5fa020c387b2f86c7aa700c6dc245b2d9d3",
+          "130517c5b994519deec6c3a0a0c05c1ddcfc8b8d",
+          "4715fd898c7d127c6799beef3435452af9848667"
+        ]
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/criterion-comparison-preferences-read.test.ts",
+        "gitBlob": "1f4aeea29d8b730698c64f538b6015f5ef4b874b",
+        "bytes": 45786,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "6e7085c7df8261236216137aab72e3865fddb8f7",
+          "63dfd62b3572bd852da0725644b81d33d86f1557",
+          "5e4318e24662d7fd8c5732a89a0c7713b6588790",
+          "74b7aeed6eee8ee20eaa518d7c7daa5d22f692b7",
+          "e10ed12776426a7ba9fd09e8b2804c01653beb0d",
+          "77b1f3af703f65d2fdc012a61cf533da23ff66fa",
+          "ce942e1b3e7276b99a810a7ee532eadc64a15615"
+        ]
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-comparison-observation.ts",
+        "gitBlob": "6c34520bf11aa42c0d42244a830bf00433894757",
+        "bytes": 7129,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "ecbf5f1e85c082df34ba1bb038df76e576e5e0fd",
+          "ee2ec5fa020c387b2f86c7aa700c6dc245b2d9d3",
+          "130517c5b994519deec6c3a0a0c05c1ddcfc8b8d",
+          "4715fd898c7d127c6799beef3435452af9848667"
+        ]
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/sensitivity-observation-fixture.ts",
+        "gitBlob": "120f4169cec2e5e82a961399230476a83a5425b7",
+        "bytes": 11755,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "6e7085c7df8261236216137aab72e3865fddb8f7",
+          "63dfd62b3572bd852da0725644b81d33d86f1557",
+          "5e4318e24662d7fd8c5732a89a0c7713b6588790",
+          "74b7aeed6eee8ee20eaa518d7c7daa5d22f692b7",
+          "e10ed12776426a7ba9fd09e8b2804c01653beb0d",
+          "77b1f3af703f65d2fdc012a61cf533da23ff66fa",
+          "ce942e1b3e7276b99a810a7ee532eadc64a15615"
+        ]
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/composition-test-deadline.ts",
+        "gitBlob": "3eb140557b597156baf52578d8981d332e52aef3",
+        "bytes": 2313,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "6e7085c7df8261236216137aab72e3865fddb8f7",
+          "63dfd62b3572bd852da0725644b81d33d86f1557",
+          "5e4318e24662d7fd8c5732a89a0c7713b6588790",
+          "74b7aeed6eee8ee20eaa518d7c7daa5d22f692b7",
+          "e10ed12776426a7ba9fd09e8b2804c01653beb0d",
+          "77b1f3af703f65d2fdc012a61cf533da23ff66fa",
+          "ce942e1b3e7276b99a810a7ee532eadc64a15615"
+        ]
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-services.ts",
+        "gitBlob": "ee6a5c7a9476ce1786d3532985571f7097becc35",
+        "bytes": 13137,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "ecbf5f1e85c082df34ba1bb038df76e576e5e0fd",
+          "ee2ec5fa020c387b2f86c7aa700c6dc245b2d9d3",
+          "130517c5b994519deec6c3a0a0c05c1ddcfc8b8d",
+          "4715fd898c7d127c6799beef3435452af9848667"
+        ]
+      },
+      {
+        "path": "packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts",
+        "gitBlob": "8441167f6857c6517db863f353cc9a158a153b7f",
+        "bytes": 56668,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "27f0fc35b1a57a104821af60ef7e90d214baaece",
+          "483fe951deb58412d66e99adb1cafbbb52fcfb83",
+          "187cc8639c38bcbf30290d36fbfe63af1027bba9",
+          "1f9e04ea836abeca37b69744da2d2d2f6d3153bf"
+        ]
+      }
+    ],
+    "absences": [
+      {
+        "path": ".ci-run.json",
+        "present": false,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f"
+        ]
+      },
+      {
+        "path": "apps/cli/test/sucafina-proof-verification.test.ts",
+        "present": false,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "ecbf5f1e85c082df34ba1bb038df76e576e5e0fd",
+          "ee2ec5fa020c387b2f86c7aa700c6dc245b2d9d3",
+          "29adf3d3ce3e264321f60112c1d354313c5fa7a9"
+        ]
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/runtime/preview-progress-e16-diagnostic.ts",
+        "present": false,
+        "trees": [
+          "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "6e7085c7df8261236216137aab72e3865fddb8f7",
+          "63dfd62b3572bd852da0725644b81d33d86f1557",
+          "5e4318e24662d7fd8c5732a89a0c7713b6588790",
+          "5c569c9ea017eb57cebe851ec394fcd20e744f8c"
+        ]
+      }
+    ]
+  },
+  "snapshot": {
+    "sha": "0a2e1322f33ebaa0c3e06eb5a826298776164902",
+    "tree": "547b27f7cceeb18f3d78b64e9d6ec0d3e93c1a78",
+    "parents": [
+      "cc387c4b707f3b110a787634293d9ee93825fb58"
+    ],
+    "audit": {
+      "before": "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+      "after": "547b27f7cceeb18f3d78b64e9d6ec0d3e93c1a78",
+      "complete": true,
+      "pairs": [
+        {
+          "path": "",
+          "before": "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "after": "547b27f7cceeb18f3d78b64e9d6ec0d3e93c1a78"
+        },
+        {
+          "path": "apps",
+          "before": "ecbf5f1e85c082df34ba1bb038df76e576e5e0fd",
+          "after": "286cc98bc6b411a788647e9242b33c04063c4642"
+        },
+        {
+          "path": "apps/cli",
+          "before": "ee2ec5fa020c387b2f86c7aa700c6dc245b2d9d3",
+          "after": "cae568970a956c66ee918717733d46fc87c78a13"
+        },
+        {
+          "path": "apps/cli/test",
+          "before": "29adf3d3ce3e264321f60112c1d354313c5fa7a9",
+          "after": "3fc6d6dd8def6ac4692c14f19274a2b9de33fa6b"
+        }
+      ],
+      "literalSiblings": 124,
+      "changes": [
+        {
+          "path": ".ci-run.json",
+          "kind": "A",
+          "before": null,
+          "after": {
+            "path": ".ci-run.json",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "4a7b64a8392138f1b79d386557e48ac4453617f5",
+            "size": 247,
+            "url": "https://api.github.com/repos/gustavomhss/Orchestra-SF/git/blobs/4a7b64a8392138f1b79d386557e48ac4453617f5"
+          }
+        },
+        {
+          "path": "apps/cli/test/sucafina-proof-verification.test.ts",
+          "kind": "A",
+          "before": null,
+          "after": {
+            "path": "sucafina-proof-verification.test.ts",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "db12366a58622fbba3c762c2f14f61f35dd1418e",
+            "size": 15816,
+            "url": "https://api.github.com/repos/gustavomhss/Orchestra-SF/git/blobs/db12366a58622fbba3c762c2f14f61f35dd1418e"
+          }
+        }
+      ]
+    },
+    "adds": [
+      {
+        "path": ".ci-run.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4a7b64a8392138f1b79d386557e48ac4453617f5"
+      },
+      {
+        "path": "apps/cli/test/sucafina-proof-verification.test.ts",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "db12366a58622fbba3c762c2f14f61f35dd1418e"
+      }
+    ]
+  },
+  "inputs": {
+    "nativeTest": {
+      "gitBlob": "1f4aeea29d8b730698c64f538b6015f5ef4b874b",
+      "bytes": 45786,
+      "sha256": "97b4a03da56bef8229b291f8311de73ca5ff9cd744bc4ee6a6e1879c42c73960",
+      "lf": 785,
+      "endsWithLF": true
+    },
+    "nativePatch": {
+      "gitBlob": "f685f1803f2bb5c3d43e50bf24c0e2b017c9d363",
+      "bytes": 3718,
+      "sha256": "c498ce680ae44646f24c708c2f64de9dad6e8d1c82d1664fe2e61b9d2539b088",
+      "lf": 53,
+      "endsWithLF": true
+    },
+    "nativeSupport": {
+      "gitBlob": "ed358a326a798015623756266826fd4165774193",
+      "bytes": 9511,
+      "sha256": "780c354e00ff7bc50af42ec1a8dd05243b63d22c33979bfe239bc924fe113225",
+      "lf": 155,
+      "endsWithLF": true
+    },
+    "biSpec": {
+      "gitBlob": "8441167f6857c6517db863f353cc9a158a153b7f",
+      "bytes": 56668,
+      "sha256": "236021a67bfbb6031e0f8919994c8f2b558f31234737b453d17fab95e42f5c19",
+      "lf": 815,
+      "endsWithLF": true
+    },
+    "biPatch": {
+      "gitBlob": "376e55175e759b9566c48262816d34afcf65c61b",
+      "bytes": 1083,
+      "sha256": "fbc451a27c372157cf4f0e322f76e2a85ab60738fb79c0ee6374fccbd5528abf",
+      "lf": 14,
+      "endsWithLF": true
+    },
+    "biSupport": {
+      "gitBlob": "1c69b285d7d59ff19e1e638dfb8fe519c0cf68f5",
+      "bytes": 4641,
+      "sha256": "733918eb4af1c132e903013050df1ea318e69a298d682d563a0f8460d9068386",
+      "lf": 131,
+      "endsWithLF": true
+    },
+    "biIndependentReview": {
+      "gitBlob": "8d08f0dfb09276983d52c8ee5c45b936bcc993a8",
+      "bytes": 5885,
+      "sha256": "9405e344a75f0c07b8679f4e9937168b50519e83554e7e5b4d99385dba96bb0c",
+      "lf": 172,
+      "endsWithLF": true
+    },
+    "jointStaticIndependentReview": {
+      "gitBlob": "f0fa878be176501151ec19ba61601982e071c9a4",
+      "bytes": 13227,
+      "sha256": "ff7116513e951324c42c70f8a2a3ca2c63b7ea6a01357847bf888c851641ecb7",
+      "lf": 403,
+      "endsWithLF": true
+    },
+    "combinedSourcePatch": {
+      "gitBlob": "b90c0ddc475a211b6eda61961786abfe5c364b61",
+      "bytes": 4801,
+      "sha256": "a5348763e90ff995084f4ca8da5103acddefbfbb56c968632a04b26cc8c65f2b",
+      "lf": 67,
+      "endsWithLF": true
+    },
+    "baseTemplate": {
+      "gitBlob": "2705049e8e729678e24054ac2dacf4c844e8ba71",
+      "bytes": 15595,
+      "sha256": "966d79719108ce39feb1c72657bf8664ab61acd01b48b90b9c7fbfcb8a79193d",
+      "lf": 220,
+      "endsWithLF": true
+    },
+    "template": {
+      "gitBlob": "4b47bbb5f7376ea8418ecf901a0e5df2cc8ba00f",
+      "bytes": 15777,
+      "sha256": "47f040faf95f409fe4dd248585d31d2e428bbc0f791adb4bd00851bf90e02a24",
+      "lf": 221,
+      "endsWithLF": true
+    },
+    "templatePatch": {
+      "gitBlob": "dd7998bc03c75be605c86a33b2b35b026d5850d0",
+      "bytes": 4613,
+      "sha256": "6a42887bb7957cfa1c3f458183a1b2895fc407f3f1455f2fba69387c36ed5c21",
+      "lf": 51,
+      "endsWithLF": true
+    },
+    "templateDerivation": {
+      "gitBlob": "e1fbf92697baa00fb0307d5a8ce9be8e4e8e06c3",
+      "bytes": 5387,
+      "sha256": "476910fc6e825f585de4f54962119083990341a5406aca5faf0913c4ad008593",
+      "lf": 139,
+      "endsWithLF": true
+    },
+    "boundDriver": {
+      "gitBlob": "db12366a58622fbba3c762c2f14f61f35dd1418e",
+      "bytes": 15816,
+      "sha256": "4376e7b788ea61d5e01315827aef58070de9c246d84b7e34520c308b3e01319e",
+      "lf": 221,
+      "endsWithLF": true
+    },
+    "focalRequest": {
+      "gitBlob": "4a7b64a8392138f1b79d386557e48ac4453617f5",
+      "bytes": 247,
+      "sha256": "3f2761dfb252f9fda15d8ad90ae5da717885ed63c70c8fce9f4a79f5775ecb6e",
+      "lf": 0,
+      "endsWithLF": false
+    }
+  },
+  "staticFindings": [],
+  "verified": {
+    "sourcePathsExactly2M": true,
+    "sourceProductFilesLiteralToR7": true,
+    "source12TreePairs259LiteralSiblings": true,
+    "snapshotExactly2A4TreePairs124LiteralSiblings": true,
+    "sourcePins26": true,
+    "nativePatchForwardInverseLiteral": true,
+    "biPatchForwardInverseLiteral": true,
+    "nativeSameAdmittedValidatedContext": true,
+    "nativeSameRecomposedPortfolio": true,
+    "existingPreparationCompareOnceInsideOuterScope": true,
+    "nativeThreePlusTwoProofsAndPhysicalBatchesRetained": true,
+    "negativeMethodDriftAndRevocationRemainOutsidePositiveScope": true,
+    "cleanupAndRestorationUnchanged": true,
+    "logicalScopeDoesNotEncloseAPhysicalReadOnlyWrite": true,
+    "nativeDeclarations5ExpectSites125Reports3": true,
+    "nativeOriginal50sCooperative60sBunTrue": true,
+    "wholeFile450sProcess510sParentUnchanged": true,
+    "biSelectionAwaitingVisibleAndSingleSelection": true,
+    "biOriginalObserverWaiterClickAndTailLiteral": true,
+    "biNoRetryRefetchOrFailedRequestSuppression": true,
+    "driver6AnchorsForwardInverseLiteral": true,
+    "driverG2ThroughG10Literal": true,
+    "bindingExactly2TokensInverseLiteral": true,
+    "focalNoNewNameFilter": true,
+    "diagnosticE16OverlayAbsentFromSource": true
+  },
+  "budgets": {
+    "functionalProcesses": 6,
+    "staticFunctionalDeclarations": 22,
+    "outerGroups": 10,
+    "commands": 16,
+    "stdoutPerCommandMaxBytes": 1048576,
+    "stderrPerCommandMaxBytes": 1048576,
+    "sourcePins": 26,
+    "expectedControlReports": 11,
+    "originalTimeoutsUnchanged": true,
+    "noFitGuarantee": true
+  },
+  "limits": {
+    "execution": null,
+    "runtimeTypecheckPending": true,
+    "unmodifiedProductNoPerformanceClaim": true,
+    "biPrerequisiteFixedButAbortCauseNotEstablished": true,
+    "noAnalyticsOrInstalledQualification": true,
+    "newAreasAccepted": 0,
+    "finalCandidate": null,
+    "tar": null,
+    "productionAuthorized": false
+  },
+  "originalReceptionProtocol": {
+    "futureRunOnly": true,
+    "requiresBothJobsTerminal": true,
+    "rootOnlyOneGetEachMainAndCleanup": true,
+    "zipAllowed": false,
+    "preserveEveryDecodedByte": true,
+    "closeBeforeInterpretation": true,
+    "independentReceiversUseActualGitCopiesOnly": true,
+    "allEarlierOriginalsRemainClosed": true
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "schema": "sf613-c24-focal-execution-authority-v1",
+  "status": "ONE_FINITE_FOCAL_ACTIVATION_AUTHORIZED",
+  "at": {
+    "current_time": "2026-11-28 18:26:41 UTC"
+  },
+  "mandate": "User authorizes Orchestra-SF completion through reviewed integration into dev; no production cutover without explicit user approval.",
+  "source": {
+    "sha": "ff1dc37ddd004ee35b53170c41c4d1fdc56866d3",
+    "tree": "05155baf56c3e9a6e52c88d9387855f72815cf14"
+  },
+  "snapshot": {
+    "sha": "d31ede7e5f5be540f1d59342462f0abec1a76c15",
+    "tree": "e76f9307e46dd033efb0b5c26c025113fffa724e",
+    "soleParent": "ff1dc37ddd004ee35b53170c41c4d1fdc56866d3"
+  },
+  "branch": "ci-run-sf613c24",
+  "review": {
+    "sourceManifest": {
+      "gitBlob": "c699b3f8b42dfda8d970316d1464a7fcf0036140",
+      "bytes": 13293,
+      "sha256": "bbac9500b7ced9cd47fd3f5ee19fcc5621304e2a50262ca7fc78271841e3a5b1",
+      "lf": 300,
+      "endsWithLF": true
+    },
+    "sourceBounds": {
+      "gitBlob": "07af94a4186e611c3cb588c345dc1828e73f202f",
+      "bytes": 14885,
+      "sha256": "99bba6e394a9d0dbdc9ccae6f78ae65f1431345c69034e04c3c20af8b422a6aa",
+      "lf": 241,
+      "endsWithLF": true
+    },
+    "rootStatic": {
+      "gitBlob": "2fded1e00b34c475180b579bce9b1b07db1ced14",
+      "bytes": 11409,
+      "sha256": "327f6ab55d87f89a13fa4903eb74bcfcc9c7a5bc931f5a172939a561cec8b91f",
+      "lf": 322,
+      "endsWithLF": true
+    },
+    "staticPeer": {
+      "gitBlob": "15404bab9509d9d7dc713f8fb33767906b511d9c",
+      "bytes": 42689,
+      "sha256": "ff4007f409265bcb84366cf6b6f51649a04d366f3c79175ad758122d55773112",
+      "lf": 1169,
+      "endsWithLF": true
+    },
+    "rootActual": {
+      "gitBlob": "554cea24cb5f96b1b2bd9c28f3def3ca2f294a46",
+      "bytes": 19130,
+      "sha256": "6f7e709d0724579d611c4d88c3dc15ebdc1abe5518bdfec369c63a30f9d242ed",
+      "lf": 539,
+      "endsWithLF": true
+    },
+    "actualPeer": {
+      "gitBlob": "c78fce4e5baaaa2738834268a08e5d9ad2601e73",
+      "bytes": 12490,
+      "sha256": "8adc8eb4bd4876d9bf496e62473ac3a235987a0a4103bc9245c7f083ce1ec41b",
+      "lf": 386,
+      "endsWithLF": true
+    }
+  },
+  "binding": {
+    "gitBlob": "a4d8cfdd9156e9feeb7d398932bb7910b1a0a4bc",
+    "bytes": 9645,
+    "sha256": "38dde823359babf76577f765f84e3dfbce56d66ffa08ec54fe7d4d79b9b95037",
+    "lf": 297,
+    "endsWithLF": true
+  },
+  "request": {
+    "gitBlob": "4a7b64a8392138f1b79d386557e48ac4453617f5",
+    "bytes": 247,
+    "sha256": "3f2761dfb252f9fda15d8ad90ae5da717885ed63c70c8fce9f4a79f5775ecb6e",
+    "lf": 0,
+    "endsWithLF": false
+  },
+  "driver": {
+    "gitBlob": "aacbfa5fb386b39b27793f21fe622f82931328ed",
+    "bytes": 19434,
+    "sha256": "a4475c31ec180e2dced60812d1b027a437c82474983912a15ffdac1b6a3906b2",
+    "lf": 262,
+    "endsWithLF": true
+  },
+  "carrier": {
+    "gitBlob": "f8c5390f3569532840d642e51f8dde68bfb18a7d",
+    "bytes": 23170,
+    "sha256": "d4846b2944f6e80f8d917d74abd10586253a670ee42345cffeee10b45b4f1a1f",
+    "lf": 308,
+    "endsWithLF": true
+  },
+  "preflight": {
+    "at": {
+      "current_time": "2026-11-28 18:26:19 UTC"
+    },
+    "protectedRefs": [
+      {
+        "ref": "dev",
+        "sha": "c0bc0f22a4f2f5a2bdfa64407cd35769fd877886"
+      },
+      {
+        "ref": "sf-design-next",
+        "sha": "0a1247db9a16f9eead04788a76d25723672c7e6a"
+      },
+      {
+        "ref": "sf613-astra-finish",
+        "sha": "aec3efcb92698ffb55ef2af6dddcb2951950c0c2"
+      },
+      {
+        "ref": "sf613-ledger",
+        "sha": "b6278bcd02c544a5583d978a8b48583798bf6ebe"
+      },
+      {
+        "ref": "sf613-evidence",
+        "sha": "29c83ae5f7824cb67c98222219fd2291b0f91394"
+      }
+    ],
+    "exactBranchAbsent": true,
+    "sourceRuns": 0,
+    "snapshotRuns": 0,
+    "branchRuns": 0
+  },
+  "selection": {
+    "groups": 13,
+    "commands": 19,
+    "truncationFields": 38,
+    "workingPins": 38,
+    "functionalProcesses": 9,
+    "declaredParentCases": 37,
+    "knownIsolatedChildren": 7,
+    "expectedControlReports": 18,
+    "noNameFilter": true,
+    "exactLinuxSnapshotOnly": true
+  },
+  "budgets": {
+    "commandCapsMs": 3450000,
+    "parentCapsMs": 4290000,
+    "jobMinutes": 45,
+    "aggregateCapsFitJob": false,
+    "individualCapsRetained": true,
+    "newControl": {
+      "childCooperativeMs": 105000,
+      "childBunMs": 120000,
+      "childProcessMs": 135000,
+      "parentBunMs": 150000,
+      "childStdoutBytes": 1048576,
+      "childStderrBytes": 1048576,
+      "killSignal": "SIGTERM",
+      "forceKillAfterMs": 1000,
+      "proposedFocalProcessMs": 180000,
+      "proposedFocalParentMs": 240000,
+      "note": "Nested configured limits, not an empirical duration or a guarantee of fitting the global campaign."
+    },
+    "overflowFailsClosed": true,
+    "aggregateCapsNotDurationEstimate": true
+  },
+  "admission": {
+    "activateBy": "One create_branch at exact snapshot SHA",
+    "maximumActivations": 1,
+    "maximumAttempts": 1,
+    "rerun": false,
+    "retry": false,
+    "automaticAnalytics": false,
+    "productIntegration": false,
+    "production": false
+  },
+  "reception": {
+    "waitForMainAndCleanupTerminal": true,
+    "verifyActualHeadRunAndAttempt": true,
+    "metadataBeforeOriginals": true,
+    "maximumMainOriginalGets": 1,
+    "maximumCleanupOriginalGets": 1,
+    "zipGets": 0,
+    "preserveCompleteDecodedOriginalBeforeInterpretation": true,
+    "closeOriginalsBeforeInterpretation": true,
+    "independentReviewFromPreservedCopies": true,
+    "reportIncompleteOrTruncatedEvidenceAsFailure": true
+  },
+  "qualification": {
+    "focalOnly": true,
+    "installedAreasAdded": 0,
+    "noPerformanceClaim": true,
+    "noUI44ReachClaim": true,
+    "finalCandidate": null,
+    "tar": null,
+    "productionAuthorized": false
+  }
+}

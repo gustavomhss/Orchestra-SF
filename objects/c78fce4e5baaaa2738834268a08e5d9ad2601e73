@@ -1,0 +1,386 @@
+{
+  "schema": "sf613-c24-independent-actual-objects-review-v1",
+  "status": "ACTUAL_OBJECTS_AND_BINDING_ACCEPTED_NO_EXECUTION",
+  "reviewer": "/root/focal_migration",
+  "reviewedAtUTC": "2026-11-28 18:24:44 UTC",
+  "repository": "gustavomhss/Orchestra-SF",
+  "scope": "Complement to the already closed static review; actual commit metadata, authenticated tree deltas, all source pins, request and exact driver binding only. No semantic re-review or runtime acceptance.",
+  "staticReview": {
+    "gitBlob": "15404bab9509d9d7dc713f8fb33767906b511d9c",
+    "bytes": 42689,
+    "sha256": "ff4007f409265bcb84366cf6b6f51649a04d366f3c79175ad758122d55773112",
+    "LF": 1169
+  },
+  "sourcePackage": {
+    "manifest": {
+      "gitBlob": "c699b3f8b42dfda8d970316d1464a7fcf0036140",
+      "bytes": 13293,
+      "sha256": "bbac9500b7ced9cd47fd3f5ee19fcc5621304e2a50262ca7fc78271841e3a5b1",
+      "LF": 300
+    },
+    "bounds": {
+      "gitBlob": "07af94a4186e611c3cb588c345dc1828e73f202f",
+      "bytes": 14885,
+      "sha256": "99bba6e394a9d0dbdc9ccae6f78ae65f1431345c69034e04c3c20af8b422a6aa",
+      "LF": 241
+    }
+  },
+  "inputs": {
+    "rootActualReview": {
+      "gitBlob": "554cea24cb5f96b1b2bd9c28f3def3ca2f294a46",
+      "bytes": 19130,
+      "sha256": "6f7e709d0724579d611c4d88c3dc15ebdc1abe5518bdfec369c63a30f9d242ed",
+      "LF": 539
+    },
+    "binding": {
+      "gitBlob": "a4d8cfdd9156e9feeb7d398932bb7910b1a0a4bc",
+      "bytes": 9645,
+      "sha256": "38dde823359babf76577f765f84e3dfbce56d66ffa08ec54fe7d4d79b9b95037",
+      "LF": 297
+    },
+    "template": {
+      "gitBlob": "abacff5586d284f5be2a5e2122da0d605c1da394",
+      "bytes": 19395,
+      "sha256": "709f578d6ebeced43280bb0de8ff21b0d933503dc7978741a5e4975436dd9e48",
+      "LF": 262
+    },
+    "boundDriver": {
+      "gitBlob": "aacbfa5fb386b39b27793f21fe622f82931328ed",
+      "bytes": 19434,
+      "sha256": "a4475c31ec180e2dced60812d1b027a437c82474983912a15ffdac1b6a3906b2",
+      "LF": 262
+    },
+    "focalRequest": {
+      "gitBlob": "4a7b64a8392138f1b79d386557e48ac4453617f5",
+      "bytes": 247,
+      "sha256": "3f2761dfb252f9fda15d8ad90ae5da717885ed63c70c8fce9f4a79f5775ecb6e",
+      "LF": 0
+    }
+  },
+  "actualSource": {
+    "sha": "ff1dc37ddd004ee35b53170c41c4d1fdc56866d3",
+    "tree": "05155baf56c3e9a6e52c88d9387855f72815cf14",
+    "parents": [
+      "cc387c4b707f3b110a787634293d9ee93825fb58"
+    ],
+    "baseTree": "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+    "delta": {
+      "modified": 4,
+      "added": 2,
+      "deleted": 0
+    },
+    "treePairs": 7,
+    "literalSiblings": 341,
+    "leaves": [
+      {
+        "path": "apps/cli/src/sucafina-product/business-services.ts",
+        "kind": "M",
+        "before": {
+          "sha": "3be682e658192bd3fe9c14805fb9e15591f7cc80",
+          "mode": "100644",
+          "type": "blob"
+        },
+        "after": {
+          "sha": "52b19af5ce623b92190df013351295e0a56305d7",
+          "mode": "100644",
+          "type": "blob"
+        }
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/finance-pair-observation.ts",
+        "kind": "M",
+        "before": {
+          "sha": "baef3e2fe2169bc556d0358eac8cc74419a4b697",
+          "mode": "100644",
+          "type": "blob"
+        },
+        "after": {
+          "sha": "ae9f30104fab5f16413c6409f4b85f5b9cb4872c",
+          "mode": "100644",
+          "type": "blob"
+        }
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/planner-record-proof-scope.ts",
+        "kind": "M",
+        "before": {
+          "sha": "e795e2154900e1b7c006a765f76bfe568fa1da03",
+          "mode": "100644",
+          "type": "blob"
+        },
+        "after": {
+          "sha": "5d28257b3867825adee4fc09e10f996f6fcacbab",
+          "mode": "100644",
+          "type": "blob"
+        }
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-comparison-scope.ts",
+        "kind": "M",
+        "before": {
+          "sha": "b29b78a9d5d4159d1eec763e773ff34464e34821",
+          "mode": "100644",
+          "type": "blob"
+        },
+        "after": {
+          "sha": "a36e7efc3709dc03ef30be2c923efeb698ecde7d",
+          "mode": "100644",
+          "type": "blob"
+        }
+      },
+      {
+        "path": "apps/cli/test/fixture/sucafina-planner-scenario-work.test.ts",
+        "kind": "A",
+        "before": null,
+        "after": {
+          "sha": "b1f9ffd23c41ae9857b6cd79f538bb717a3abf11",
+          "mode": "100644",
+          "type": "blob"
+        }
+      },
+      {
+        "path": "apps/cli/test/sucafina-planner-scenario-work.test.ts",
+        "kind": "A",
+        "before": null,
+        "after": {
+          "sha": "0dd289777e88e2a344bff30989bbe78322db4c9e",
+          "mode": "100644",
+          "type": "blob"
+        }
+      }
+    ],
+    "pairs": [
+      {
+        "path": "",
+        "preimage": "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+        "postimage": "05155baf56c3e9a6e52c88d9387855f72815cf14",
+        "unchanged": 44
+      },
+      {
+        "path": "apps",
+        "preimage": "ecbf5f1e85c082df34ba1bb038df76e576e5e0fd",
+        "postimage": "ed76d736d0fdc7bfedb5613ccfbd251c342d74c9",
+        "unchanged": 3
+      },
+      {
+        "path": "apps/cli",
+        "preimage": "ee2ec5fa020c387b2f86c7aa700c6dc245b2d9d3",
+        "postimage": "fe059cc690317b75e0a71e3c84811d45b99945a5",
+        "unchanged": 7
+      },
+      {
+        "path": "apps/cli/src",
+        "preimage": "130517c5b994519deec6c3a0a0c05c1ddcfc8b8d",
+        "postimage": "27e1fc107ad1881c0bd38f7d9b18b11772d37f5c",
+        "unchanged": 12
+      },
+      {
+        "path": "apps/cli/src/sucafina-product",
+        "preimage": "4715fd898c7d127c6799beef3435452af9848667",
+        "postimage": "a27e84816f8c7859220033f05787e9ca3f61a6a1",
+        "unchanged": 181
+      },
+      {
+        "path": "apps/cli/test",
+        "preimage": "29adf3d3ce3e264321f60112c1d354313c5fa7a9",
+        "postimage": "1e13a45792156bee0b391fd8ce1fee9355ac669b",
+        "unchanged": 68
+      },
+      {
+        "path": "apps/cli/test/fixture",
+        "preimage": "f4d268326af2ae64a3c35d4c8c7e465eead81138",
+        "postimage": "fd270283243f452d42668ea5357cde0697f6b1fc",
+        "unchanged": 26
+      }
+    ]
+  },
+  "actualFocal": {
+    "sha": "d31ede7e5f5be540f1d59342462f0abec1a76c15",
+    "tree": "e76f9307e46dd033efb0b5c26c025113fffa724e",
+    "parents": [
+      "ff1dc37ddd004ee35b53170c41c4d1fdc56866d3"
+    ],
+    "delta": {
+      "modified": 0,
+      "added": 2,
+      "deleted": 0
+    },
+    "treePairs": 4,
+    "literalSiblings": 125,
+    "leaves": [
+      {
+        "path": ".ci-run.json",
+        "kind": "A",
+        "before": null,
+        "after": {
+          "sha": "4a7b64a8392138f1b79d386557e48ac4453617f5",
+          "mode": "100644",
+          "type": "blob"
+        }
+      },
+      {
+        "path": "apps/cli/test/sucafina-proof-verification.test.ts",
+        "kind": "A",
+        "before": null,
+        "after": {
+          "sha": "aacbfa5fb386b39b27793f21fe622f82931328ed",
+          "mode": "100644",
+          "type": "blob"
+        }
+      }
+    ],
+    "pairs": [
+      {
+        "path": "",
+        "preimage": "05155baf56c3e9a6e52c88d9387855f72815cf14",
+        "postimage": "e76f9307e46dd033efb0b5c26c025113fffa724e",
+        "unchanged": 44
+      },
+      {
+        "path": "apps",
+        "preimage": "ed76d736d0fdc7bfedb5613ccfbd251c342d74c9",
+        "postimage": "f453466329d991a57b5aafb21fe90e22c9a3c7eb",
+        "unchanged": 3
+      },
+      {
+        "path": "apps/cli",
+        "preimage": "fe059cc690317b75e0a71e3c84811d45b99945a5",
+        "postimage": "3112995fc383b202c250f1412dfaa368b7f0688a",
+        "unchanged": 8
+      },
+      {
+        "path": "apps/cli/test",
+        "preimage": "1e13a45792156bee0b391fd8ce1fee9355ac669b",
+        "postimage": "7d5040992ce66d80edd1566a815195a8ef7fcf7d",
+        "unchanged": 70
+      }
+    ]
+  },
+  "identityMethod": {
+    "commits": "Read actual Git commit resources and checked their returned SHA, tree and entire parent list. Raw commit serialization was not independently reconstructed from normalized API metadata.",
+    "trees": "18 distinct old/new tree bodies, including reused previously authenticated bodies, had their Git tree hashes independently recomputed; every compared sibling retained type, mode and SHA.",
+    "blobs": "Actual bound driver, binding document, root review and request were fetched and byte/SHA256/Git-blob authenticated.",
+    "noCalculatedObjectFetch": true
+  },
+  "pinResolution": {
+    "countEachTree": 38,
+    "orderedPinSetReference": "staticReview.carrier.pins",
+    "allActualSourceMatched": true,
+    "allActualSnapshotMatched": true,
+    "allModes": "100644",
+    "allTypes": "blob",
+    "sourceAndSnapshotFullPinSetEqual": true,
+    "canonicalListModel": {
+      "bytes": 6344,
+      "sha256": "1b158b2e36dacb04f5f167074a054fe6af6f4c9651a1155fff87ec147c6808c3",
+      "serialization": "JSON.stringify(staticReview.carrier.pins.map(p => ({path:p.path,gitBlob:p.gitBlob,mode:'100644',type:'blob'}))) + LF",
+      "isModelOnly": true
+    },
+    "newSixSourceLeavesMatchReviewedPosts": true,
+    "other32PinsPreserved": true
+  },
+  "sourceAbsences": [
+    {
+      "path": ".ci-run.json",
+      "present": false
+    },
+    {
+      "path": "apps/cli/test/sucafina-proof-verification.test.ts",
+      "present": false
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/runtime/preview-progress-e16-diagnostic.ts",
+      "present": false
+    },
+    {
+      "path": "apps/cli/test/fixture/sucafina-preview-route-e16-diagnostic.ts",
+      "present": false
+    }
+  ],
+  "driverBinding": {
+    "operations": [
+      {
+        "before": "__SF613_SOURCE_SHA__",
+        "after": "ff1dc37ddd004ee35b53170c41c4d1fdc56866d3",
+        "occurrences": 1
+      },
+      {
+        "before": "__SF613_SOURCE_TREE__",
+        "after": "05155baf56c3e9a6e52c88d9387855f72815cf14",
+        "occurrences": 1
+      }
+    ],
+    "uniqueOccurrencesEach": 1,
+    "forwardLiteral": true,
+    "inverseLiteral": true,
+    "deltaBytes": 39,
+    "deltaLF": 0,
+    "actualBytes": 19434,
+    "actualLF": 262,
+    "noSentinelsRemain": true,
+    "noOtherDriverChange": true,
+    "bindingDocumentHistoricalCut": "The binding document states focal not created and focal:null; this is its earlier cut. This complement records the subsequently created actual focal without rewriting that history."
+  },
+  "request": {
+    "path": ".ci-run.json",
+    "gitBlob": "4a7b64a8392138f1b79d386557e48ac4453617f5",
+    "bytes": 247,
+    "LF": 0,
+    "originalBodyLiteral": true,
+    "selection": "CLI Bun ./test/sucafina-proof-verification.test.ts --timeout 600000",
+    "sourceAbsent": true,
+    "snapshotAdded": true,
+    "analyticsSelectionCreated": false
+  },
+  "independentChecks": {
+    "total": 124,
+    "actualPinChecks": 76,
+    "treeHashes": 18,
+    "sourceOverlayAbsences": 4,
+    "sourceReviewedLeaves": 6,
+    "remainingIdentityDeltaBindingAndDocumentChecks": 20,
+    "allPassed": true,
+    "rootChecksNotAdoptedAsPeerCounts": true
+  },
+  "preservedLimits": {
+    "groups": 13,
+    "commands": 19,
+    "expectedTruncationFields": 38,
+    "functionalProcesses": 9,
+    "expectedParentCases": 37,
+    "knownIsolatedChildren": 7,
+    "expectedReportEmissions": 18,
+    "runtimeCases": null,
+    "runtimeAssertions": null,
+    "runtimeReports": null,
+    "configuredCommandCapsMs": 3450000,
+    "configuredParentCapsMs": 4290000,
+    "jobMs": 2700000,
+    "aggregateFitGuaranteed": false,
+    "outerStdoutBytes": 1048576,
+    "outerStderrBytes": 1048576,
+    "newChildMaxEncodedEnvelopeModelBytes": 2796423,
+    "overflowFailsClosed": true,
+    "newControlReceiptCapBytes": 8192,
+    "noPerformanceOrInstalledUIQualification": true
+  },
+  "findings": [],
+  "decision": "No discrepancy in the exact source/focal objects or two-token binding. The existing static acceptance is now linked to these immutable objects. Root remains responsible for fresh branch/run preflight and any separately authorized single activation.",
+  "runtime": {
+    "run": null,
+    "result": null,
+    "qualification": false,
+    "branchStateQueriedHere": false,
+    "note": "No branch or run API was queried in this complement; no present-day absence or future success is inferred."
+  },
+  "actions": {
+    "repoExecution": 0,
+    "originalLogGets": 0,
+    "zipGets": 0,
+    "createdTrees": 0,
+    "createdCommits": 0,
+    "changedRefs": 0,
+    "activatedRuns": 0,
+    "onlyNewObjectByReviewer": "this documentary review blob"
+  }
+}

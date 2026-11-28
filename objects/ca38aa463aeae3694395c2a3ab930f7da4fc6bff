@@ -1,0 +1,57 @@
+{
+  "schema": "sf613-c24-clean-analytics-run-binding-v1",
+  "status": "ACTIVE_RUN_BOUND",
+  "at": {
+    "current_time": "2026-11-28 19:01:50 UTC"
+  },
+  "source": {
+    "sha": "ff1dc37ddd004ee35b53170c41c4d1fdc56866d3",
+    "tree": "05155baf56c3e9a6e52c88d9387855f72815cf14"
+  },
+  "snapshot": {
+    "sha": "7a75a00d21dd875045387b236194e367659c002a",
+    "tree": "f677367d762d8fc9f8e94fb7e7a91204b0369511"
+  },
+  "run": {
+    "id": 46178973326,
+    "attempt": 1,
+    "workflowId": 416464764,
+    "path": ".github/workflows/test-ci.yml",
+    "headSha": "7a75a00d21dd875045387b236194e367659c002a",
+    "branch": "ci-run-sf613c24a",
+    "event": "push",
+    "createdAt": "2026-11-28T19:01:33Z",
+    "url": "https://github.com/gustavomhss/Orchestra-SF/actions/runs/46178973326"
+  },
+  "jobsAtBinding": [
+    {
+      "id": 141083990896,
+      "name": "test (ubuntu-24.04)",
+      "status": "in_progress",
+      "conclusion": null,
+      "head_sha": "7a75a00d21dd875045387b236194e367659c002a",
+      "run_attempt": 1
+    }
+  ],
+  "authority": {
+    "gitBlob": "7968990f1ae826740cd66dfeafbf2da651653093",
+    "bytes": 4348,
+    "sha256": "0130359c4599965996a614e3ab298dfb9b71edaeba516da86f8704982d329109",
+    "lf": 157,
+    "endsWithLF": true
+  },
+  "activation": {
+    "gitBlob": "dd32f01a6a7780c95ecc27a9c22dbb8c68bf7423",
+    "bytes": 1074,
+    "sha256": "59432a4e718fb9e502254047b8b2b7e11c121a2a2d78767f8c6c992d14234d13",
+    "lf": 32,
+    "endsWithLF": true
+  },
+  "originalGets": {
+    "main": 0,
+    "cleanup": 0
+  },
+  "zipGets": 0,
+  "qualification": "PENDING_ACTUAL_ORIGINAL_RECEIPTS",
+  "production": false
+}

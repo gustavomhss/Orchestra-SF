@@ -1,0 +1,122 @@
+{
+  "schema": "sf613-r12-publication-receipt-v1",
+  "status": "PUBLISHED_REVIEWED_DOCUMENTARY_ARCHIVE",
+  "at": {
+    "current_time": "2026-11-28 17:40:49 UTC"
+  },
+  "repository": "gustavomhss/Orchestra-SF",
+  "branch": "sf613-evidence",
+  "previous": "2deef54d8a53718f33ebfcdc2909eea11131b54f",
+  "commit": "29c83ae5f7824cb67c98222219fd2291b0f91394",
+  "tree": "71eea53fa836ee80648efb1bb6c0b88d6f79d750",
+  "objectsTree": "db7e668f6d29c2eb3713719cdc6056db881106fc",
+  "parents": [
+    "2deef54d8a53718f33ebfcdc2909eea11131b54f",
+    "933e3ed2bc9a75526ff1236773570153986c1bb8",
+    "a589b0f3c681837266a8e1b035afcd6e5c46f565"
+  ],
+  "publication": {
+    "expectedSha": "2deef54d8a53718f33ebfcdc2909eea11131b54f",
+    "force": false,
+    "preflightAt": {
+      "current_time": "2026-11-28 17:40:33 UTC"
+    },
+    "refReadbackMatched": true
+  },
+  "reviews": {
+    "proposal": {
+      "gitBlob": "a99f8f0674b248d8c372c87758a2449941f89b2f",
+      "bytes": 15883,
+      "sha256": "5b608a17b544ab9463f5aa85900a6122e8c8513e63740b093c6438ff0b5f4441",
+      "lf": 510,
+      "endsWithLF": true
+    },
+    "actual": {
+      "gitBlob": "6fbb3209ebd32f2a9577ec3bd2de3627d6284768",
+      "bytes": 3185,
+      "sha256": "0017cc0b575e58cb43e2ba6a735757d9db78dd5a71ddba927a110005bd91bf9d",
+      "lf": 111,
+      "endsWithLF": true
+    }
+  },
+  "package": {
+    "r12_catalog": {
+      "gitBlob": "acf2c5361dffe31c5a005cd60a3ed3b2865a1c7b",
+      "bytes": 151393,
+      "sha256": "8e38693e9df9cb7a0525e87fff844750a71681d1b82218231c5ed8e52623e400",
+      "lf": 4569,
+      "endsWithLF": true
+    },
+    "r12_index_post": {
+      "gitBlob": "f4794df9e841f7d56e8f149fe2c36036848ff93d",
+      "bytes": 1913066,
+      "sha256": "fccf93bd05145ee6e78e693fbc20de5bbfa4094ff2070b0af1b0c0ef3cfab49e",
+      "lf": 56915,
+      "endsWithLF": true
+    },
+    "r12_readme_post": {
+      "gitBlob": "f5877f42ec1887418f3c88ab83d38509f9177608",
+      "bytes": 115004,
+      "sha256": "d281f3556443c18af6e1899d2e8bd8d1536853667da0be691f598de70b36924e",
+      "lf": 971,
+      "endsWithLF": true
+    },
+    "r12_derivation": {
+      "gitBlob": "5b86ecd5920150a6b33dbaf24a745322a8583cf7",
+      "bytes": 360916,
+      "sha256": "e2cbe066fbec0bca4ea566249c09f16ceb3796a8d1a0cb0dfc22aa7ae35100f3",
+      "lf": 5998,
+      "endsWithLF": true
+    },
+    "r12_patch": {
+      "gitBlob": "a385cbbaa1296805ff255348cc2cd2a667a30160",
+      "bytes": 198364,
+      "sha256": "6337f1ac17e5bc7fbbc87df62a94bac23ef75bd0dba171283735d6bff526c820",
+      "lf": 5180,
+      "endsWithLF": true
+    },
+    "r12_bounds": {
+      "gitBlob": "e3932a00b46128a4232fd82524a1e2c5277db1b0",
+      "bytes": 18740,
+      "sha256": "6dde387550b3637f020a72dafe81cc571ebcbe04790879b541bb8b597bb6a8bc",
+      "lf": 535,
+      "endsWithLF": true
+    },
+    "r12_manifest": {
+      "gitBlob": "b1101309e5f6656bc71f3561085f4b5c1c988a9b",
+      "bytes": 18950,
+      "sha256": "224d44cf5a81f8af998c21b62453614b72167d1bdb867850c6483f56af045b44",
+      "lf": 556,
+      "endsWithLF": true
+    }
+  },
+  "scope": {
+    "delta": "119A2M0D",
+    "objects": 1309,
+    "memberships": 1577,
+    "groups": 85,
+    "streams": 115,
+    "partReferences": 345,
+    "rootFiles": 1311,
+    "logicalRootBytes": 119917170,
+    "ownArchiveTreeOnly": true,
+    "C23Excluded": true,
+    "closedRuns": [
+      46160549382,
+      46163799111,
+      46165435477
+    ],
+    "historicalObjectRecordsPreserved": 1190,
+    "sourceAncestryRetained": true
+  },
+  "limits": {
+    "noGlobalCurrentState": true,
+    "noQualificationAdded": true,
+    "noVerifiedTar": true,
+    "noMigrationReleaseCandidateAgreement": true,
+    "noProductionAuthorization": true,
+    "additionalOriginalGets": 0,
+    "zipGets": 0
+  },
+  "next": "Continue current C23-based product correction and existing PR613; archive publication is not a product merge or go-live acceptance."
+}

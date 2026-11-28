@@ -1,0 +1,69 @@
+{
+  "schema": "sf613-c24-focal-original-intake-closure-v1",
+  "status": "CLOSED_BEFORE_INTERPRETATION",
+  "at": {
+    "current_time": "2026-11-28 18:45:06 UTC"
+  },
+  "source": {
+    "sha": "ff1dc37ddd004ee35b53170c41c4d1fdc56866d3",
+    "tree": "05155baf56c3e9a6e52c88d9387855f72815cf14"
+  },
+  "snapshot": {
+    "sha": "d31ede7e5f5be540f1d59342462f0abec1a76c15",
+    "tree": "e76f9307e46dd033efb0b5c26c025113fffa724e"
+  },
+  "runId": 46175895509,
+  "attempt": 1,
+  "terminalMetadata": {
+    "gitBlob": "31328655ddf58b97bce756b602373ba8aa37dc5f",
+    "bytes": 26211,
+    "sha256": "64d291d64361df5317e0660b2433be0fc3d0ee5f3338dc597e55b8b5f9995ece",
+    "lf": 567,
+    "endsWithLF": true
+  },
+  "originalGets": {
+    "main": 1,
+    "cleanup": 1
+  },
+  "zipGets": 0,
+  "main": {
+    "jobId": 141074340827,
+    "manifest": {
+      "gitBlob": "ded5d4fe3664713300567af84c91a78404b219eb",
+      "bytes": 1697,
+      "sha256": "6c290ad96321b13c607168206c6ff60e58ea9da306528c6857252e14566ab3df",
+      "lf": 60,
+      "endsWithLF": true
+    },
+    "whole": {
+      "gitBlob": "378d3f65224391805cc66341993ac103d89e4c18",
+      "bytes": 184046,
+      "sha256": "608aa9885fe9f5a2258eede5267961f457923618d696ffadbc7531851f569808",
+      "lf": 1154,
+      "endsWithLF": true
+    },
+    "actualWholeBlob": "378d3f65224391805cc66341993ac103d89e4c18"
+  },
+  "cleanup": {
+    "jobId": 141077667945,
+    "manifest": {
+      "gitBlob": "e81ed719add667167ea055f9043378c0837206b2",
+      "bytes": 1684,
+      "sha256": "1930aa205faf512b1c2b7367dae41fe53408377cd27a5c79873dbe22175d0b3b",
+      "lf": 60,
+      "endsWithLF": true
+    },
+    "whole": {
+      "gitBlob": "f91d0fdbfbb8630ff1066f4a0d91a0420dce2f3e",
+      "bytes": 2280,
+      "sha256": "6b5ee3b30ad262361c58f4ea6ce1dbb9cd29a558ba13fa65da87ff9ba45ab9fb",
+      "lf": 39,
+      "endsWithLF": true
+    },
+    "actualWholeBlob": "f91d0fdbfbb8630ff1066f4a0d91a0420dce2f3e"
+  },
+  "artifacts": 0,
+  "exactRefAbsent": true,
+  "interpretation": "NOT_STARTED",
+  "policy": "Both original job-log endpoints are permanently closed; all subsequent reception uses the literal preserved Git blobs. No ZIP acquisition."
+}

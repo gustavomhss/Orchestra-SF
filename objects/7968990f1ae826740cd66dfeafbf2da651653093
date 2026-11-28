@@ -1,0 +1,157 @@
+{
+  "schema": "sf613-c24-clean-analytics-execution-authority-v1",
+  "status": "AUTHORIZED_ONCE_FOR_EXACT_REVIEWED_SNAPSHOT",
+  "at": {
+    "current_time": "2026-11-28 19:01:30 UTC"
+  },
+  "userMandate": "Complete existing #613 and go-live qualification through reviewed changes, without production cutover.",
+  "source": {
+    "sha": "ff1dc37ddd004ee35b53170c41c4d1fdc56866d3",
+    "tree": "05155baf56c3e9a6e52c88d9387855f72815cf14"
+  },
+  "snapshot": {
+    "sha": "7a75a00d21dd875045387b236194e367659c002a",
+    "tree": "f677367d762d8fc9f8e94fb7e7a91204b0369511",
+    "soleParent": "ff1dc37ddd004ee35b53170c41c4d1fdc56866d3",
+    "delta": "1A .ci-run.json",
+    "request": {
+      "gitBlob": "eda49a023c07599de00f5af9642ee92b9d9adf3b",
+      "bytes": 295,
+      "sha256": "57ce93b730ddf4535548d255126b5bdd665c2a8e9cac62fdd01fcbc36add0a1e",
+      "lf": 0,
+      "endsWithLF": false
+    }
+  },
+  "reviews": {
+    "focalFinal": {
+      "gitBlob": "db5fdbf45a7434b058fa251c74bac9daee99f9b8",
+      "bytes": 8862,
+      "sha256": "b48ad623872bb1e5ed2da65235f61c04828dab589d7ae567cfa228f44d5e8322",
+      "lf": 279,
+      "endsWithLF": true
+    },
+    "rootActual": {
+      "gitBlob": "9f42fe253bfd80ced6793ab2238d72318e59ed82",
+      "bytes": 6670,
+      "sha256": "09b55943605655f5b8994d8e1f9fc2dabb7812c474ced4adb2f77a9cefd8bf25",
+      "lf": 214,
+      "endsWithLF": true
+    },
+    "independentActual": {
+      "gitBlob": "b9a40476d8052f1ee15946fe8c0592e4c9437019",
+      "bytes": 16039,
+      "sha256": "509840cef419c9240cc715f5a318129634b8e349d3804334ca27ce2113bc2b2a",
+      "lf": 487,
+      "endsWithLF": true
+    }
+  },
+  "preflight": {
+    "at": {
+      "current_time": "2026-11-28 19:01:01 UTC"
+    },
+    "rows": [
+      {
+        "key": "dev",
+        "kind": "protected",
+        "pass": true,
+        "sha": "c0bc0f22a4f2f5a2bdfa64407cd35769fd877886"
+      },
+      {
+        "key": "sf-design-next",
+        "kind": "protected",
+        "pass": true,
+        "sha": "0a1247db9a16f9eead04788a76d25723672c7e6a"
+      },
+      {
+        "key": "sf613-astra-finish",
+        "kind": "protected",
+        "pass": true,
+        "sha": "aec3efcb92698ffb55ef2af6dddcb2951950c0c2"
+      },
+      {
+        "key": "sf613-ledger",
+        "kind": "protected",
+        "pass": true,
+        "sha": "b6278bcd02c544a5583d978a8b48583798bf6ebe"
+      },
+      {
+        "key": "sf613-evidence",
+        "kind": "protected",
+        "pass": true,
+        "sha": "29c83ae5f7824cb67c98222219fd2291b0f91394"
+      },
+      {
+        "key": "activationBranch",
+        "kind": "absentRef",
+        "pass": true,
+        "exactCount": 0
+      },
+      {
+        "key": "sourceRuns",
+        "kind": "noRuns",
+        "pass": true,
+        "total": 0
+      },
+      {
+        "key": "snapshotRuns",
+        "kind": "noRuns",
+        "pass": true,
+        "total": 0
+      },
+      {
+        "key": "branchRuns",
+        "kind": "noRuns",
+        "pass": true,
+        "total": 0
+      }
+    ]
+  },
+  "scope": {
+    "branch": "ci-run-sf613c24a",
+    "branchCreationsAllowed": 1,
+    "runAttemptsAllowed": 1,
+    "workflow": ".github/workflows/test-ci.yml",
+    "runner": "ubuntu-24.04",
+    "spec": "packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts",
+    "originalCases": 2,
+    "workers": 1,
+    "retries": 0,
+    "repeatEach": 1,
+    "jobMinutes": 45,
+    "existingTestCapsMs": [
+      780000,
+      660000
+    ],
+    "existingWaitersMs": {
+      "preview": 60000,
+      "sensitivity": 120000
+    },
+    "environment": {
+      "ORCHESTRA_EXPERIMENTAL_OMNI_SPAWNER": "strict",
+      "ORCHESTRA_CHANNEL": "prod"
+    },
+    "environmentMeaning": "Existing isolated production-build test profile, not a deployment or production cutover."
+  },
+  "intake": {
+    "metadataFirst": true,
+    "originalJobLogGetsMaxEach": 1,
+    "preserveLiteralBeforeParsing": true,
+    "permanentCloseBeforeInterpretation": true,
+    "zipGetsAuthorized": 0,
+    "noRerunOnMissingEvidence": true,
+    "olderClosedOriginals": "Remain permanently closed; never reacquire."
+  },
+  "qualification": {
+    "ui42": false,
+    "ui43": false,
+    "ui44": false,
+    "historicalAreas": 12,
+    "totalAreas": 15,
+    "newInstalledAreas": 0
+  },
+  "production": {
+    "cutoverAuthorized": false,
+    "productionRefChangesAuthorized": false
+  },
+  "automaticFollowOn": false
+}

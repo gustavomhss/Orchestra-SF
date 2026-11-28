@@ -1,0 +1,551 @@
+{
+  "schema": "sf-planner-scenario-work-derivation-v1",
+  "status": "PROPOSED_STATIC_NOT_EXECUTED",
+  "repository": "gustavomhss/Orchestra-SF",
+  "base": {
+    "commit": "cc387c4b707f3b110a787634293d9ee93825fb58",
+    "tree": "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+    "role": "clean C23, no diagnostic overlay"
+  },
+  "scope": {
+    "modified": 4,
+    "added": 2,
+    "deleted": 0,
+    "sourceAnchors": 19,
+    "newFileAdditions": 2,
+    "deltaBytes": 27665,
+    "deltaLF": 451
+  },
+  "modified": [
+    {
+      "path": "apps/cli/src/sucafina-product/planner-record-proof-scope.ts",
+      "preimage": {
+        "bytes": 8729,
+        "sha256": "7af9317e7575f02adfe811ff9fcade1472b3d7a65eda19af64451e22a74b0e33",
+        "gitBlob": "e795e2154900e1b7c006a765f76bfe568fa1da03",
+        "gitObjectStatus": "actual preimage"
+      },
+      "postimage": {
+        "bytes": 11104,
+        "sha256": "d5f22032b8730608ad55c202278f78d3c4eb6483d0de4c9778b77e08a3ea688e",
+        "gitBlob": "5d28257b3867825adee4fc09e10f996f6fcacbab",
+        "gitObjectStatus": "created and read back literally"
+      },
+      "operations": [
+        {
+          "ordinal": 1,
+          "id": "factory-private-query-types",
+          "kind": "replaceUnique",
+          "before": "type Frame = {\n",
+          "after": "type ScenarioWork = Readonly<{ current: () => boolean }> | false | undefined\ntype ScenarioWorkQuery = (references: readonly string[], call: TrustedDomainContext) => ScenarioWork\n\ntype Frame = {\n",
+          "preimage": {
+            "bytes": 8729,
+            "sha256": "7af9317e7575f02adfe811ff9fcade1472b3d7a65eda19af64451e22a74b0e33",
+            "gitBlob": "e795e2154900e1b7c006a765f76bfe568fa1da03"
+          },
+          "postimage": {
+            "bytes": 8908,
+            "sha256": "913467af4a805db31626d118e5b4671686153e6af374505374cc1eb7e9615496",
+            "gitBlob": "3d99f2925e6e1ed41852901ccbf8a80c32310c6e"
+          }
+        },
+        {
+          "ordinal": 2,
+          "id": "frame-admission-fields",
+          "kind": "replaceUnique",
+          "before": "  call: TrustedDomainContext\n  refs: ReadonlySet<string>",
+          "after": "  call: TrustedDomainContext\n  workOpen: boolean\n  scenarioRefs?: readonly string[]\n  refs: ReadonlySet<string>",
+          "preimage": {
+            "bytes": 8908,
+            "sha256": "913467af4a805db31626d118e5b4671686153e6af374505374cc1eb7e9615496",
+            "gitBlob": "3d99f2925e6e1ed41852901ccbf8a80c32310c6e"
+          },
+          "postimage": {
+            "bytes": 8963,
+            "sha256": "e6b7611dbb3008a08cb697d17bb04a9644f7e7a4fa6e66e3c92f571003d3ceaa",
+            "gitBlob": "09ffab01b58b839aa016877f77eb27a04c4b2c53"
+          }
+        },
+        {
+          "ordinal": 3,
+          "id": "factory-private-query-map",
+          "kind": "replaceUnique",
+          "before": "  const setClear = Set.prototype.clear, setDelete = Set.prototype.delete\n  return {\n",
+          "after": "  const setClear = Set.prototype.clear, setDelete = Set.prototype.delete\n  const getWork = WeakMap.prototype.get, setWork = WeakMap.prototype.set\n  const workQueries = new WeakMap<object, ScenarioWorkQuery>()\n  return {\n    readWork: (scope: object): ScenarioWorkQuery | undefined => apply(getWork, workQueries, [scope]),\n    registerWork: (scope: object, query: ScenarioWorkQuery) => { apply(setWork, workQueries, [scope, query]) },\n",
+          "preimage": {
+            "bytes": 8963,
+            "sha256": "e6b7611dbb3008a08cb697d17bb04a9644f7e7a4fa6e66e3c92f571003d3ceaa",
+            "gitBlob": "09ffab01b58b839aa016877f77eb27a04c4b2c53"
+          },
+          "postimage": {
+            "bytes": 9313,
+            "sha256": "03c7640538d38c912d994416924bc514e8e634b3f49d994bb6d23b7bbf301934",
+            "gitBlob": "33c1e52b47b2feb3837b714afb59669149bc503f"
+          }
+        },
+        {
+          "ordinal": 4,
+          "id": "query-only-factory-work",
+          "kind": "replaceUnique",
+          "before": "/** Pin factory-born readers before their objects are exposed to callers. */",
+          "after": "/** Read only factory-born work; no caller can register a substitute scope. */\nexport function readSfPlannerRecordScenarioWork(scope: object, references: readonly string[], call: TrustedDomainContext): ScenarioWork {\n  try { return recordBootstrap?.readWork(scope)?.(references, call) } catch { return false }\n}\n\n/** Pin factory-born readers before their objects are exposed to callers. */",
+          "preimage": {
+            "bytes": 9313,
+            "sha256": "03c7640538d38c912d994416924bc514e8e634b3f49d994bb6d23b7bbf301934",
+            "gitBlob": "33c1e52b47b2feb3837b714afb59669149bc503f"
+          },
+          "postimage": {
+            "bytes": 9626,
+            "sha256": "8d90752c20671eb4a12bf5d2fa7479b33d6bf9bdabe64541be74c06aa1c8d6d0",
+            "gitBlob": "2dad985ce89af86cd9506af5c76bce77c28944ac"
+          }
+        },
+        {
+          "ordinal": 5,
+          "id": "private-exact-frame-query",
+          "kind": "replaceUnique",
+          "before": "  const run = async <Value>(refs: readonly BusinessEvidenceRef[], call: TrustedDomainContext,",
+          "after": "  // A lease belongs to this exact admitted work, never just compatible owner fields.\n  // An absent lease preserves the caller's original route; a lost lease cannot do so.\n  const readScenarioWork: ScenarioWorkQuery = (references, call) => {\n    const frame = frames.getStore()\n    if (!frame) return undefined\n    if (!frame.workOpen || frame.call !== call || !frame.current()) return false\n    const pair = frame.scenarioRefs\n    if (!pair || references.length !== 2 || references[0] !== pair[0] || references[1] !== pair[1]) return undefined\n    const integrity = { failed: false }\n    return Object.freeze({ current: () => {\n      if (integrity.failed) return false\n      try {\n        const valid = frame.workOpen && frames.getStore() === frame && frame.call === call &&\n          references.length === 2 && references[0] === pair[0] && references[1] === pair[1] && frame.current()\n        if (!valid) integrity.failed = true\n        return valid\n      } catch { integrity.failed = true; return false }\n    } })\n  }\n  const run = async <Value>(refs: readonly BusinessEvidenceRef[], call: TrustedDomainContext,",
+          "preimage": {
+            "bytes": 9626,
+            "sha256": "8d90752c20671eb4a12bf5d2fa7479b33d6bf9bdabe64541be74c06aa1c8d6d0",
+            "gitBlob": "2dad985ce89af86cd9506af5c76bce77c28944ac"
+          },
+          "postimage": {
+            "bytes": 10648,
+            "sha256": "53a33275d47c0f06dad27c5fab496914430816f79acaee67b13b94284e035014",
+            "gitBlob": "345a8c3c3ad77cd0cc7427038c0fc3f6bb71e473"
+          }
+        },
+        {
+          "ordinal": 6,
+          "id": "optional-finance-pair",
+          "kind": "replaceUnique",
+          "before": "    work: () => Promise<PortResult<Value>>): Promise<PortResult<Value>> => {\n    const parent = frames.getStore()",
+          "after": "    work: () => Promise<PortResult<Value>>, scenarioRefs?: readonly string[]): Promise<PortResult<Value>> => {\n    const parent = frames.getStore()",
+          "preimage": {
+            "bytes": 10648,
+            "sha256": "53a33275d47c0f06dad27c5fab496914430816f79acaee67b13b94284e035014",
+            "gitBlob": "345a8c3c3ad77cd0cc7427038c0fc3f6bb71e473"
+          },
+          "postimage": {
+            "bytes": 10682,
+            "sha256": "e26ac9bf5521bbc96a5c85b24d9a65b57df0cc4e159687795de409ec1b521a5b",
+            "gitBlob": "4ab56352996ed3e716e62bf78d8f8701733ad6dc"
+          }
+        },
+        {
+          "ordinal": 7,
+          "id": "private-captured-pair",
+          "kind": "replaceUnique",
+          "before": "      const frame: Frame = { open: true, invalid: false, call, refs: admitted, busy: new Set(), pending: 0, values: new Map(), authorize,",
+          "after": "      const frame: Frame = { open: true, invalid: false, call, workOpen: false,\n        scenarioRefs: scenarioRefs?.length === 2 && scenarioRefs.every((reference) => typeof reference === \"string\" && !!reference) && scenarioRefs[0] !== scenarioRefs[1]\n          ? Object.freeze([...scenarioRefs]) : undefined,\n        refs: admitted, busy: new Set(), pending: 0, values: new Map(), authorize,",
+          "preimage": {
+            "bytes": 10682,
+            "sha256": "e26ac9bf5521bbc96a5c85b24d9a65b57df0cc4e159687795de409ec1b521a5b",
+            "gitBlob": "4ab56352996ed3e716e62bf78d8f8701733ad6dc"
+          },
+          "postimage": {
+            "bytes": 10936,
+            "sha256": "7d50c724ffbd5c35c03b2aac6413aaf668aa93ca97ee5dd088fb575f93a0d43b",
+            "gitBlob": "ad768f5750b8c850b22fbb20e12ff28fd3aa6869"
+          }
+        },
+        {
+          "ordinal": 8,
+          "id": "work-lifetime-latch",
+          "kind": "replaceUnique",
+          "before": "          if (!frame.current()) return unavailable()\n          const result = await work()\n          return frame.current() && frame.busy.size === 0 && frame.pending === 0 ? result : unavailable()",
+          "after": "          if (!frame.current()) return unavailable()\n          frame.workOpen = true\n          const result = await work()\n          frame.workOpen = false\n          return frame.current() && frame.busy.size === 0 && frame.pending === 0 ? result : unavailable()",
+          "preimage": {
+            "bytes": 10936,
+            "sha256": "7d50c724ffbd5c35c03b2aac6413aaf668aa93ca97ee5dd088fb575f93a0d43b",
+            "gitBlob": "ad768f5750b8c850b22fbb20e12ff28fd3aa6869"
+          },
+          "postimage": {
+            "bytes": 11001,
+            "sha256": "675a094d1a7b0e90cf0644eac895f41d0d38f9caa65b1902df2afd41c5866f57",
+            "gitBlob": "c4da82b8899cafa8f0d374e6fb9d14b3e599eb2a"
+          }
+        },
+        {
+          "ordinal": 9,
+          "id": "close-work-before-frame",
+          "kind": "replaceUnique",
+          "before": "      } finally { frame.open = false; cleanup.clearValues(frame.values); cleanup.clearBusy(frame.busy) }",
+          "after": "      } finally { frame.workOpen = false; frame.open = false; cleanup.clearValues(frame.values); cleanup.clearBusy(frame.busy) }",
+          "preimage": {
+            "bytes": 11001,
+            "sha256": "675a094d1a7b0e90cf0644eac895f41d0d38f9caa65b1902df2afd41c5866f57",
+            "gitBlob": "c4da82b8899cafa8f0d374e6fb9d14b3e599eb2a"
+          },
+          "postimage": {
+            "bytes": 11025,
+            "sha256": "e39961365a4fce7f0fe25aa069ca0a81a89a53a9cb2d22d45471067af280332e",
+            "gitBlob": "9acddc5a434c3244ea4b28c586047e422e50abbf"
+          }
+        },
+        {
+          "ordinal": 10,
+          "id": "register-without-changing-scope-shape",
+          "kind": "replaceUnique",
+          "before": "  return { observe, run }\n",
+          "after": "  const scope = { observe, run }\n  recordBootstrap?.registerWork(scope, readScenarioWork)\n  return scope\n",
+          "preimage": {
+            "bytes": 11025,
+            "sha256": "e39961365a4fce7f0fe25aa069ca0a81a89a53a9cb2d22d45471067af280332e",
+            "gitBlob": "9acddc5a434c3244ea4b28c586047e422e50abbf"
+          },
+          "postimage": {
+            "bytes": 11104,
+            "sha256": "d5f22032b8730608ad55c202278f78d3c4eb6483d0de4c9778b77e08a3ea688e",
+            "gitBlob": "5d28257b3867825adee4fc09e10f996f6fcacbab"
+          }
+        }
+      ],
+      "inverse": {
+        "order": "reverse",
+        "exchange": "before and after",
+        "literalResult": {
+          "bytes": 8729,
+          "sha256": "7af9317e7575f02adfe811ff9fcade1472b3d7a65eda19af64451e22a74b0e33",
+          "gitBlob": "e795e2154900e1b7c006a765f76bfe568fa1da03"
+        }
+      },
+      "patch": {
+        "hunks": 6,
+        "added": 44,
+        "removed": 4
+      }
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/finance-pair-observation.ts",
+      "preimage": {
+        "bytes": 16776,
+        "sha256": "91aafd39be34b0fa812b4696486bbd79439f6bbc151d8d3febac755f88c51679",
+        "gitBlob": "baef3e2fe2169bc556d0358eac8cc74419a4b697",
+        "gitObjectStatus": "actual preimage"
+      },
+      "postimage": {
+        "bytes": 16803,
+        "sha256": "c875555ae63aaf80d97f02a15bd15dff01b7fbcc08ebf855ec4a703f0ccc3b85",
+        "gitBlob": "ae9f30104fab5f16413c6409f4b85f5b9cb4872c",
+        "gitObjectStatus": "created and read back literally"
+      },
+      "operations": [
+        {
+          "ordinal": 1,
+          "id": "pass-already-admitted-pair",
+          "kind": "replaceUnique",
+          "before": "          ? await observeRecords(before.records.refs, call, root.proof(call), authorizeRecords, current, work)",
+          "after": "          ? await observeRecords(before.records.refs, call, root.proof(call), authorizeRecords, current, work, parsed.value.scenarioRefs)",
+          "preimage": {
+            "bytes": 16776,
+            "sha256": "91aafd39be34b0fa812b4696486bbd79439f6bbc151d8d3febac755f88c51679",
+            "gitBlob": "baef3e2fe2169bc556d0358eac8cc74419a4b697"
+          },
+          "postimage": {
+            "bytes": 16803,
+            "sha256": "c875555ae63aaf80d97f02a15bd15dff01b7fbcc08ebf855ec4a703f0ccc3b85",
+            "gitBlob": "ae9f30104fab5f16413c6409f4b85f5b9cb4872c"
+          }
+        }
+      ],
+      "inverse": {
+        "order": "reverse",
+        "exchange": "before and after",
+        "literalResult": {
+          "bytes": 16776,
+          "sha256": "91aafd39be34b0fa812b4696486bbd79439f6bbc151d8d3febac755f88c51679",
+          "gitBlob": "baef3e2fe2169bc556d0358eac8cc74419a4b697"
+        }
+      },
+      "patch": {
+        "hunks": 1,
+        "added": 1,
+        "removed": 1
+      }
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/business-services.ts",
+      "preimage": {
+        "bytes": 80982,
+        "sha256": "176cbd4105a73e90d22d10de3b19443a14de6206001e9a2b4a5f6dcefc3d0688",
+        "gitBlob": "3be682e658192bd3fe9c14805fb9e15591f7cc80",
+        "gitObjectStatus": "actual preimage"
+      },
+      "postimage": {
+        "bytes": 82697,
+        "sha256": "efb5ac0de8b22969895688b4434fcfc713c7a2d76a33a825114ac69f05604acf",
+        "gitBlob": "52b19af5ce623b92190df013351295e0a56305d7",
+        "gitObjectStatus": "created and read back literally"
+      },
+      "operations": [
+        {
+          "ordinal": 1,
+          "id": "host-type-import",
+          "kind": "replaceUnique",
+          "before": "import type { PlannerSourceHost, PortResult } from \"../../../../modules/sucafina/Sucafinav1/product/contracts/ports.ts\"",
+          "after": "import type { DomainPortHost, PlannerSourceHost, PortResult } from \"../../../../modules/sucafina/Sucafinav1/product/contracts/ports.ts\"",
+          "preimage": {
+            "bytes": 80982,
+            "sha256": "176cbd4105a73e90d22d10de3b19443a14de6206001e9a2b4a5f6dcefc3d0688",
+            "gitBlob": "3be682e658192bd3fe9c14805fb9e15591f7cc80"
+          },
+          "postimage": {
+            "bytes": 80998,
+            "sha256": "6e0451faacae78f0e4e536a106889dba00c0d60c7d46fe2e2b57a0ec7865d98b",
+            "gitBlob": "4a86d68919ecdf88124413b1fd888d85eafdde3e"
+          }
+        },
+        {
+          "ordinal": 2,
+          "id": "private-work-query-import",
+          "kind": "replaceUnique",
+          "before": "import { createSfPlannerRecordProofScope, pinSfPlannerRecordReaders } from \"./planner-record-proof-scope.ts\"",
+          "after": "import { createSfPlannerRecordProofScope, pinSfPlannerRecordReaders, readSfPlannerRecordScenarioWork } from \"./planner-record-proof-scope.ts\"",
+          "preimage": {
+            "bytes": 80998,
+            "sha256": "6e0451faacae78f0e4e536a106889dba00c0d60c7d46fe2e2b57a0ec7865d98b",
+            "gitBlob": "4a86d68919ecdf88124413b1fd888d85eafdde3e"
+          },
+          "postimage": {
+            "bytes": 81031,
+            "sha256": "9de5b997064988752df71d16708b92dcde670f8632ac064d27651914d8cf4c3b",
+            "gitBlob": "a4483aa751706daad90ec257c099aeccadbf7da2"
+          }
+        },
+        {
+          "ordinal": 3,
+          "id": "factory-only-query-registry",
+          "kind": "replaceUnique",
+          "before": "const bindingWitnessSet = WeakMap.prototype.set\n\nexport function createSfBusinessServices",
+          "after": "const bindingWitnessSet = WeakMap.prototype.set\n\ntype PlannerScenarioWork = ReturnType<typeof readSfPlannerRecordScenarioWork>\ntype PlannerScenarioWorkQuery = (host: DomainPortHost, reader: unknown, references: readonly string[], call: TrustedDomainContext) => PlannerScenarioWork\nconst plannerScenarioWorkQueries = sfCanonicalCaptureRuntime() ? new BindingWitnessMap<object, PlannerScenarioWorkQuery>() : undefined\n\n/** Query only an actual business factory's private native work. No caller can register a substitute. */\nexport function readSfPlannerScenarioWork(business: object, host: DomainPortHost, reader: unknown, references: readonly string[], call: TrustedDomainContext): PlannerScenarioWork {\n  if (!plannerScenarioWorkQueries) return undefined\n  try {\n    const query: PlannerScenarioWorkQuery | undefined = bindingWitnessApply(bindingWitnessGet, plannerScenarioWorkQueries, [business])\n    return query?.(host, reader, references, call)\n  } catch { return false }\n}\n\nexport function createSfBusinessServices",
+          "preimage": {
+            "bytes": 81031,
+            "sha256": "9de5b997064988752df71d16708b92dcde670f8632ac064d27651914d8cf4c3b",
+            "gitBlob": "a4483aa751706daad90ec257c099aeccadbf7da2"
+          },
+          "postimage": {
+            "bytes": 81961,
+            "sha256": "653f63bbd4f9fd150f2d939ed5f4471e563c52623f749ef3c0ede9029b60e5ef",
+            "gitBlob": "c054ea83d251d9ffbda334f1b63a78f39f98c103"
+          }
+        },
+        {
+          "ordinal": 4,
+          "id": "capture-factory-scenario-reader",
+          "kind": "replaceUnique",
+          "before": "  const product = createPlannerProduct(plannerProductInput)\n",
+          "after": "  const product = createPlannerProduct(plannerProductInput)\n  const plannerScenarioReader = product.scenarios\n",
+          "preimage": {
+            "bytes": 81961,
+            "sha256": "653f63bbd4f9fd150f2d939ed5f4471e563c52623f749ef3c0ede9029b60e5ef",
+            "gitBlob": "c054ea83d251d9ffbda334f1b63a78f39f98c103"
+          },
+          "postimage": {
+            "bytes": 82011,
+            "sha256": "8b89b31c09c4e38a63fe855cdcebcf3daa3c5ff38972353f89555560d436b36f",
+            "gitBlob": "e60dbe3d57be4f5e1362756f05d5fc337179ec64"
+          }
+        },
+        {
+          "ordinal": 5,
+          "id": "retain-business-instance-privately",
+          "kind": "replaceUnique",
+          "before": "  return { host, authorizeCase, dashboardSources, dashboardRecords, dashboard, dashboardServices, dashboardDecisions, procurement, procurementScenarios, procurementDecisions, procurementConfirmation, procurementDossier, procurementQueueView, collaboration, planner, plannerProduct: product, plannerSources, registry, individual, contracts, cases, context, evidence, caseRecall, results, calculations, scenarioLookup, sourcingEvidence, operationIdentity, receipt, resolveCase, withCase, readSourceFences, lockedSourceFences, lockedDecisionStateDigest, descriptors, procurementSelections, forecastInputs, initializeAtlas,",
+          "after": "  const services = { host, authorizeCase, dashboardSources, dashboardRecords, dashboard, dashboardServices, dashboardDecisions, procurement, procurementScenarios, procurementDecisions, procurementConfirmation, procurementDossier, procurementQueueView, collaboration, planner, plannerProduct: product, plannerSources, registry, individual, contracts, cases, context, evidence, caseRecall, results, calculations, scenarioLookup, sourcingEvidence, operationIdentity, receipt, resolveCase, withCase, readSourceFences, lockedSourceFences, lockedDecisionStateDigest, descriptors, procurementSelections, forecastInputs, initializeAtlas,",
+          "preimage": {
+            "bytes": 82011,
+            "sha256": "8b89b31c09c4e38a63fe855cdcebcf3daa3c5ff38972353f89555560d436b36f",
+            "gitBlob": "e60dbe3d57be4f5e1362756f05d5fc337179ec64"
+          },
+          "postimage": {
+            "bytes": 82021,
+            "sha256": "06a197423c54f3ac67cdab2071589a5548eb2c31b00ab349ba84f75268f7333a",
+            "gitBlob": "6a48d0611dedadcadfe078468c242e20d7f1b6aa"
+          }
+        },
+        {
+          "ordinal": 6,
+          "id": "register-query-inside-own-factory",
+          "kind": "replaceUnique",
+          "before": "    dispose: () => { reviewCollaboration.dispose(); workBridge.current = undefined; plannerConfirmation.current = undefined; dashboardServices.dispose(); procurementDecisions?.dispose(); periods.clear(); evidence.current = undefined; canonicalPlannerAtlas = undefined; recall.current = undefined; decisionEvidence.current = undefined; atlasState.current = undefined; forecastCoverage.current = undefined; decisionDomain.current = undefined; plannerHolder.current = undefined; clearAtlasDescriptors() } }\n}",
+          "after": "    dispose: () => { reviewCollaboration.dispose(); workBridge.current = undefined; plannerConfirmation.current = undefined; dashboardServices.dispose(); procurementDecisions?.dispose(); periods.clear(); evidence.current = undefined; canonicalPlannerAtlas = undefined; recall.current = undefined; decisionEvidence.current = undefined; atlasState.current = undefined; forecastCoverage.current = undefined; decisionDomain.current = undefined; plannerHolder.current = undefined; clearAtlasDescriptors() } }\n  if (plannerScenarioWorkQueries) {\n    const query: PlannerScenarioWorkQuery = (candidateHost, reader, references, call) => {\n      const lease = readSfPlannerRecordScenarioWork(plannerRecordProof, references, call)\n      if (!lease) return lease\n      if (candidateHost !== host || reader !== plannerScenarioReader || product.scenarios !== plannerScenarioReader) return false\n      return Object.freeze({ current: () => candidateHost === host && reader === plannerScenarioReader &&\n        product.scenarios === plannerScenarioReader && lease.current() })\n    }\n    bindingWitnessApply(bindingWitnessSet, plannerScenarioWorkQueries, [services, query])\n  }\n  return services\n}",
+          "preimage": {
+            "bytes": 82021,
+            "sha256": "06a197423c54f3ac67cdab2071589a5548eb2c31b00ab349ba84f75268f7333a",
+            "gitBlob": "6a48d0611dedadcadfe078468c242e20d7f1b6aa"
+          },
+          "postimage": {
+            "bytes": 82697,
+            "sha256": "efb5ac0de8b22969895688b4434fcfc713c7a2d76a33a825114ac69f05604acf",
+            "gitBlob": "52b19af5ce623b92190df013351295e0a56305d7"
+          }
+        }
+      ],
+      "inverse": {
+        "order": "reverse",
+        "exchange": "before and after",
+        "literalResult": {
+          "bytes": 80982,
+          "sha256": "176cbd4105a73e90d22d10de3b19443a14de6206001e9a2b4a5f6dcefc3d0688",
+          "gitBlob": "3be682e658192bd3fe9c14805fb9e15591f7cc80"
+        }
+      },
+      "patch": {
+        "hunks": 6,
+        "added": 28,
+        "removed": 3
+      }
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/portfolio-comparison-scope.ts",
+      "preimage": {
+        "bytes": 23985,
+        "sha256": "4239d022a499250280de7b8eed31a7155a98db3fda15ef04248c88b08de64772",
+        "gitBlob": "b29b78a9d5d4159d1eec763e773ff34464e34821",
+        "gitObjectStatus": "actual preimage"
+      },
+      "postimage": {
+        "bytes": 24763,
+        "sha256": "70cd1c63226342d5e7fa5ce7fc81e1d752d109e4987a90f00f6c74f01fdff7cb",
+        "gitBlob": "a36e7efc3709dc03ef30be2c923efeb698ecde7d",
+        "gitObjectStatus": "created and read back literally"
+      },
+      "operations": [
+        {
+          "ordinal": 1,
+          "id": "private-business-query-import",
+          "kind": "replaceUnique",
+          "before": "import type { createSfBusinessServices } from \"./business-services.ts\"",
+          "after": "import { readSfPlannerScenarioWork, type createSfBusinessServices } from \"./business-services.ts\"",
+          "preimage": {
+            "bytes": 23985,
+            "sha256": "4239d022a499250280de7b8eed31a7155a98db3fda15ef04248c88b08de64772",
+            "gitBlob": "b29b78a9d5d4159d1eec763e773ff34464e34821"
+          },
+          "postimage": {
+            "bytes": 24012,
+            "sha256": "d3db4b17b7d98d77fe0d8707ae41d26c8aa9f94632968fa058ebdf110be85851",
+            "gitBlob": "d9b152c55a1b8740952ba9fa07d975746013811d"
+          }
+        },
+        {
+          "ordinal": 2,
+          "id": "full-reader-inside-original-logical-guards",
+          "kind": "replaceUnique",
+          "before": "    return reading.run({ scope, keys: new Set([...(ancestors ?? []), ...keys]) }, async () => {\n      const before = await scenarioFences(captured, call, scope, selected.value)",
+          "after": "    return reading.run({ scope, keys: new Set([...(ancestors ?? []), ...keys]) }, async () => {\n      const lease = scope.criteria ? readSfPlannerScenarioWork(input.business, host, scenarios, captured, call) : undefined\n      if (lease === false) return captured.map(denied)\n      if (lease) {\n        // This work already owns its native Finance witness. Keep the entire\n        // original sibling reader; only the logical memo's extra fences are bypassed.\n        if (!lease.current() || !current(call, scope) || digestSfValue(references) !== digestSfValue(captured)) return captured.map(denied)\n        const results = await resolvePlannerScenarioBatch(scenarios, captured, call)\n        return lease.current() && current(call, scope) && digestSfValue(references) === digestSfValue(captured)\n          ? results : captured.map(denied)\n      }\n      const before = await scenarioFences(captured, call, scope, selected.value)",
+          "preimage": {
+            "bytes": 24012,
+            "sha256": "d3db4b17b7d98d77fe0d8707ae41d26c8aa9f94632968fa058ebdf110be85851",
+            "gitBlob": "d9b152c55a1b8740952ba9fa07d975746013811d"
+          },
+          "postimage": {
+            "bytes": 24763,
+            "sha256": "70cd1c63226342d5e7fa5ce7fc81e1d752d109e4987a90f00f6c74f01fdff7cb",
+            "gitBlob": "a36e7efc3709dc03ef30be2c923efeb698ecde7d"
+          }
+        }
+      ],
+      "inverse": {
+        "order": "reverse",
+        "exchange": "before and after",
+        "literalResult": {
+          "bytes": 23985,
+          "sha256": "4239d022a499250280de7b8eed31a7155a98db3fda15ef04248c88b08de64772",
+          "gitBlob": "b29b78a9d5d4159d1eec763e773ff34464e34821"
+        }
+      },
+      "patch": {
+        "hunks": 2,
+        "added": 11,
+        "removed": 1
+      }
+    }
+  ],
+  "added": [
+    {
+      "path": "apps/cli/test/fixture/sucafina-planner-scenario-work.test.ts",
+      "precondition": "path absent at base; final tree application remains root-owned",
+      "postimage": {
+        "bytes": 20874,
+        "sha256": "393c480fba6c8f01885bf0497eae3f25faf824e0a071732b6d00346e4614d673",
+        "gitBlob": "b1f9ffd23c41ae9857b6cd79f538bb717a3abf11",
+        "gitObjectStatus": "created and read back literally"
+      },
+      "text": "import { expect, mock, test } from \"bun:test\"\nimport { Buffer } from \"node:buffer\"\nimport type { DomainPortHost, PortResult } from \"../../../../modules/sucafina/Sucafinav1/product/contracts/ports.ts\"\nimport type { PlannerScenarioHost } from \"../../../../modules/sucafina/Sucafinav1/product/planner/scenario-comparison-port.ts\"\n\ntype Receipt = {\n  schema: \"sf-planner-scenario-work-v1\"\n  qualification: false\n  pid: number\n  nativeFinanceWorks: number\n  positiveCanonicalBatches: number\n  absentCanonicalBatches: number\n  replacedFrameBatches: number\n  poisonedFrameBatches: number\n  mutatedPairBatches: number\n  refusedNestedWorks: number\n  outcomes: string[]\n}\n\n/** Only the child imports the business composition. Factory seams cannot leak\n * into the parent's already-loaded native consumers. */\nexport async function runSfPlannerScenarioWorkControl(file: string) {\n  const [{ AppProcess }, { LayerNode }, { expectSpawn }, { Effect }, { ChildProcess }, { Omni }] = await Promise.all([\n    import(\"@orchestra/core/process\"), import(\"@orchestra/core/effect/layer-node\"),\n    import(\"@orchestra/core/test/fixture/omni-expect\"), import(\"effect\"), import(\"effect/unstable/process\"),\n    import(\"@orchestra/core/omni\"),\n  ])\n  expectSpawn(file)\n  const before = Omni.snapshot()\n  const result = await Effect.runPromise(Effect.scoped(Effect.provide(Effect.gen(function* () {\n    const processes = yield* AppProcess.Service\n    return yield* processes.run(ChildProcess.make(process.execPath, [\"test\", import.meta.path, \"--timeout\", \"120000\"], {\n      cwd: import.meta.dir, extendEnv: true, env: { SF_PLANNER_SCENARIO_WORK_CHILD: \"1\" },\n      stdin: \"ignore\", stdout: \"pipe\", stderr: \"pipe\", killSignal: \"SIGTERM\", forceKillAfter: \"1 second\",\n    }), { timeout: 135_000, maxOutputBytes: 1_048_576, maxErrorBytes: 1_048_576 })\n  }), LayerNode.compile(AppProcess.node))))\n  const after = Omni.snapshot()\n  const stdout = result.stdout.toString(\"utf8\")\n  // Preserve child bytes before interpreting exit status or its one receipt.\n  console.info(\"SF_PLANNER_SCENARIO_WORK_OUTPUT \" + JSON.stringify({ schema: \"sf-child-output-v1\",\n    exitCode: result.exitCode, stdoutTruncated: result.stdoutTruncated, stderrTruncated: result.stderrTruncated,\n    stdoutBytes: result.stdout.length, stderrBytes: result.stderr.length,\n    stdoutBase64: result.stdout.toString(\"base64\"), stderrBase64: result.stderr.toString(\"base64\") }))\n  if (result.exitCode !== 0 || result.stdoutTruncated || result.stderrTruncated)\n    throw new Error(\"Planner scenario work child failed: \" + JSON.stringify({ exitCode: result.exitCode,\n      stdoutTruncated: result.stdoutTruncated, stderrTruncated: result.stderrTruncated }))\n  const prefix = \"SF_PLANNER_SCENARIO_WORK_LEASE \"\n  const lines = stdout.split(\"\\n\").filter((line) => line.startsWith(prefix))\n  const line = lines[0]\n  if (lines.length !== 1 || !line) throw new Error(\"The child must publish exactly one completed scenario-work receipt\")\n  const receipt: unknown = JSON.parse(line.slice(prefix.length))\n  if (!receipt || typeof receipt !== \"object\" || !(\"schema\" in receipt) || receipt.schema !== \"sf-planner-scenario-work-v1\" ||\n    !(\"qualification\" in receipt) || receipt.qualification !== false)\n    throw new Error(\"Invalid Planner scenario-work receipt\")\n  return { ...(receipt as Receipt), omniSpawns: after.spawns - before.spawns,\n    omniDelegations: after.delegations - before.delegations }\n}\n\nfunction gate() {\n  let release: (() => void) | undefined\n  const promise = new Promise<void>((resolve) => { release = resolve })\n  return { promise, release: () => {\n    if (!release) throw new Error(\"The test gate was not initialized\")\n    release()\n  } }\n}\n\nasync function nativeScenarioWork() {\n  const proofPath = new URL(\"../../src/sucafina-product/planner-record-proof-scope.ts\", import.meta.url).pathname\n  const productPath = new URL(\"../../../../modules/sucafina/Sucafinav1/product/planner/product.ts\", import.meta.url).pathname\n  const proofModule = await import(\"../../src/sucafina-product/planner-record-proof-scope.ts\")\n  const productModule = await import(\"../../../../modules/sucafina/Sucafinav1/product/planner/product.ts\")\n  const makeProof = proofModule.createSfPlannerRecordProofScope\n  const makeProduct = productModule.createPlannerProduct\n  type ProofScope = ReturnType<typeof makeProof>\n  const instances: { host: DomainPortHost; scope: ProofScope; readersCurrent: () => boolean }[] = []\n  let measuring = false, batches = 0, scalarReads = 0\n  let afterCanonical: (() => void | Promise<void>) | undefined\n  // The registry must see the original factory object, not a { observe, run }\n  // substitute. This seam observes construction and returns that object unchanged.\n  mock.module(proofPath, () => ({ ...proofModule, createSfPlannerRecordProofScope: (input: Parameters<typeof makeProof>[0]) => {\n    const scope = makeProof(input)\n    instances.push({ host: input.host, scope, readersCurrent: input.readersCurrent })\n    return scope\n  } }))\n  // Counting delegates are born before business captures the reader and methods.\n  // In the positive case they return the original Promise and preserve this.\n  // Only the negative interleaving cases await a test gate after the full reader.\n  mock.module(productPath, () => ({ ...productModule, createPlannerProduct: (input: Parameters<typeof makeProduct>[0]) => {\n    const product = makeProduct(input), scenarios = product.scenarios\n    if (scenarios) {\n      const resolve = scenarios.resolve, batch = scenarios.resolveMany\n      scenarios.resolve = function (this: typeof scenarios, ...args: Parameters<typeof resolve>): ReturnType<typeof resolve> {\n        if (measuring) scalarReads++\n        return Reflect.apply(resolve, this, args)\n      }\n      if (batch) scenarios.resolveMany = function (this: typeof scenarios, ...args: Parameters<typeof batch>): ReturnType<typeof batch> {\n        if (measuring) batches++\n        const hook = afterCanonical\n        afterCanonical = undefined\n        const result: ReturnType<typeof batch> = Reflect.apply(batch, this, args)\n        if (!hook) return result\n        return (async () => { const values = await result; await hook(); return values })()\n      }\n    }\n    return product\n  } }))\n\n  const { sensitivityObservationFixture, sensitivityOk } = await import(\"../../../../modules/sucafina/Sucafinav1/test/product/wp10/integration/sensitivity-observation-fixture.ts\")\n  const { compositionTestDeadline } = await import(\"../../../../modules/sucafina/Sucafinav1/test/product/wp10/integration/composition-test-deadline.ts\")\n  const { createSfPortfolioComparisonObservation } = await import(\"../../src/sucafina-product/portfolio-comparison-observation.ts\")\n  const { readSfPlannerScenarioWork } = await import(\"../../src/sucafina-product/business-services.ts\")\n  const { createSfPlannerCalculationRoot, readSfPlannerCalculationRootProof } = await import(\"../../src/sucafina-product/planner-calculation-root.ts\")\n  const { currentSfReadonlySnapshotScope, currentSfPlannerReadonlySnapshotScope } = await import(\"../../../../modules/sucafina/Sucafinav1/product/integration/source-lifecycle.ts\")\n  const { digestSfValue } = await import(\"../../../../modules/sucafina/Sucafinav1/product/contracts/canonical.ts\")\n  const { projectionDigest } = await import(\"../../../../modules/sucafina/Sucafinav1/product/planner/scenario-comparison-port.ts\")\n  const deadline = compositionTestDeadline(\"planner-scenario-work-lease\")\n  const outcomes: string[] = []\n  let nativeFinanceWorks = 0, positiveCanonicalBatches = 0, absentCanonicalBatches = 0\n  let replacedFrameBatches = 0, poisonedFrameBatches = 0, mutatedPairBatches = 0, refusedNestedWorks = 0\n  try {\n    const native = await deadline.phase(\"native-fixture\", () =>\n      sensitivityObservationFixture(deadline, \"all\", \"lte\", { plannerRecordProof: true }))\n    const host = native.authority.host\n    const selected = instances.filter((entry) => entry.host === host)\n    expect(selected).toHaveLength(1)\n    const instance = selected[0]\n    if (!instance) throw new Error(\"The actual business record scope must have been constructed\")\n    expect(instance.readersCurrent()).toBe(true)\n    expect(Object.keys(instance.scope)).toEqual([\"observe\", \"run\"])\n    const scenarios = native.business.plannerProduct.scenarios\n    const observed = native.portfolio.observedScenarios\n    if (!scenarios?.resolveMany || !observed?.resolveMany) throw new Error(\"The actual complete sibling reader is required\")\n    const readMany = observed.resolveMany\n    const pair = { scenarioRefs: [...native.references], criteria: [\"cost\"] }\n    expect(pair.scenarioRefs).toHaveLength(2)\n    const request = () => new Request(native.transport.url, { method: \"POST\", signal: deadline.signal,\n      headers: { origin: new URL(native.transport.url).origin } })\n    const digest = digestSfValue(pair)\n    const call = sensitivityOk(await native.authority.ui.admit(request(), \"sf_scenario_compare\", digest))\n    const otherCall = sensitivityOk(await native.authority.ui.admit(request(), \"sf_scenario_compare\", digest))\n    deadline.own(() => native.authority.ui.finish(call))\n    deadline.own(() => native.authority.ui.finish(otherCall))\n    expect(await native.authority.ui.validate(call, \"sf_scenario_compare\", digest)).toBe(true)\n    expect(await native.authority.ui.validate(otherCall, \"sf_scenario_compare\", digest)).toBe(true)\n    const root = createSfPlannerCalculationRoot({ host })\n    type Proof = NonNullable<ReturnType<typeof root.proof>>\n    type Lease = Exclude<ReturnType<typeof readSfPlannerScenarioWork>, false | undefined>\n    type Results = Awaited<ReturnType<NonNullable<PlannerScenarioHost[\"resolveMany\"]>>>\n    const within = <Value>(work: () => Promise<PortResult<Value>>) => native.business.withCase(call, native.caseRef, {}, () =>\n      native.portfolio.withComparisonObservation(call, work))\n    const lookup = (references: readonly string[] = pair.scenarioRefs) =>\n      readSfPlannerScenarioWork(native.business, host, scenarios, references, call)\n    const read = (references: readonly string[] = pair.scenarioRefs) => readMany.call(observed, references, call)\n    const checkValues = (values: Results) => {\n      expect(values).toHaveLength(2)\n      expect(values.every((value) => value.status === \"ok\")).toBe(true)\n      const actual = values.map((value) => sensitivityOk(value))\n      expect(actual.map((value) => value.source.refId)).toEqual(native.sources.map((value) => value.refId))\n      expect(actual.map((value) => value.result.knownSubtotal)).toEqual([120, 100])\n      expect(actual.every((value) => value.source.kind === \"record\" && value.result.costCoverage.coverageState === \"pending\")).toBe(true)\n      return actual\n    }\n    const physical = async <Value>(work: (proof: Proof) => Promise<PortResult<Value>>) => within(async () => {\n      const prepared = await root.prepare(call, async () => true, () => true)\n      if (!prepared) throw new Error(\"The actual physical root must be prepared\")\n      return prepared.run(async () => {\n        const proof = root.proof(call), owner = proof && readSfPlannerCalculationRootProof(proof, host, call)\n        if (!proof || !owner || !owner.current() || !owner.bytesIdentity) throw new Error(\"The real native owner is required\")\n        return work(proof)\n      })\n    })\n    const runFrame = <Value>(proof: Proof, work: () => Promise<PortResult<Value>>) =>\n      instance.scope.run(native.sources, call, proof, () => host.revalidate(call), () => true, work, pair.scenarioRefs)\n\n    await deadline.phase(\"absent-retains-logical-memo\", async () => {\n      expect(lookup()).toBeUndefined()\n      const result = await within(async () => {\n        expect(lookup()).toBeUndefined()\n        const start = batches\n        measuring = true\n        try {\n          const first = checkValues(await read())\n          const afterFirst = batches\n          expect(afterFirst - start).toBe(1)\n          const second = checkValues(await read())\n          expect(second).toEqual(first)\n          expect(batches).toBe(afterFirst)\n          absentCanonicalBatches = batches - start\n          return { status: \"ok\", value: true }\n        } finally { measuring = false }\n      })\n      expect(sensitivityOk(result)).toBe(true)\n      outcomes.push(\"absent-keeps-original-logical-route\")\n    })\n\n    await deadline.phase(\"real-finance-exact-work-and-canonical-reader\", async () => {\n      const observation = createSfPortfolioComparisonObservation({ authority: native.authority,\n        business: native.business, rules: native.portfolio.rules })\n      let retained: Lease | undefined\n      const result = await within(() => observation.scenarios(pair, call, async () => {\n        nativeFinanceWorks++\n        const generic = currentSfReadonlySnapshotScope(native.persistence)\n        const planner = currentSfPlannerReadonlySnapshotScope(native.persistence)\n        expect(!!generic && generic.current()).toBe(true)\n        expect(!!planner && planner.current()).toBe(true)\n        expect(planner?.identity).toBe(generic?.identity)\n        expect(planner?.bytesIdentity).toBe(generic?.bytesIdentity)\n        const lease = lookup()\n        if (!lease) throw new Error(\"The actual Finance work must issue its exact private lease\")\n        retained = lease\n        expect(lease.current()).toBe(true)\n        expect(readSfPlannerScenarioWork({ ...native.business }, host, scenarios, pair.scenarioRefs, call)).toBeUndefined()\n        expect(readSfPlannerScenarioWork(native.business, { ...host }, scenarios, pair.scenarioRefs, call)).toBe(false)\n        expect(readSfPlannerScenarioWork(native.business, host, { ...scenarios }, pair.scenarioRefs, call)).toBe(false)\n        expect(readSfPlannerScenarioWork(native.business, host, scenarios, pair.scenarioRefs, otherCall)).toBe(false)\n        expect(lookup([...pair.scenarioRefs].reverse())).toBeUndefined()\n        expect(proofModule.readSfPlannerRecordScenarioWork({ ...instance.scope }, pair.scenarioRefs, call)).toBeUndefined()\n        expect(lease.current()).toBe(true)\n        const start = batches\n        measuring = true\n        try {\n          const first = checkValues(await read())\n          expect(batches - start).toBe(1)\n          const second = checkValues(await read())\n          const comparable = (values: typeof first) => values.map((value) => ({ ...value, projection: projectionDigest(value.projection) }))\n          expect(comparable(second)).toEqual(comparable(first))\n          expect(second[0]).not.toBe(first[0])\n          expect(batches - start).toBe(2)\n          expect(scalarReads).toBe(0)\n          expect(lease.current()).toBe(true)\n          positiveCanonicalBatches = batches - start\n          return { status: \"ok\", value: true }\n        } finally { measuring = false }\n      }))\n      expect(sensitivityOk(result)).toBe(true)\n      if (!retained) throw new Error(\"The real Finance work did not return\")\n      expect(retained.current()).toBe(false)\n      expect(nativeFinanceWorks).toBe(1)\n      expect(instance.readersCurrent()).toBe(true)\n      expect(lookup()).toBeUndefined()\n      outcomes.push(\"real-finance-owner\", \"original-factory-reader\", \"full-reader-once-per-call\",\n        \"unregistered-scope-absent\", \"foreign-host-reader-call-refused\", \"ordered-pair-only\", \"work-lease-closes\")\n    })\n\n    await deadline.phase(\"closed-frame-cannot-be-replaced-during-reader-await\", async () => {\n      const entered = gate(), release = gate()\n      let pending: Promise<Results> | undefined\n      let oldLease: Lease | undefined, nextLease: Lease | undefined, values: Results | undefined\n      const start = batches\n      const result = await physical(async (proof) => {\n        const first = await runFrame(proof, async () => {\n          const lease = lookup()\n          if (!lease) throw new Error(\"The first actual record frame must be admitted\")\n          oldLease = lease\n          measuring = true\n          afterCanonical = async () => { entered.release(); await release.promise }\n          pending = read()\n          const paused = await Promise.race([entered.promise.then(() => true), pending.then(() => false)])\n          if (!paused) throw new Error(\"The original full reader must reach the controlled pause\")\n          return { status: \"ok\", value: true }\n        })\n        if (first.status !== \"ok\") return first\n        return runFrame(proof, async () => {\n          const lease = lookup()\n          if (!lease || !oldLease || !pending) throw new Error(\"The replacement frame and suspended read are required\")\n          nextLease = lease\n          expect(lease.current()).toBe(true)\n          expect(oldLease.current()).toBe(false)\n          release.release()\n          values = await pending\n          expect(lease.current()).toBe(true)\n          return { status: \"ok\", value: true }\n        })\n      }).finally(async () => {\n        release.release(); measuring = false; afterCanonical = undefined\n        if (pending) await pending\n      })\n      // Assertions on the refusal live outside run's intentionally absorbing catch.\n      expect(sensitivityOk(result)).toBe(true)\n      expect(values).toEqual(pair.scenarioRefs.map(() => ({ status: \"denied\", reason: \"portfolio-comparison-invocation-unavailable\" })))\n      if (!oldLease || !nextLease) throw new Error(\"Both exact frames must have existed\")\n      expect(oldLease.current()).toBe(false)\n      expect(nextLease.current()).toBe(false)\n      replacedFrameBatches = batches - start\n      expect(replacedFrameBatches).toBe(1)\n      outcomes.push(\"exact-frame-not-compatible-replacement\", \"late-read-denied-without-replay\")\n    })\n\n    await deadline.phase(\"nested-record-work-poisons-instead-of-replaying\", async () => {\n      let nested: PortResult<boolean> | undefined, values: Results | undefined\n      const start = batches\n      const result = await physical((proof) => runFrame(proof, async () => {\n        const lease = lookup()\n        if (!lease) throw new Error(\"The frame must be admitted before the nested refusal\")\n        measuring = true\n        afterCanonical = async () => {\n          nested = await runFrame(proof, async () => { refusedNestedWorks++; return { status: \"ok\", value: true } })\n        }\n        values = await read()\n        return { status: \"ok\", value: true }\n      })).finally(() => { measuring = false; afterCanonical = undefined })\n      expect(result.status).not.toBe(\"ok\")\n      expect(nested).toEqual({ status: \"unavailable\", reason: \"planner-record-proof-unavailable\" })\n      expect(values).toEqual(pair.scenarioRefs.map(() => ({ status: \"denied\", reason: \"portfolio-comparison-invocation-unavailable\" })))\n      expect(refusedNestedWorks).toBe(0)\n      poisonedFrameBatches = batches - start\n      expect(poisonedFrameBatches).toBe(1)\n      outcomes.push(\"reentrant-frame-denied-without-work-or-replay\")\n    })\n\n    await deadline.phase(\"ordered-input-remains-current-after-full-reader\", async () => {\n      const references = [...pair.scenarioRefs]\n      let values: Results | undefined\n      const start = batches\n      const result = await physical((proof) => runFrame(proof, async () => {\n        const lease = lookup()\n        if (!lease) throw new Error(\"The native frame must be admitted before input mutation\")\n        measuring = true\n        afterCanonical = () => { references.reverse() }\n        values = await read(references)\n        return { status: \"ok\", value: true }\n      })).finally(() => { measuring = false; afterCanonical = undefined })\n      expect(sensitivityOk(result)).toBe(true)\n      expect(references).toEqual([...pair.scenarioRefs].reverse())\n      expect(values).toEqual(pair.scenarioRefs.map(() => ({ status: \"denied\", reason: \"portfolio-comparison-invocation-unavailable\" })))\n      mutatedPairBatches = batches - start\n      expect(mutatedPairBatches).toBe(1)\n      outcomes.push(\"caller-pair-change-denied-after-await\")\n    })\n    expect(instance.readersCurrent()).toBe(true)\n    expect(root.proof(call)).toBeUndefined()\n    expect(currentSfReadonlySnapshotScope(native.persistence)).toBeUndefined()\n    expect(lookup()).toBeUndefined()\n  } finally { measuring = false; afterCanonical = undefined; await deadline.close() }\n  outcomes.push(\"native-resources-closed\")\n  const receipt: Receipt = { schema: \"sf-planner-scenario-work-v1\", qualification: false, pid: process.pid,\n    nativeFinanceWorks, positiveCanonicalBatches, absentCanonicalBatches, replacedFrameBatches,\n    poisonedFrameBatches, mutatedPairBatches, refusedNestedWorks, outcomes }\n  const line = \"SF_PLANNER_SCENARIO_WORK_LEASE \" + JSON.stringify(receipt)\n  expect(Buffer.byteLength(line + \"\\n\", \"utf8\")).toBeLessThanOrEqual(8_192)\n  console.info(line)\n}\n\nif (process.env.SF_PLANNER_SCENARIO_WORK_CHILD === \"1\") {\n  test(\"The exact native scenario work selects the full canonical reader and refuses lost leases without replay\",\n    nativeScenarioWork, 120_000)\n}\n",
+      "inverse": "remove this exact new file"
+    },
+    {
+      "path": "apps/cli/test/sucafina-planner-scenario-work.test.ts",
+      "precondition": "path absent at base; final tree application remains root-owned",
+      "postimage": {
+        "bytes": 1896,
+        "sha256": "0c9bf5cee6f9aacf5c507c89b9ae4e17020d0522858396651e747a8c9fe52467",
+        "gitBlob": "0dd289777e88e2a344bff30989bbe78322db4c9e",
+        "gitObjectStatus": "created and read back literally"
+      },
+      "text": "import { expect, test } from \"bun:test\"\nimport { Buffer } from \"node:buffer\"\nimport { runSfPlannerScenarioWorkControl } from \"./fixture/sucafina-planner-scenario-work.test.ts\"\n\n/** A native composition control in one isolated child, not installed UI qualification. */\ntest(\"Planner scenario work keeps exact native ownership and the complete canonical sibling reader\", async () => {\n  const receipt = await runSfPlannerScenarioWorkControl(import.meta.path)\n  expect(receipt.schema).toBe(\"sf-planner-scenario-work-v1\")\n  expect(receipt.qualification).toBe(false)\n  expect(receipt.omniSpawns).toBe(1)\n  expect(receipt.omniDelegations).toBe(0)\n  expect({ nativeFinanceWorks: receipt.nativeFinanceWorks, positiveCanonicalBatches: receipt.positiveCanonicalBatches,\n    absentCanonicalBatches: receipt.absentCanonicalBatches, replacedFrameBatches: receipt.replacedFrameBatches,\n    poisonedFrameBatches: receipt.poisonedFrameBatches, mutatedPairBatches: receipt.mutatedPairBatches,\n    refusedNestedWorks: receipt.refusedNestedWorks }).toEqual({\n    nativeFinanceWorks: 1, positiveCanonicalBatches: 2, absentCanonicalBatches: 1,\n    replacedFrameBatches: 1, poisonedFrameBatches: 1, mutatedPairBatches: 1, refusedNestedWorks: 0,\n  })\n  expect(receipt.outcomes).toEqual([\n    \"absent-keeps-original-logical-route\", \"real-finance-owner\", \"original-factory-reader\", \"full-reader-once-per-call\",\n    \"unregistered-scope-absent\", \"foreign-host-reader-call-refused\", \"ordered-pair-only\", \"work-lease-closes\",\n    \"exact-frame-not-compatible-replacement\", \"late-read-denied-without-replay\",\n    \"reentrant-frame-denied-without-work-or-replay\", \"caller-pair-change-denied-after-await\", \"native-resources-closed\",\n  ])\n  const line = \"SF_PLANNER_SCENARIO_WORK_LEASE \" + JSON.stringify(receipt) + \"\\n\"\n  expect(Buffer.byteLength(line, \"utf8\")).toBeLessThanOrEqual(8_192)\n  process.stdout.write(line)\n}, 150_000)\n",
+      "inverse": "remove this exact new file"
+    }
+  ],
+  "patches": {
+    "sourceOnly": {
+      "bytes": 17420,
+      "sha256": "f72773546fc3a75b50e633604aad01db1daacebddba2300db89f9112aff9bc35",
+      "gitBlob": "4e31fadc42703c319eed2709546325afc52c1984",
+      "gitObjectStatus": "created and read back literally",
+      "files": 4,
+      "hunks": 15,
+      "added": 84,
+      "removed": 9
+    },
+    "full": {
+      "bytes": 41191,
+      "sha256": "a471a5955a335c24a13a14d2f09e10dea092c1d2f7ff6ae222641863d858ccc3",
+      "gitBlob": "c32260803e0880c542f862368f0cb8f4798b5f16",
+      "gitObjectStatus": "created and read back literally",
+      "files": 6,
+      "hunks": 17,
+      "added": 460,
+      "removed": 9
+    }
+  },
+  "authorDataChecks": {
+    "everyBeforeUnique": true,
+    "everyAfterUniqueOnReverse": true,
+    "intermediateFingerprintsRecomputed": true,
+    "sourceForwardLiteral": true,
+    "sourceInverseLiteral": true,
+    "eachPatchForwardLiteral": true,
+    "eachPatchInverseLiteral": true,
+    "fullPatchContainsExactlySixPaths": true,
+    "repositoryExecution": 0,
+    "sourceImportsExecuted": 0,
+    "typechecksExecuted": 0,
+    "testsExecuted": 0,
+    "treesCreated": 0,
+    "commitsCreated": 0,
+    "refsChanged": 0,
+    "runsDispatched": 0,
+    "originalLogGets": 0,
+    "zipGets": 0
+  },
+  "preservation": {
+    "recordScopeShape": [
+      "observe",
+      "run"
+    ],
+    "runNewLastArgument": "optional scenarioRefs",
+    "scalarReader": "literal",
+    "criteriaFalse": "does not query new gate; original route literal",
+    "logicalAbsent": "original scenarioFences/memo body literal",
+    "logicalAdmitted": "one full resolvePlannerScenarioBatch; exact captured lease and original current/reference checks before and after await; no fallback after admission",
+    "recordObserve": "literal",
+    "finance": "only already-decoded scenarioRefs forwarded after existing witness",
+    "canonicalProducerFiles": "unchanged"
+  },
+  "noRuntimeResultClaim": true
+}

@@ -1,0 +1,1169 @@
+{
+  "schema": "sf613-c24-independent-static-review-v1",
+  "status": "STATIC_ACCEPTED_NO_EXECUTION",
+  "reviewer": "/root/focal_migration",
+  "reviewedAtUTC": "2026-11-28 18:19:03 UTC",
+  "repository": "gustavomhss/Orchestra-SF",
+  "scope": "Independent static review of four product changes, two added controls, their complete reversible package, and the root-owned focal carrier. No future source/snapshot object or run is accepted by this receipt.",
+  "base": {
+    "source": "cc387c4b707f3b110a787634293d9ee93825fb58",
+    "sourceTree": "570ca2fb9e2efe055016f8bd1002b63c8d81879f"
+  },
+  "artifacts": {
+    "sourceDerivation": {
+      "gitBlob": "4b77dc50060c2d586cd300171e3b020e0d1b635d",
+      "bytes": 53201,
+      "sha256": "9e3efdb794603b26259d5eb28c9bea2eaaad15552cbb46f229e4e9b957fe9693",
+      "LF": 551
+    },
+    "sourceOnlyPatch": {
+      "gitBlob": "4e31fadc42703c319eed2709546325afc52c1984",
+      "bytes": 17420,
+      "sha256": "f72773546fc3a75b50e633604aad01db1daacebddba2300db89f9112aff9bc35",
+      "LF": 222
+    },
+    "fullSourcePatch": {
+      "gitBlob": "c32260803e0880c542f862368f0cb8f4798b5f16",
+      "bytes": 41191,
+      "sha256": "a471a5955a335c24a13a14d2f09e10dea092c1d2f7ff6ae222641863d858ccc3",
+      "LF": 608
+    },
+    "bounds": {
+      "gitBlob": "07af94a4186e611c3cb588c345dc1828e73f202f",
+      "bytes": 14885,
+      "sha256": "99bba6e394a9d0dbdc9ccae6f78ae65f1431345c69034e04c3c20af8b422a6aa",
+      "LF": 241
+    },
+    "manifest": {
+      "gitBlob": "c699b3f8b42dfda8d970316d1464a7fcf0036140",
+      "bytes": 13293,
+      "sha256": "bbac9500b7ced9cd47fd3f5ee19fcc5621304e2a50262ca7fc78271841e3a5b1",
+      "LF": 300
+    },
+    "carrier": {
+      "gitBlob": "abacff5586d284f5be2a5e2122da0d605c1da394",
+      "bytes": 19395,
+      "sha256": "709f578d6ebeced43280bb0de8ff21b0d933503dc7978741a5e4975436dd9e48",
+      "LF": 262
+    },
+    "carrierPatch": {
+      "gitBlob": "a6e69d6b571751eeec8334afdcf8bd7ebc92be8b",
+      "bytes": 9659,
+      "sha256": "5fe291f0857214a49b2f724395ffe4e59ac22eb36f7bf06384e1ff3df398694b",
+      "LF": 112
+    },
+    "carrierDerivation": {
+      "gitBlob": "f8c5390f3569532840d642e51f8dde68bfb18a7d",
+      "bytes": 23170,
+      "sha256": "d4846b2944f6e80f8d917d74abd10586253a670ee42345cffeee10b45b4f1a1f",
+      "LF": 308
+    },
+    "carrierBase": {
+      "gitBlob": "4b47bbb5f7376ea8418ecf901a0e5df2cc8ba00f",
+      "bytes": 15777,
+      "sha256": "47f040faf95f409fe4dd248585d31d2e428bbc0f791adb4bd00851bf90e02a24",
+      "LF": 221
+    },
+    "inheritedGroupsCarrier": {
+      "gitBlob": "6e621343ac701b2017654ff2228011df48793c1a",
+      "bytes": 20047,
+      "sha256": "2dbe18196ab07448ebe8afb041823b604ba738391ddedeb44081d2f4555a72c3",
+      "LF": 369
+    },
+    "inheritedGroupsPeer": {
+      "gitBlob": "3dbfe9a24501577890c0c2d5bbfd057d7dddb20c",
+      "bytes": 12803,
+      "sha256": "b23c1c8ab69271e7e399f9dcfc7de782afd03b4e91b5bf9db98de14128e81e59",
+      "LF": 400
+    }
+  },
+  "source": [
+    {
+      "path": "apps/cli/src/sucafina-product/planner-record-proof-scope.ts",
+      "preimage": {
+        "bytes": 8729,
+        "sha256": "7af9317e7575f02adfe811ff9fcade1472b3d7a65eda19af64451e22a74b0e33",
+        "gitBlob": "e795e2154900e1b7c006a765f76bfe568fa1da03"
+      },
+      "postimage": {
+        "bytes": 11104,
+        "sha256": "d5f22032b8730608ad55c202278f78d3c4eb6483d0de4c9778b77e08a3ea688e",
+        "gitBlob": "5d28257b3867825adee4fc09e10f996f6fcacbab"
+      },
+      "uniqueAnchors": 10
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/finance-pair-observation.ts",
+      "preimage": {
+        "bytes": 16776,
+        "sha256": "91aafd39be34b0fa812b4696486bbd79439f6bbc151d8d3febac755f88c51679",
+        "gitBlob": "baef3e2fe2169bc556d0358eac8cc74419a4b697"
+      },
+      "postimage": {
+        "bytes": 16803,
+        "sha256": "c875555ae63aaf80d97f02a15bd15dff01b7fbcc08ebf855ec4a703f0ccc3b85",
+        "gitBlob": "ae9f30104fab5f16413c6409f4b85f5b9cb4872c"
+      },
+      "uniqueAnchors": 1
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/business-services.ts",
+      "preimage": {
+        "bytes": 80982,
+        "sha256": "176cbd4105a73e90d22d10de3b19443a14de6206001e9a2b4a5f6dcefc3d0688",
+        "gitBlob": "3be682e658192bd3fe9c14805fb9e15591f7cc80"
+      },
+      "postimage": {
+        "bytes": 82697,
+        "sha256": "efb5ac0de8b22969895688b4434fcfc713c7a2d76a33a825114ac69f05604acf",
+        "gitBlob": "52b19af5ce623b92190df013351295e0a56305d7"
+      },
+      "uniqueAnchors": 6
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/portfolio-comparison-scope.ts",
+      "preimage": {
+        "bytes": 23985,
+        "sha256": "4239d022a499250280de7b8eed31a7155a98db3fda15ef04248c88b08de64772",
+        "gitBlob": "b29b78a9d5d4159d1eec763e773ff34464e34821"
+      },
+      "postimage": {
+        "bytes": 24763,
+        "sha256": "70cd1c63226342d5e7fa5ce7fc81e1d752d109e4987a90f00f6c74f01fdff7cb",
+        "gitBlob": "a36e7efc3709dc03ef30be2c923efeb698ecde7d"
+      },
+      "uniqueAnchors": 2
+    }
+  ],
+  "controls": [
+    {
+      "path": "apps/cli/test/fixture/sucafina-planner-scenario-work.test.ts",
+      "postimage": {
+        "bytes": 20874,
+        "sha256": "393c480fba6c8f01885bf0497eae3f25faf824e0a071732b6d00346e4614d673",
+        "gitBlob": "b1f9ffd23c41ae9857b6cd79f538bb717a3abf11"
+      },
+      "role": "isolated child fixture",
+      "declarations": 1
+    },
+    {
+      "path": "apps/cli/test/sucafina-planner-scenario-work.test.ts",
+      "postimage": {
+        "bytes": 1896,
+        "sha256": "0c9bf5cee6f9aacf5c507c89b9ae4e17020d0522858396651e747a8c9fe52467",
+        "gitBlob": "0dd289777e88e2a344bff30989bbe78322db4c9e"
+      },
+      "role": "whole-file parent",
+      "declarations": 1
+    }
+  ],
+  "reconstruction": {
+    "sourceAnchors": {
+      "count": 19,
+      "allUnique": true,
+      "allForwardExact": true,
+      "allInverseExact": true,
+      "intermediateFingerprintsMatched": true,
+      "intermediatesNotFetchedAsObjects": true
+    },
+    "sourceOnlyPatch": {
+      "files": 4,
+      "hunks": 15,
+      "addedLines": 84,
+      "removedLines": 9,
+      "deltaBytes": 4895,
+      "deltaLF": 75,
+      "forwardExact": true,
+      "inverseExact": true
+    },
+    "fullPatch": {
+      "files": 6,
+      "modified": 4,
+      "added": 2,
+      "hunks": 17,
+      "addedLines": 460,
+      "removedLines": 9,
+      "deltaBytes": 27665,
+      "deltaLF": 451,
+      "forwardExact": true,
+      "inverseExact": true
+    },
+    "perPath": [
+      {
+        "path": "apps/cli/src/sucafina-product/planner-record-proof-scope.ts",
+        "kind": "modify",
+        "preimage": "e795e2154900e1b7c006a765f76bfe568fa1da03",
+        "postimage": "5d28257b3867825adee4fc09e10f996f6fcacbab",
+        "hunks": 6,
+        "forwardExact": true,
+        "inverseExact": true
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/finance-pair-observation.ts",
+        "kind": "modify",
+        "preimage": "baef3e2fe2169bc556d0358eac8cc74419a4b697",
+        "postimage": "ae9f30104fab5f16413c6409f4b85f5b9cb4872c",
+        "hunks": 1,
+        "forwardExact": true,
+        "inverseExact": true
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/business-services.ts",
+        "kind": "modify",
+        "preimage": "3be682e658192bd3fe9c14805fb9e15591f7cc80",
+        "postimage": "52b19af5ce623b92190df013351295e0a56305d7",
+        "hunks": 6,
+        "forwardExact": true,
+        "inverseExact": true
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-comparison-scope.ts",
+        "kind": "modify",
+        "preimage": "b29b78a9d5d4159d1eec763e773ff34464e34821",
+        "postimage": "a36e7efc3709dc03ef30be2c923efeb698ecde7d",
+        "hunks": 2,
+        "forwardExact": true,
+        "inverseExact": true
+      },
+      {
+        "path": "apps/cli/test/fixture/sucafina-planner-scenario-work.test.ts",
+        "kind": "add",
+        "preimage": null,
+        "postimage": "b1f9ffd23c41ae9857b6cd79f538bb717a3abf11",
+        "hunks": 1,
+        "forwardExact": true,
+        "inverseExact": true
+      },
+      {
+        "path": "apps/cli/test/sucafina-planner-scenario-work.test.ts",
+        "kind": "add",
+        "preimage": null,
+        "postimage": "0dd289777e88e2a344bff30989bbe78322db4c9e",
+        "hunks": 1,
+        "forwardExact": true,
+        "inverseExact": true
+      }
+    ],
+    "preimagesResolvedAgainstBase": true,
+    "addedPathsAbsentAtBase": [
+      {
+        "path": "apps/cli/test/fixture/sucafina-planner-scenario-work.test.ts",
+        "parentTree": "f4d268326af2ae64a3c35d4c8c7e465eead81138",
+        "absent": true
+      },
+      {
+        "path": "apps/cli/test/sucafina-planner-scenario-work.test.ts",
+        "parentTree": "29adf3d3ce3e264321f60112c1d354313c5fa7a9",
+        "absent": true
+      }
+    ],
+    "carrierAnchors": {
+      "rows": 12,
+      "replacementOccurrences": 16,
+      "forwardExact": true,
+      "inverseExact": true
+    },
+    "carrierPatch": {
+      "files": 1,
+      "hunks": 7,
+      "addedLines": 52,
+      "removedLines": 11,
+      "deltaBytes": 3618,
+      "deltaLF": 41,
+      "forwardExact": true,
+      "inverseExact": true
+    }
+  },
+  "semanticReview": [
+    {
+      "id": "private-factory-registration",
+      "pass": true,
+      "conclusion": "Both queried registries are private WeakMaps populated only by their actual factories; the exports query and do not register objects."
+    },
+    {
+      "id": "original-return-shape",
+      "pass": true,
+      "conclusion": "The record scope retains exactly { observe, run }; its new final run argument is optional. Existing structural wiring remains valid and exercises the absent route."
+    },
+    {
+      "id": "criteria-only",
+      "pass": true,
+      "conclusion": "Only criteria=true resolveMany queries the lease, after existing active/current/selected-case/duplicate-reference/ancestry guards."
+    },
+    {
+      "id": "scalar-and-criteria-false",
+      "pass": true,
+      "conclusion": "The scalar body and criteria=false original branch remain literal."
+    },
+    {
+      "id": "exact-frame-lease",
+      "pass": true,
+      "conclusion": "A lease captures the exact private Frame, workOpen, call and frozen ordered pair; current checks require that same Frame in ALS and retain a sticky failure latch."
+    },
+    {
+      "id": "no-compatible-frame-substitution",
+      "pass": true,
+      "conclusion": "A later frame with matching fields cannot replace the captured Frame."
+    },
+    {
+      "id": "native-current-proofs",
+      "pass": true,
+      "conclusion": "Existing native root/proof/current/readers/Finance witness checks remain in the admission and egress chain; criteria alone does not confer admission."
+    },
+    {
+      "id": "business-reader-identity",
+      "pass": true,
+      "conclusion": "The actual services object, exact host and original product.scenarios object must match factory-captured identities; product reader mutation denies the current query."
+    },
+    {
+      "id": "absent-versus-invalid",
+      "pass": true,
+      "conclusion": "Absent eligibility retains the original logical memo/fences/full-producer body. Invalid admission denies; it does not replay or fall back."
+    },
+    {
+      "id": "full-canonical-work",
+      "pass": true,
+      "conclusion": "The admitted branch invokes the complete original resolvePlannerScenarioBatch once, then checks the same lease and original caller-reference digest after the await."
+    },
+    {
+      "id": "complete-reader-unchanged",
+      "pass": true,
+      "conclusion": "Canonical array/cardinality/per-entry clones and stored-reader initial/final results, complete cases, source and coverage checks remain unchanged."
+    },
+    {
+      "id": "finance-line-only",
+      "pass": true,
+      "conclusion": "Finance only forwards the already parsed ordered pair as the optional last argument; its callbacks, receivers, 30 await tokens, witnesses, fallback and fresh egress remain unchanged."
+    },
+    {
+      "id": "work-lifetime",
+      "pass": true,
+      "conclusion": "Record workOpen is opened around the original awaited work and closed before final acceptance and again in finally; original pending/busy/cleanup checks remain."
+    },
+    {
+      "id": "positive-native-composition",
+      "pass": true,
+      "conclusion": "The new positive uses the original registered scope/business and real Finance/native readonly owner. Factory-time transparent delegates count full canonical calls before pinning; they are a declared test seam."
+    },
+    {
+      "id": "positive-once-values",
+      "pass": true,
+      "conclusion": "The positive requires two full reader bodies, one per sibling call, zero scalar calls, original Promise/receiver on the positive path, ordered canonical values and detached returned objects."
+    },
+    {
+      "id": "absent-cold-warm",
+      "pass": true,
+      "conclusion": "The absent route checks original cold/warm canonical counts 1/0 and equal values."
+    },
+    {
+      "id": "registration-negatives",
+      "pass": true,
+      "conclusion": "Copied service/scope objects, foreign host/reader/call and reversed pair are distinguished; only genuine identities admit."
+    },
+    {
+      "id": "closed-live-replacement",
+      "pass": true,
+      "conclusion": "The L1 full reader is held after its body, L1 closes, L2 becomes live under the same physical owner/call/pair; old lease and result must deny without replay while L2 remains current."
+    },
+    {
+      "id": "poison-and-pair-negatives",
+      "pass": true,
+      "conclusion": "Reentrant scope poisons without running nested work, and caller pair mutation after the canonical await denies without replay; assertions of negative results/counts are outside product catches."
+    },
+    {
+      "id": "negative-proof-limit",
+      "pass": true,
+      "conclusion": "Direct runFrame negatives use the real factory scope and native root proof with controlled authorization/unchanged callbacks. They do not independently certify a complete Finance witness; the separate positive does."
+    },
+    {
+      "id": "cleanup-and-isolation",
+      "pass": true,
+      "conclusion": "Module seams are confined to one isolated child. Gates are released and UI/native resources are closed before the child report. No source endpoint or production instrumentation is added."
+    },
+    {
+      "id": "preserved-c23",
+      "pass": true,
+      "conclusion": "Both C23 tests, including the logical crossing and BI06 readiness selection, remain unchanged. Their earlier focal acceptance is not a result for C24."
+    }
+  ],
+  "documentaryReview": {
+    "positiveChecks": 48,
+    "checks": [
+      {
+        "id": "base-source-and-tree-bounds",
+        "pass": true
+      },
+      {
+        "id": "base-source-and-tree-manifest",
+        "pass": true
+      },
+      {
+        "id": "bounds-post:apps/cli/src/sucafina-product/planner-record-proof-scope.ts",
+        "pass": true
+      },
+      {
+        "id": "bounds-pre:apps/cli/src/sucafina-product/planner-record-proof-scope.ts",
+        "pass": true
+      },
+      {
+        "id": "bounds-post:apps/cli/src/sucafina-product/finance-pair-observation.ts",
+        "pass": true
+      },
+      {
+        "id": "bounds-pre:apps/cli/src/sucafina-product/finance-pair-observation.ts",
+        "pass": true
+      },
+      {
+        "id": "bounds-post:apps/cli/src/sucafina-product/business-services.ts",
+        "pass": true
+      },
+      {
+        "id": "bounds-pre:apps/cli/src/sucafina-product/business-services.ts",
+        "pass": true
+      },
+      {
+        "id": "bounds-post:apps/cli/src/sucafina-product/portfolio-comparison-scope.ts",
+        "pass": true
+      },
+      {
+        "id": "bounds-pre:apps/cli/src/sucafina-product/portfolio-comparison-scope.ts",
+        "pass": true
+      },
+      {
+        "id": "bounds-post:apps/cli/test/fixture/sucafina-planner-scenario-work.test.ts",
+        "pass": true
+      },
+      {
+        "id": "bounds-post:apps/cli/test/sucafina-planner-scenario-work.test.ts",
+        "pass": true
+      },
+      {
+        "id": "manifest-post:apps/cli/src/sucafina-product/planner-record-proof-scope.ts",
+        "pass": true
+      },
+      {
+        "id": "manifest-pre:apps/cli/src/sucafina-product/planner-record-proof-scope.ts",
+        "pass": true
+      },
+      {
+        "id": "manifest-post:apps/cli/src/sucafina-product/finance-pair-observation.ts",
+        "pass": true
+      },
+      {
+        "id": "manifest-pre:apps/cli/src/sucafina-product/finance-pair-observation.ts",
+        "pass": true
+      },
+      {
+        "id": "manifest-post:apps/cli/src/sucafina-product/business-services.ts",
+        "pass": true
+      },
+      {
+        "id": "manifest-pre:apps/cli/src/sucafina-product/business-services.ts",
+        "pass": true
+      },
+      {
+        "id": "manifest-post:apps/cli/src/sucafina-product/portfolio-comparison-scope.ts",
+        "pass": true
+      },
+      {
+        "id": "manifest-pre:apps/cli/src/sucafina-product/portfolio-comparison-scope.ts",
+        "pass": true
+      },
+      {
+        "id": "manifest-post:apps/cli/test/fixture/sucafina-planner-scenario-work.test.ts",
+        "pass": true
+      },
+      {
+        "id": "manifest-post:apps/cli/test/sucafina-planner-scenario-work.test.ts",
+        "pass": true
+      },
+      {
+        "id": "manifest-support:sourceDiff",
+        "pass": true
+      },
+      {
+        "id": "manifest-support:fullDiff",
+        "pass": true
+      },
+      {
+        "id": "manifest-support:derivation",
+        "pass": true
+      },
+      {
+        "id": "manifest-support:bounds",
+        "pass": true
+      },
+      {
+        "id": "six-path-delta",
+        "pass": true
+      },
+      {
+        "id": "bounds-delta",
+        "pass": true
+      },
+      {
+        "id": "model:proposedCompletedChildModel",
+        "pass": true
+      },
+      {
+        "id": "model:proposedCompletedParentModel",
+        "pass": true
+      },
+      {
+        "id": "model-outcomes13",
+        "pass": true
+      },
+      {
+        "id": "parent-model-is-child-plus-omni",
+        "pass": true
+      },
+      {
+        "id": "model-pid-dynamic-assumption-not-result",
+        "pass": true
+      },
+      {
+        "id": "conditional-counts-not-runtime",
+        "pass": true
+      },
+      {
+        "id": "private-frame-negative-limit",
+        "pass": true
+      },
+      {
+        "id": "nested-control-caps",
+        "pass": true
+      },
+      {
+        "id": "child-capture-and-kill",
+        "pass": true
+      },
+      {
+        "id": "global-receipt-caps-not-main",
+        "pass": true
+      },
+      {
+        "id": "source-future-bindings-null",
+        "pass": true
+      },
+      {
+        "id": "no-runtime-no-qualification-in-model",
+        "pass": true
+      },
+      {
+        "id": "carrier-covers-current-post:apps/cli/src/sucafina-product/planner-record-proof-scope.ts",
+        "pass": true
+      },
+      {
+        "id": "carrier-covers-current-post:apps/cli/src/sucafina-product/finance-pair-observation.ts",
+        "pass": true
+      },
+      {
+        "id": "carrier-covers-current-post:apps/cli/src/sucafina-product/business-services.ts",
+        "pass": true
+      },
+      {
+        "id": "carrier-covers-current-post:apps/cli/src/sucafina-product/portfolio-comparison-scope.ts",
+        "pass": true
+      },
+      {
+        "id": "carrier-covers-current-post:apps/cli/test/fixture/sucafina-planner-scenario-work.test.ts",
+        "pass": true
+      },
+      {
+        "id": "carrier-covers-current-post:apps/cli/test/sucafina-planner-scenario-work.test.ts",
+        "pass": true
+      },
+      {
+        "id": "future-source-delta-meta",
+        "pass": true
+      },
+      {
+        "id": "manifest-parent-caps-match-bounds",
+        "pass": true
+      }
+    ],
+    "actualInputsAuthenticated": true,
+    "calculatedModelsNotFetched": true,
+    "manifestPreservesFutureBindingsNull": true,
+    "authorPeerPendingFieldPreservedAsHistoricalCut": true
+  },
+  "control": {
+    "fixtureReadInFull": true,
+    "parentReadInFull": true,
+    "parentDeclarations": 1,
+    "childDeclarations": 1,
+    "parentExpectSites": 7,
+    "childExpectSites": 62,
+    "childAwaitTokens": 46,
+    "outcomeLabels": 13,
+    "outcomes": [
+      "absent-keeps-original-logical-route",
+      "real-finance-owner",
+      "original-factory-reader",
+      "full-reader-once-per-call",
+      "unregistered-scope-absent",
+      "foreign-host-reader-call-refused",
+      "ordered-pair-only",
+      "work-lease-closes",
+      "exact-frame-not-compatible-replacement",
+      "late-read-denied-without-replay",
+      "reentrant-frame-denied-without-work-or-replay",
+      "caller-pair-change-denied-after-await",
+      "native-resources-closed"
+    ],
+    "expectedCounterShape": {
+      "nativeFinanceWorks": 1,
+      "positiveCanonicalBatches": 2,
+      "absentCanonicalBatches": 1,
+      "replacedFrameBatches": 1,
+      "poisonedFrameBatches": 1,
+      "mutatedPairBatches": 1,
+      "refusedNestedWorks": 0
+    },
+    "actualCounters": null,
+    "actualAssertions": null,
+    "prefix": "SF_PLANNER_SCENARIO_WORK_LEASE ",
+    "schema": "sf-planner-scenario-work-v1",
+    "qualification": false,
+    "timers": {
+      "childCooperativeMs": 105000,
+      "childBunMs": 120000,
+      "childProcessMs": 135000,
+      "killAfterMs": 1000,
+      "parentBunMs": 150000,
+      "carrierProcessMs": 180000,
+      "carrierParentMs": 240000
+    },
+    "streams": {
+      "stdoutBytes": 1048576,
+      "stderrBytes": 1048576,
+      "rawOutputPreservedBase64BeforeInterpretation": true
+    },
+    "receiptCapBytesIncludingPrefixAndLF": 8192,
+    "models": [
+      {
+        "role": "child",
+        "bytes": 704,
+        "sha256": "19e50619b00504ebabeb38e54fd7882dae221c810ff76bd93e4fb81219cb1e61"
+      },
+      {
+        "role": "parent",
+        "bytes": 739,
+        "sha256": "e08ddf95e0a8012c9b847785ee73586cf0c2046aa1f8f185262722fb47017b46"
+      }
+    ],
+    "modelAssumption": {
+      "pid": 4294967295,
+      "runtimePidIsDynamic": true,
+      "modelsAreDataOnly": true
+    }
+  },
+  "carrier": {
+    "identity": "sf613-c24-planner-scenario-work-focal",
+    "engineLiteral": true,
+    "G2ThroughG10Literal": true,
+    "onlySeparatorLFBeforeNewGroups": true,
+    "G11AndG12CopiedLiteralFromD33": true,
+    "originalG1CommandsAndHashLoopPreserved": true,
+    "request": {
+      "gitBlob": "4a7b64a8392138f1b79d386557e48ac4453617f5",
+      "bytes": 247,
+      "sha256": "3f2761dfb252f9fda15d8ad90ae5da717885ed63c70c8fce9f4a79f5775ecb6e",
+      "LF": 0,
+      "role": "unchanged focal CLI request"
+    },
+    "groups": 13,
+    "commands": 19,
+    "expectedTruncationFields": 38,
+    "functionalProcesses": 9,
+    "declaredParentCases": 37,
+    "knownIsolatedChildren": 7,
+    "expectedReportEmissions": 18,
+    "populationNote": "37 parent functional cases = inherited22 + existing logical4 + existing proof10 + new parent1. Seven children are six inherited isolated proof children plus the new child, not additional parent cases or a universal subprocess total.",
+    "expectedReports": {
+      "inheritedC14ThroughC21": 8,
+      "C22": 3,
+      "plannerRecordWiring": 1,
+      "plannerRecordAdmission": 5,
+      "newScenarioWork": 1
+    },
+    "old26PinsLiteral": true,
+    "additionalPinsAuthenticated": 12,
+    "pins": [
+      {
+        "path": "modules/sucafina/Sucafinav1/product/decisions/current-choice-preview.ts",
+        "gitBlob": "1017609000bdbdb39fc0510b045dc6dfde371faf"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/integration/source-lifecycle.ts",
+        "gitBlob": "b7de9404461591ce0162d496ec917a47fb72a479"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/runtime/local-store.ts",
+        "gitBlob": "91413a24723c27cc5102368c3fe9a6090d9cdcea"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/planner-calculation-root.ts",
+        "gitBlob": "244d46ee41e9ce288a7260938174a57161137bab"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/integration/source-inventory.ts",
+        "gitBlob": "eac8e0b28e591b7cc50ef5cb7fb1ebe768526509"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/integration/source-projections.ts",
+        "gitBlob": "ccc5ea87046144843e1751b1288e907974d24ca5"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/host-binding/acl-state-authorize.ts",
+        "gitBlob": "f183dd1049ef205c38395bda99c83efa8eddc80a"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/integration/product-authority.ts",
+        "gitBlob": "dc483ab92936e410f529bf5c5d2bd52fbc6ffffb"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/host-binding/state-provider.ts",
+        "gitBlob": "6287eedc5387f5e7495963a12364bc31157a7789"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/runtime/contract.ts",
+        "gitBlob": "b3bcbd8e9842ce3e8f966eb7e988474e3ba3f149"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/c08-snapshot-projection.test.ts",
+        "gitBlob": "6bef21db9129db064b018f5f0bf632306e3a16ec"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/host-binding/captured-context-identity.ts",
+        "gitBlob": "11661b32f4dc782558b39902c0f396145cbe8a4a"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/decisions/portfolio-selection.ts",
+        "gitBlob": "44cff7d70fca11ca022f863d7811b9a2610186fd"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/cases-read-contract.test.ts",
+        "gitBlob": "b6938565cb8b468a454178688ea88a4ec88da9fa"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/portfolio-selection-preferences-read.test.ts",
+        "gitBlob": "68ae48f9a039180824f5471a1de27c0ca34be088"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/decisions/scenario-lookup.ts",
+        "gitBlob": "c8dd1c26b46ea7c287db80d0ca5746205e45f1ef"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/scenario-lookup-selection.test.ts",
+        "gitBlob": "1c4b73e4d170a358c0065bd674817f98edd6e86f"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/scenario-candidates-native-projection.test.ts",
+        "gitBlob": "b62d93080073964d7adc993c3a5c02277abab38a"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/decisions/criterion-comparison.ts",
+        "gitBlob": "0b03c45e7288985b99914c186522bf062f9e3595"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-authority.ts",
+        "gitBlob": "05f6f4fd963dd2746220a44ec8115ea4c0a40e1a"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/criterion-comparison-preferences-read.test.ts",
+        "gitBlob": "1f4aeea29d8b730698c64f538b6015f5ef4b874b"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-comparison-observation.ts",
+        "gitBlob": "6c34520bf11aa42c0d42244a830bf00433894757"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/sensitivity-observation-fixture.ts",
+        "gitBlob": "120f4169cec2e5e82a961399230476a83a5425b7"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/composition-test-deadline.ts",
+        "gitBlob": "3eb140557b597156baf52578d8981d332e52aef3"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-services.ts",
+        "gitBlob": "ee6a5c7a9476ce1786d3532985571f7097becc35"
+      },
+      {
+        "path": "packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts",
+        "gitBlob": "8441167f6857c6517db863f353cc9a158a153b7f"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/planner-record-proof-scope.ts",
+        "gitBlob": "5d28257b3867825adee4fc09e10f996f6fcacbab"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/finance-pair-observation.ts",
+        "gitBlob": "ae9f30104fab5f16413c6409f4b85f5b9cb4872c"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/business-services.ts",
+        "gitBlob": "52b19af5ce623b92190df013351295e0a56305d7"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-comparison-scope.ts",
+        "gitBlob": "a36e7efc3709dc03ef30be2c923efeb698ecde7d"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/portfolio-criteria-invocation.test.ts",
+        "gitBlob": "abcf80346b94fe2dd5fa727b3aba212b21dd4a1d"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/planner-record-proof-scope.test.ts",
+        "gitBlob": "3fa4b1344593e40d830f1abb1d92e43cf90a56a1"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/planner-record-proof-wiring.test.ts",
+        "gitBlob": "1ffa2d55d2fee0b1d02d0c4311b13e54030b3c77"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/planner-record-proof-admission.test.ts",
+        "gitBlob": "175c580509bf0363f709eeb272ab8cf2213482ba"
+      },
+      {
+        "path": "apps/cli/test/fixture/sucafina-planner-record-admission.test.ts",
+        "gitBlob": "c6f206095a855f9e2a967c66764cc750ac451f60"
+      },
+      {
+        "path": "apps/cli/test/fixture/sucafina-planner-record-wiring.test.ts",
+        "gitBlob": "699c7ca4793d46ed5a90d880a6d8412ab19cd79d"
+      },
+      {
+        "path": "apps/cli/test/sucafina-planner-scenario-work.test.ts",
+        "gitBlob": "0dd289777e88e2a344bff30989bbe78322db4c9e"
+      },
+      {
+        "path": "apps/cli/test/fixture/sucafina-planner-scenario-work.test.ts",
+        "gitBlob": "b1f9ffd23c41ae9857b6cd79f538bb717a3abf11"
+      }
+    ],
+    "commandsAndCaps": [
+      {
+        "group": 1,
+        "title": "snapshot identifies the exact reviewed product source and tree",
+        "parentMs": 180000,
+        "commands": [
+          {
+            "label": "fetch source parent",
+            "executable": "\"git\"",
+            "argsLiteral": "[\n    \"fetch\", \"--no-tags\", \"--depth=2\", \"origin\", process.env.GITHUB_SHA!,\n  ]",
+            "cwdLiteral": "repository",
+            "timeoutMs": 60000,
+            "timeoutDefault": false
+          },
+          {
+            "label": "snapshot identity",
+            "executable": "\"git\"",
+            "argsLiteral": "[\"rev-parse\", \"HEAD\"]",
+            "cwdLiteral": "repository",
+            "timeoutMs": 30000,
+            "timeoutDefault": false
+          },
+          {
+            "label": "source identity",
+            "executable": "\"git\"",
+            "argsLiteral": "[\n    \"show\", \"-s\", \"--format=%H%n%T\", \"HEAD^\",\n  ]",
+            "cwdLiteral": "repository",
+            "timeoutMs": 30000,
+            "timeoutDefault": false
+          }
+        ]
+      },
+      {
+        "group": 2,
+        "title": "complete cases read-set preserves original guards and late case lookups",
+        "parentMs": 180000,
+        "commands": [
+          {
+            "label": "complete cases read-set contract whole-file",
+            "executable": "process.execPath",
+            "argsLiteral": "[\"test\", \"./test/product/wp10/integration/cases-read-contract.test.ts\"]",
+            "cwdLiteral": "module",
+            "timeoutMs": 120000,
+            "timeoutDefault": false
+          }
+        ]
+      },
+      {
+        "group": 3,
+        "title": "C14/C15/C16/C17 C08 projection and closed case selection preserve authorization and full-path equivalence",
+        "parentMs": 360000,
+        "commands": [
+          {
+            "label": "C14/C15/C16/C17 snapshot projection and closed case selection",
+            "executable": "process.execPath",
+            "argsLiteral": "[\"test\", \"./test/product/wp10/integration/c08-snapshot-projection.test.ts\"]",
+            "cwdLiteral": "module",
+            "timeoutMs": 300000,
+            "timeoutDefault": false
+          }
+        ]
+      },
+      {
+        "group": 4,
+        "title": "the CLI package preserves its original types",
+        "parentMs": 300000,
+        "commands": [
+          {
+            "label": "CLI package typecheck",
+            "executable": "process.execPath",
+            "argsLiteral": "[\"run\", \"typecheck\"]",
+            "cwdLiteral": "path.join(repository, \"apps/cli\")",
+            "timeoutMs": 240000,
+            "timeoutDefault": false
+          }
+        ]
+      },
+      {
+        "group": 5,
+        "title": "the Sucafina package preserves its original types",
+        "parentMs": 300000,
+        "commands": [
+          {
+            "label": "Sucafina package typecheck",
+            "executable": "process.execPath",
+            "argsLiteral": "[\"run\", \"typecheck\"]",
+            "cwdLiteral": "module",
+            "timeoutMs": 240000,
+            "timeoutDefault": false
+          }
+        ]
+      },
+      {
+        "group": 6,
+        "title": "canonical guards use current origin dev and its actual merge base",
+        "parentMs": 600000,
+        "commands": [
+          {
+            "label": "inspect history completeness",
+            "executable": "\"git\"",
+            "argsLiteral": "[\n    \"rev-parse\", \"--is-shallow-repository\",\n  ]",
+            "cwdLiteral": "repository",
+            "timeoutMs": 30000,
+            "timeoutDefault": false
+          },
+          {
+            "label": "fetch current dev and source ancestry",
+            "executable": "\"git\"",
+            "argsLiteral": "[\n    \"fetch\", \"--no-tags\", ...(shallow.trim() === \"true\" ? [\"--unshallow\"] : []),\n    \"origin\", \"+refs/heads/dev:refs/remotes/origin/dev\", process.env.GITHUB_SHA!,\n  ]",
+            "cwdLiteral": "repository",
+            "timeoutMs": 120000,
+            "timeoutDefault": false
+          },
+          {
+            "label": "current dev identity",
+            "executable": "\"git\"",
+            "argsLiteral": "[\n    \"rev-parse\", \"--verify\", \"refs/remotes/origin/dev^{commit}\",\n  ]",
+            "cwdLiteral": "repository",
+            "timeoutMs": 30000,
+            "timeoutDefault": false
+          },
+          {
+            "label": "actual guard merge base",
+            "executable": "\"git\"",
+            "argsLiteral": "[\n    \"merge-base\", \"HEAD\", \"origin/dev\",\n  ]",
+            "cwdLiteral": "repository",
+            "timeoutMs": 30000,
+            "timeoutDefault": false
+          },
+          {
+            "label": "canonical guardrails",
+            "executable": "process.execPath",
+            "argsLiteral": "[\n    \"run\", \"check:guards\", \"--base\", \"origin/dev\", \"--json\",\n  ]",
+            "cwdLiteral": "repository",
+            "timeoutMs": 180000,
+            "timeoutDefault": true
+          }
+        ]
+      },
+      {
+        "group": 7,
+        "title": "Portfolio selection preserves its cases and preferences read contracts",
+        "parentMs": 180000,
+        "commands": [
+          {
+            "label": "Portfolio selection cases and preferences whole-file",
+            "executable": "process.execPath",
+            "argsLiteral": "[\"test\", \"./test/product/wp10/integration/portfolio-selection-preferences-read.test.ts\"]",
+            "cwdLiteral": "module",
+            "timeoutMs": 120000,
+            "timeoutDefault": false
+          }
+        ]
+      },
+      {
+        "group": 8,
+        "title": "Scenario lookup preserves complete candidate reads, fallback and fresh authority",
+        "parentMs": 60000,
+        "commands": [
+          {
+            "label": "Scenario lookup complete candidates whole-file",
+            "executable": "process.execPath",
+            "argsLiteral": "[\"test\", \"./test/product/wp10/integration/scenario-lookup-selection.test.ts\"]",
+            "cwdLiteral": "module",
+            "timeoutMs": 45000,
+            "timeoutDefault": false
+          }
+        ]
+      },
+      {
+        "group": 9,
+        "title": "Native scenario candidates retain complete results and refuse changed authority",
+        "parentMs": 60000,
+        "commands": [
+          {
+            "label": "Native scenario candidates selection whole-file",
+            "executable": "process.execPath",
+            "argsLiteral": "[\"test\", \"./test/product/wp10/integration/scenario-candidates-native-projection.test.ts\"]",
+            "cwdLiteral": "module",
+            "timeoutMs": 45000,
+            "timeoutDefault": false
+          }
+        ]
+      },
+      {
+        "group": 10,
+        "title": "Comparison criterion observation preserves native admission, original fallback and fresh authority",
+        "parentMs": 510000,
+        "commands": [
+          {
+            "label": "Comparison criterion observation whole-file",
+            "executable": "process.execPath",
+            "argsLiteral": "[\"test\", \"./test/product/wp10/integration/criterion-comparison-preferences-read.test.ts\"]",
+            "cwdLiteral": "module",
+            "timeoutMs": 450000,
+            "timeoutDefault": false
+          }
+        ]
+      },
+      {
+        "group": 11,
+        "title": "Portfolio criteria composition preserves its original controls",
+        "parentMs": 660000,
+        "commands": [
+          {
+            "label": "4 original Portfolio criteria and sibling controls",
+            "executable": "process.execPath",
+            "argsLiteral": "[\n    \"test\", \"./test/product/wp10/integration/portfolio-criteria-invocation.test.ts\",\n  ]",
+            "cwdLiteral": "module",
+            "timeoutMs": 600000,
+            "timeoutDefault": false
+          }
+        ]
+      },
+      {
+        "group": 12,
+        "title": "Planner record proof preserves scope wiring and admission controls",
+        "parentMs": 660000,
+        "commands": [
+          {
+            "label": "10 Planner proof parent controls; six isolated children declared",
+            "executable": "process.execPath",
+            "argsLiteral": "[\n    \"test\", \"./test/product/wp10/integration/planner-record-proof-scope.test.ts\",\n    \"./test/product/wp10/integration/planner-record-proof-wiring.test.ts\",\n    \"./test/product/wp10/integration/planner-record-proof-admission.test.ts\",\n  ]",
+            "cwdLiteral": "module",
+            "timeoutMs": 600000,
+            "timeoutDefault": false
+          }
+        ]
+      },
+      {
+        "group": 13,
+        "title": "Planner scenario work keeps exact private admission and complete canonical reads",
+        "parentMs": 240000,
+        "commands": [
+          {
+            "label": "Planner scenario work lease whole-file with one isolated child",
+            "executable": "process.execPath",
+            "argsLiteral": "[\"test\", \"./test/sucafina-planner-scenario-work.test.ts\"]",
+            "cwdLiteral": "path.join(repository, \"apps/cli\")",
+            "timeoutMs": 180000,
+            "timeoutDefault": false
+          }
+        ]
+      }
+    ],
+    "configuredCeilings": {
+      "commandMs": 3450000,
+      "parentMs": 4290000,
+      "jobMs": 2700000,
+      "commandMinutes": 57.5,
+      "parentMinutes": 71.5,
+      "fitGuaranteed": false,
+      "kind": "sums of configured caps; not expected runtime"
+    },
+    "capture": {
+      "outerStdoutBytes": 1048576,
+      "outerStderrBytes": 1048576,
+      "failClosedOnEitherTruncation": true,
+      "childBase64EnvelopeModelBytes": 2796423,
+      "mayExceedOuterCapture": true,
+      "noSilentCapIncrease": true
+    },
+    "bindings": {
+      "sourceToken": "__SF613_SOURCE_SHA__",
+      "sourceTreeToken": "__SF613_SOURCE_TREE__",
+      "occurrencesEach": 1,
+      "substitutionsFuture": 2,
+      "boundWidthModelBytes": 19434,
+      "deltaBoundBytes": 39,
+      "deltaBoundLF": 0,
+      "actualSource": null,
+      "actualSourceTree": null
+    },
+    "futureDelta": {
+      "source": "4M2A over clean C23",
+      "focal": "2A: unchanged focal request and bound carrier; source controls already belong to the source"
+    }
+  },
+  "continuity": {
+    "migrationMap": {
+      "gitBlob": "dd38a55763d3f30461cf2d93d745ac48ecaa824b",
+      "bytes": 12648,
+      "sha256": "ece2e03a3c75faa82bff41aa78417794e8c6fde6d4b1df397fde240ab04b284a"
+    },
+    "fourProductPathsDisjointFromFourteenOverlaps": true,
+    "comparison": "The four selected paths were checked in dev c0bc0f22 and #673 b2f97817. Record-proof is absent in both; each of Finance/business/logical has the same pin in those two trees. No independent #673 delta on these four paths was found within that finite comparison.",
+    "twoPreviouslyApprovedSeamsUntouched": true,
+    "integrationCandidate": null,
+    "integrationTree": null,
+    "qualificationTransferred": false
+  },
+  "findings": [],
+  "resolution": "No material static finding remains in these exact bytes. Root may proceed to create reviewable immutable source/focal objects under its separate authority; activation requires actual-object/binding review and fresh preflight.",
+  "limits": [
+    "No repository code was executed, compiled, typechecked or tested in this review.",
+    "No source tree, commit, ref or CI run was created by this review. No original log or ZIP was acquired.",
+    "Private Frame and readonly native ownership determine admission; criteria=true alone is insufficient. No arbitrary pre-bootstrap authenticity or UI44 physical eligibility is certified.",
+    "The test factory delegates are transparent seams, not an installed UI run. The direct negative factory scopes use controlled callbacks as explicitly documented.",
+    "Parent report assertions enforce exact counters and 13 labels; carrier checks one new report line. Counts remain expectations until real process footers and reports are received.",
+    "Child stream ceilings can yield an encoded envelope larger than outer capture; overflow rejects acceptance. Limits are not promises of a completed artifact under kill.",
+    "Configured command and parent sums exceed the 45-minute job. Neither this receipt nor the carrier promises aggregate completion.",
+    "No performance benefit, exclusive CPU cause, installed Analytics success, BI recovery, production release, merge or Migration qualification is inferred."
+  ],
+  "runtime": {
+    "source": null,
+    "sourceTree": null,
+    "focal": null,
+    "focalTree": null,
+    "run": null,
+    "result": null,
+    "assertions": null
+  },
+  "actions": {
+    "gitPreservedCopiesOnly": true,
+    "repositoryExecution": 0,
+    "originalLogGets": 0,
+    "zipGets": 0,
+    "trees": 0,
+    "commits": 0,
+    "refs": 0,
+    "runs": 0,
+    "externalMessages": 0
+  }
+}

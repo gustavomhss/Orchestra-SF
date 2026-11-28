@@ -1,0 +1,288 @@
+{
+  "schema": "sf613-c23-focal-root-intake-v1",
+  "status": "CLOSED_ACCEPTED_FOCAL_FOR_EXACT_SOURCE_AND_SNAPSHOT",
+  "at": {
+    "current_time": "2026-11-28 17:39:14 UTC"
+  },
+  "source": {
+    "sha": "cc387c4b707f3b110a787634293d9ee93825fb58",
+    "tree": "570ca2fb9e2efe055016f8bd1002b63c8d81879f"
+  },
+  "snapshot": {
+    "sha": "0a2e1322f33ebaa0c3e06eb5a826298776164902",
+    "tree": "547b27f7cceeb18f3d78b64e9d6ec0d3e93c1a78"
+  },
+  "run": {
+    "id": 46169770453,
+    "attempt": 1,
+    "mainJobId": 141055325541,
+    "cleanupJobId": 141056732773,
+    "conclusion": "success"
+  },
+  "closure": {
+    "gitBlob": "0fe1938f076273abc7c224a52e329cb3b99545b3",
+    "bytes": 2766,
+    "sha256": "7ab5eb9bdd100ef7a88a0681a71ffc3e0aa48b440886d62b56ddc9543998acf9",
+    "lf": 95,
+    "endsWithLF": true
+  },
+  "closedAt": {
+    "current_time": "2026-11-28 17:25:11 UTC"
+  },
+  "terminalMetadata": {
+    "gitBlob": "34720bd27fbbb8696daa5ae077981b1d10c60c9a",
+    "bytes": 26231,
+    "sha256": "d22b98e7f22f288c9ece3df6a325965cd24f6c0c05fbf3177077269455dd6e3b",
+    "lf": 567,
+    "endsWithLF": true
+  },
+  "copies": {
+    "main": {
+      "gitBlob": "3ac2d51adf55068b73ae21c45f91703ee03ea313",
+      "bytes": 127540,
+      "sha256": "56c238b9482aebea9006cccbb5a37af06aa5ed3c22caa2ef3b28125cf1f7c31f",
+      "lf": 987,
+      "endsWithLF": true
+    },
+    "mainManifest": {
+      "gitBlob": "73dde16477ddeb594c6393184ab570ed4c5199d5",
+      "bytes": 1694,
+      "sha256": "1cd931750f1072bef96e43f14e59c3ecb5b2cd53b52763e27a5855429157f62b",
+      "lf": 60,
+      "endsWithLF": true
+    },
+    "cleanup": {
+      "gitBlob": "6771984419d2df4e872d87640e991659f13a6437",
+      "bytes": 2286,
+      "sha256": "8e59c6ba937eab7405e879ca8c11becb7526783e7b30eacb99d3444c16f03493",
+      "lf": 39,
+      "endsWithLF": true
+    },
+    "cleanupManifest": {
+      "gitBlob": "d7cd44505b82c2e7af19a66f37ec6c0008b5f722",
+      "bytes": 1684,
+      "sha256": "6f0f58eea0d48327ae810ba0e5bc374cb812a6e26f19e3b19c56caed16b6aeec",
+      "lf": 60,
+      "endsWithLF": true
+    }
+  },
+  "extraction": {
+    "gitBlob": "bc4207b33de22b2dde5c01d7abfc7e9dd2c2d825",
+    "bytes": 148838,
+    "sha256": "6557c0f7a196256039ac055a7e0ee32deedfef2499618bdb9fc94e45ffdd93cc",
+    "lf": 2861,
+    "endsWithLF": true
+  },
+  "checks": [
+    {
+      "name": "closure permanently closed, one acquisition each, zero ZIP",
+      "passed": true
+    },
+    {
+      "name": "six functional processes 22 pass 0 fail 2694 assertions",
+      "passed": true
+    },
+    {
+      "name": "outer correctly identified at line 897",
+      "passed": true
+    },
+    {
+      "name": "all 16 commands exit zero, 32 truncation flags false",
+      "passed": true
+    },
+    {
+      "name": "10 identities and 26 pins",
+      "passed": true
+    },
+    {
+      "name": "11 reports and three C22 literal to R7",
+      "passed": true
+    },
+    {
+      "name": "40 guard findings, no error or approved bypass",
+      "passed": true
+    },
+    {
+      "name": "exactly two +1 line offsets, otherwise literal",
+      "passed": true
+    },
+    {
+      "name": "peer independently accepts with 54 checks and no finding",
+      "passed": true
+    },
+    {
+      "name": "negative installed scope retained",
+      "passed": true
+    }
+  ],
+  "observed": {
+    "functional": {
+      "passed": 22,
+      "failed": 0,
+      "assertions": 2694,
+      "tests": 22
+    },
+    "functionalProcesses": 6,
+    "outer": {
+      "startLine": 894,
+      "endLine": 897,
+      "pass": 10,
+      "fail": 0,
+      "assertions": 51,
+      "tests": 10,
+      "files": 1,
+      "elapsedLabel": "260.08s"
+    },
+    "commands": 16,
+    "truncationFalseFlags": 32,
+    "pins": 26,
+    "hosts": 10,
+    "reports": 11,
+    "C22ReportEquality": [
+      {
+        "scenario": "single-criterion-and-protocol",
+        "literalToR7": true
+      },
+      {
+        "scenario": "multiple-criteria-shared-source",
+        "literalToR7": true
+      },
+      {
+        "scenario": "unsupported-planner-closure",
+        "literalToR7": true
+      }
+    ],
+    "guard": {
+      "line": 819,
+      "dev": "c0bc0f22a4f2f5a2bdfa64407cd35769fd877886",
+      "mergeBase": "490a1e1352081d28c0eb22afcd05fffea8b5323f",
+      "base": "490a1e1352081d28c0eb22afcd05fffea8b5323f",
+      "bootstrap": false,
+      "rules": 78,
+      "files": 860,
+      "warnings": 40,
+      "warningRules": {
+        "test-timeout-raised": 38,
+        "test-globalthis": 2
+      },
+      "errors": 0,
+      "approved": 0,
+      "touchesGuards": false,
+      "parity": {
+        "comparedTo": {
+          "gitBlob": "3864ebf7ee0bccce857264832e4731da685e3fb6",
+          "bytes": 14082,
+          "sha256": "f451b20f7b419f65e62c9e97a539574b85399ab368c84d33e8aab40387874665"
+        },
+        "r7Receipt": "581e7295a9ef05c23e14e8536cfca4ed46122d99",
+        "r7ReceiptStatesGuardLiteralToC21": true,
+        "independentComparison": {
+          "baseCount": 40,
+          "currentCount": 40,
+          "differences": [
+            {
+              "index": 17,
+              "path": "packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts",
+              "beforeLine": 616,
+              "afterLine": 617,
+              "allOtherFieldsLiteral": true
+            },
+            {
+              "index": 18,
+              "path": "packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts",
+              "beforeLine": 661,
+              "afterLine": 662,
+              "allOtherFieldsLiteral": true
+            }
+          ],
+          "literalAfterExactlyTwoLineOffsets": true,
+          "r7ReceiptSaysLiteralToC21": true
+        },
+        "interpretation": "Current guard data are semantically unchanged from the recorded R7 guard; exactly two source-line offsets move by +1 after the BI06 insertion. Literal equality of the unmodified whole finding array is false."
+      }
+    },
+    "omni": {
+      "nonce": "125c9387763e18bcc9d6cf2cef12d996",
+      "declared": 10,
+      "spawned": 16,
+      "delegated": 0,
+      "startLine": 621,
+      "endLine": 958,
+      "status": "pass"
+    },
+    "bothTypechecksPassed": true,
+    "nativeCases": [
+      {
+        "line": 947,
+        "title": "Comparison binding callback preserves authority order, late result key and original return identity",
+        "durationMs": 3.58
+      },
+      {
+        "line": 948,
+        "title": "Comparison binding read-set keeps both native observations, complete graph, fallback and fresh revocation",
+        "durationMs": 65.15
+      },
+      {
+        "line": 949,
+        "title": "Comparison criteria observation owns the post-proof single-criterion batch and retains protocol, method and authority fences",
+        "durationMs": 28126.53
+      },
+      {
+        "line": 950,
+        "title": "Comparison criteria observation retains original parallel evaluation for multiple Planner criteria with a shared source",
+        "durationMs": 29113.12
+      },
+      {
+        "line": 951,
+        "title": "Comparison criteria observation preserves the complete fallback for unsupported Planner replacements",
+        "durationMs": 127745.23
+      }
+    ],
+    "crossing": {
+      "positive": "The pinned real C23 single-criterion case completed one preparation and bind/read within the same admitted context, same recomposed portfolio and outer withComparisonObservation, nested under withCase. Its existing physical post-proof assertions retained three bind batches and two read batches.",
+      "negatives": "The existing evaluator-identity and principal-revocation checks passed afterwards. They remain outside the outer logical scope; no additional in-scope negative coverage is claimed.",
+      "otherCases": "The existing two-criterion shared-source fallback and the unsupported Planner-closure complete fallback both passed and emitted their separate original reports.",
+      "sourceChangeScope": "C23 changes two test files over clean R7; runtime product code remains unchanged.",
+      "noPerformanceQualification": true,
+      "noUiQualification": true,
+      "noBiSameRequestQualification": true,
+      "noInstalledAnalyticsQualification": true,
+      "analyticsNotSelectedByThisFocal": true,
+      "noAutomaticNextExecutionAuthorized": true,
+      "limitations": [
+        "The BI06 spec is a verified source pin but its Playwright journey is not run by this CLI focal.",
+        "This result does not establish cache hits, equality of physical owner identities across batches, or HTTP preview completion.",
+        "Observed elapsed times are current-test facts only; no causal or comparative performance improvement is inferred.",
+        "The three C22 payloads retain qualification=false."
+      ]
+    }
+  },
+  "independentReview": {
+    "gitBlob": "0a914097cdd298d6ad45b39b84217e1b0591d790",
+    "bytes": 36403,
+    "sha256": "0c4e38723d32ed919a5d6a4a6408d17693ef6c2a563dc33096da8994be3f1cb6",
+    "lf": 1170,
+    "endsWithLF": true
+  },
+  "limits": [
+    "Focal executes exact source and snapshot only; source changes two test files and zero product files over clean R7.",
+    "BI06 readiness is pinned but its Playwright journey was not selected.",
+    "Negative method and revocation cases remain outside the positive outer logical scope.",
+    "Current elapsed times do not establish a comparative performance improvement or HTTP preview completion.",
+    "Generic extraction compares guard data to C21; root explicitly reconciled R7 findings with two line offsets.",
+    "No original or ZIP acquisition after closure."
+  ],
+  "qualification": {
+    "historicalAreas": 12,
+    "totalAreas": 15,
+    "newAcceptedAreas": 0,
+    "UI42": false,
+    "UI43": false,
+    "UI44": false,
+    "finalCandidate": null,
+    "verifiedTar": null,
+    "productionAuthorized": false,
+    "readiness": "NOT_READY"
+  },
+  "next": "Independently review bounded private Finance lease product proposal. A subsequent run needs its own reviewed exact source, snapshot and finite authority."
+}

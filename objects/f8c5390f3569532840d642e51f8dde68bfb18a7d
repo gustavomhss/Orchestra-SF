@@ -1,0 +1,308 @@
+{
+  "schema": "sf613-c24-focal-template-derivation-v1",
+  "status": "UNBOUND_SOURCE_AND_TREE_STATIC_PROPOSAL",
+  "at": {
+    "current_time": "2026-11-28 18:13:21 UTC"
+  },
+  "base": {
+    "gitBlob": "4b47bbb5f7376ea8418ecf901a0e5df2cc8ba00f",
+    "bytes": 15777,
+    "sha256": "47f040faf95f409fe4dd248585d31d2e428bbc0f791adb4bd00851bf90e02a24",
+    "lf": 221,
+    "endsWithLF": true
+  },
+  "postimage": {
+    "gitBlob": "abacff5586d284f5be2a5e2122da0d605c1da394",
+    "bytes": 19395,
+    "sha256": "709f578d6ebeced43280bb0de8ff21b0d933503dc7978741a5e4975436dd9e48",
+    "lf": 262,
+    "endsWithLF": true
+  },
+  "patch": {
+    "gitBlob": "a6e69d6b571751eeec8334afdcf8bd7ebc92be8b",
+    "bytes": 9659,
+    "sha256": "5fe291f0857214a49b2f724395ffe4e59ac22eb36f7bf06384e1ff3df398694b",
+    "lf": 112,
+    "endsWithLF": true
+  },
+  "operations": [
+    {
+      "before": "C23 composition source and tree",
+      "after": "C24 Planner scenario work source and tree",
+      "count": 1
+    },
+    {
+      "before": "verification: \"sf613-c23-native-comparison-invocation-focal\"",
+      "after": "verification: \"sf613-c24-planner-scenario-work-focal\"",
+      "count": 1
+    },
+    {
+      "before": "sourcePaths: 26, productDeltaPaths: 0, testDeltaPaths: 2, candidateDeltaPaths: 2",
+      "after": "sourcePaths: 38, productDeltaPaths: 4, testDeltaPaths: 2, candidateDeltaPaths: 6",
+      "count": 1
+    },
+    {
+      "before": "deltaBase: \"ad3a4a7527baf1e092e87b5478626b2f0a3be57c\"",
+      "after": "deltaBase: \"cc387c4b707f3b110a787634293d9ee93825fb58\"",
+      "count": 1
+    },
+    {
+      "before": "expectedGroups: 10, expectedCommands: 16",
+      "after": "expectedGroups: 13, expectedCommands: 19",
+      "count": 2
+    },
+    {
+      "before": "functionalProcessesLaunched: 6",
+      "after": "functionalProcessesLaunched: 9",
+      "count": 2
+    },
+    {
+      "before": "staticDeclarationSites: { casesContract: 7, projection: 5, portfolioSelection: 3, scenarioLookup: 1, nativeScenarioSelection: 1, criterionChecks: 5 }",
+      "after": "staticDeclarationSites: { casesContract: 7, projection: 5, portfolioSelection: 3, scenarioLookup: 1, nativeScenarioSelection: 1, criterionChecks: 5, portfolioCriteria: 4, plannerRecordProof: 10, scenarioWorkLease: 1 }",
+      "count": 2
+    },
+    {
+      "before": "expectedControlReports: 11",
+      "after": "expectedControlReports: 18",
+      "count": 2
+    },
+    {
+      "before": "mechanism: \"one existing native positive case uses the same admitted call and recomposed portfolio for preparation, durable bind and read under withCase and withComparisonObservation; original 3+2 post-proof batches and later drift/revocation remain\"",
+      "after": "mechanism: \"criteria resolveMany selects the complete canonical batch only inside an exact private live Finance work lease; unchanged logical guards precede selection, absent retains full original fences, lost or invalid lease denies without replay; original C23 native crossing remains\"",
+      "count": 1
+    },
+    {
+      "before": "    typecheckMs: { process: 240000, parent: 300000 },",
+      "after": "    portfolioCriteriaControlsMs: { cooperativePerTest: 105000, bunPerTest: 120000, declaredTests: 4, process: 600000, parent: 660000 },\n    plannerRecordProofControlsMs: { declaredTests: 10, isolatedChildren: 6, process: 600000, parent: 660000 },\n    scenarioWorkLeaseControlsMs: { declaredParentTests: 1, isolatedChildTests: 1, childCooperative: 105000, childBun: 120000, childProcess: 135000, childKill: 1000, childStreamBytes: 1048576, parentBun: 150000, process: 180000, parent: 240000 },\n    typecheckMs: { process: 240000, parent: 300000 },",
+      "count": 1
+    },
+    {
+      "before": "  const sourceFiles = [\n    [\"modules/sucafina/Sucafinav1/product/decisions/current-choice-preview.ts\",\"1017609000bdbdb39fc0510b045dc6dfde371faf\"],\n    [\"modules/sucafina/Sucafinav1/product/integration/source-lifecycle.ts\",\"b7de9404461591ce0162d496ec917a47fb72a479\"],\n    [\"modules/sucafina/Sucafinav1/runtime/local-store.ts\",\"91413a24723c27cc5102368c3fe9a6090d9cdcea\"],\n    [\"apps/cli/src/sucafina-product/planner-calculation-root.ts\",\"244d46ee41e9ce288a7260938174a57161137bab\"],\n    [\"modules/sucafina/Sucafinav1/product/integration/source-inventory.ts\",\"eac8e0b28e591b7cc50ef5cb7fb1ebe768526509\"],\n    [\"modules/sucafina/Sucafinav1/product/integration/source-projections.ts\",\"ccc5ea87046144843e1751b1288e907974d24ca5\"],\n    [\"modules/sucafina/Sucafinav1/product/host-binding/acl-state-authorize.ts\",\"f183dd1049ef205c38395bda99c83efa8eddc80a\"],\n    [\"modules/sucafina/Sucafinav1/product/integration/product-authority.ts\",\"dc483ab92936e410f529bf5c5d2bd52fbc6ffffb\"],\n    [\"modules/sucafina/Sucafinav1/product/host-binding/state-provider.ts\",\"6287eedc5387f5e7495963a12364bc31157a7789\"],\n    [\"modules/sucafina/Sucafinav1/runtime/contract.ts\",\"b3bcbd8e9842ce3e8f966eb7e988474e3ba3f149\"],\n    [\"modules/sucafina/Sucafinav1/test/product/wp10/integration/c08-snapshot-projection.test.ts\",\"6bef21db9129db064b018f5f0bf632306e3a16ec\"],\n    [\"modules/sucafina/Sucafinav1/product/host-binding/captured-context-identity.ts\",\"11661b32f4dc782558b39902c0f396145cbe8a4a\"],\n    [\"modules/sucafina/Sucafinav1/product/decisions/portfolio-selection.ts\",\"44cff7d70fca11ca022f863d7811b9a2610186fd\"],\n    [\"modules/sucafina/Sucafinav1/test/product/wp10/integration/cases-read-contract.test.ts\",\"b6938565cb8b468a454178688ea88a4ec88da9fa\"],\n    [\"modules/sucafina/Sucafinav1/test/product/wp10/integration/portfolio-selection-preferences-read.test.ts\",\"68ae48f9a039180824f5471a1de27c0ca34be088\"],\n    [\"modules/sucafina/Sucafinav1/product/decisions/scenario-lookup.ts\",\"c8dd1c26b46ea7c287db80d0ca5746205e45f1ef\"],\n    [\"modules/sucafina/Sucafinav1/test/product/wp10/integration/scenario-lookup-selection.test.ts\",\"1c4b73e4d170a358c0065bd674817f98edd6e86f\"],\n    [\"modules/sucafina/Sucafinav1/test/product/wp10/integration/scenario-candidates-native-projection.test.ts\",\"b62d93080073964d7adc993c3a5c02277abab38a\"],\n    [\"modules/sucafina/Sucafinav1/product/decisions/criterion-comparison.ts\",\"0b03c45e7288985b99914c186522bf062f9e3595\"],\n    [\"apps/cli/src/sucafina-product/portfolio-authority.ts\",\"05f6f4fd963dd2746220a44ec8115ea4c0a40e1a\"],\n    [\"modules/sucafina/Sucafinav1/test/product/wp10/integration/criterion-comparison-preferences-read.test.ts\",\"1f4aeea29d8b730698c64f538b6015f5ef4b874b\"],\n    [\"apps/cli/src/sucafina-product/portfolio-comparison-observation.ts\",\"6c34520bf11aa42c0d42244a830bf00433894757\"],\n    [\"modules/sucafina/Sucafinav1/test/product/wp10/integration/sensitivity-observation-fixture.ts\",\"120f4169cec2e5e82a961399230476a83a5425b7\"],\n    [\"modules/sucafina/Sucafinav1/test/product/wp10/integration/composition-test-deadline.ts\",\"3eb140557b597156baf52578d8981d332e52aef3\"],\n    [\"apps/cli/src/sucafina-product/portfolio-services.ts\",\"ee6a5c7a9476ce1786d3532985571f7097becc35\"],\n    [\"packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts\",\"8441167f6857c6517db863f353cc9a158a153b7f\"],\n  ] as const\n",
+      "after": "  const sourceFiles = [\n    [\"modules/sucafina/Sucafinav1/product/decisions/current-choice-preview.ts\",\"1017609000bdbdb39fc0510b045dc6dfde371faf\"],\n    [\"modules/sucafina/Sucafinav1/product/integration/source-lifecycle.ts\",\"b7de9404461591ce0162d496ec917a47fb72a479\"],\n    [\"modules/sucafina/Sucafinav1/runtime/local-store.ts\",\"91413a24723c27cc5102368c3fe9a6090d9cdcea\"],\n    [\"apps/cli/src/sucafina-product/planner-calculation-root.ts\",\"244d46ee41e9ce288a7260938174a57161137bab\"],\n    [\"modules/sucafina/Sucafinav1/product/integration/source-inventory.ts\",\"eac8e0b28e591b7cc50ef5cb7fb1ebe768526509\"],\n    [\"modules/sucafina/Sucafinav1/product/integration/source-projections.ts\",\"ccc5ea87046144843e1751b1288e907974d24ca5\"],\n    [\"modules/sucafina/Sucafinav1/product/host-binding/acl-state-authorize.ts\",\"f183dd1049ef205c38395bda99c83efa8eddc80a\"],\n    [\"modules/sucafina/Sucafinav1/product/integration/product-authority.ts\",\"dc483ab92936e410f529bf5c5d2bd52fbc6ffffb\"],\n    [\"modules/sucafina/Sucafinav1/product/host-binding/state-provider.ts\",\"6287eedc5387f5e7495963a12364bc31157a7789\"],\n    [\"modules/sucafina/Sucafinav1/runtime/contract.ts\",\"b3bcbd8e9842ce3e8f966eb7e988474e3ba3f149\"],\n    [\"modules/sucafina/Sucafinav1/test/product/wp10/integration/c08-snapshot-projection.test.ts\",\"6bef21db9129db064b018f5f0bf632306e3a16ec\"],\n    [\"modules/sucafina/Sucafinav1/product/host-binding/captured-context-identity.ts\",\"11661b32f4dc782558b39902c0f396145cbe8a4a\"],\n    [\"modules/sucafina/Sucafinav1/product/decisions/portfolio-selection.ts\",\"44cff7d70fca11ca022f863d7811b9a2610186fd\"],\n    [\"modules/sucafina/Sucafinav1/test/product/wp10/integration/cases-read-contract.test.ts\",\"b6938565cb8b468a454178688ea88a4ec88da9fa\"],\n    [\"modules/sucafina/Sucafinav1/test/product/wp10/integration/portfolio-selection-preferences-read.test.ts\",\"68ae48f9a039180824f5471a1de27c0ca34be088\"],\n    [\"modules/sucafina/Sucafinav1/product/decisions/scenario-lookup.ts\",\"c8dd1c26b46ea7c287db80d0ca5746205e45f1ef\"],\n    [\"modules/sucafina/Sucafinav1/test/product/wp10/integration/scenario-lookup-selection.test.ts\",\"1c4b73e4d170a358c0065bd674817f98edd6e86f\"],\n    [\"modules/sucafina/Sucafinav1/test/product/wp10/integration/scenario-candidates-native-projection.test.ts\",\"b62d93080073964d7adc993c3a5c02277abab38a\"],\n    [\"modules/sucafina/Sucafinav1/product/decisions/criterion-comparison.ts\",\"0b03c45e7288985b99914c186522bf062f9e3595\"],\n    [\"apps/cli/src/sucafina-product/portfolio-authority.ts\",\"05f6f4fd963dd2746220a44ec8115ea4c0a40e1a\"],\n    [\"modules/sucafina/Sucafinav1/test/product/wp10/integration/criterion-comparison-preferences-read.test.ts\",\"1f4aeea29d8b730698c64f538b6015f5ef4b874b\"],\n    [\"apps/cli/src/sucafina-product/portfolio-comparison-observation.ts\",\"6c34520bf11aa42c0d42244a830bf00433894757\"],\n    [\"modules/sucafina/Sucafinav1/test/product/wp10/integration/sensitivity-observation-fixture.ts\",\"120f4169cec2e5e82a961399230476a83a5425b7\"],\n    [\"modules/sucafina/Sucafinav1/test/product/wp10/integration/composition-test-deadline.ts\",\"3eb140557b597156baf52578d8981d332e52aef3\"],\n    [\"apps/cli/src/sucafina-product/portfolio-services.ts\",\"ee6a5c7a9476ce1786d3532985571f7097becc35\"],\n    [\"packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts\",\"8441167f6857c6517db863f353cc9a158a153b7f\"],\n    [\"apps/cli/src/sucafina-product/planner-record-proof-scope.ts\",\"5d28257b3867825adee4fc09e10f996f6fcacbab\"],\n    [\"apps/cli/src/sucafina-product/finance-pair-observation.ts\",\"ae9f30104fab5f16413c6409f4b85f5b9cb4872c\"],\n    [\"apps/cli/src/sucafina-product/business-services.ts\",\"52b19af5ce623b92190df013351295e0a56305d7\"],\n    [\"apps/cli/src/sucafina-product/portfolio-comparison-scope.ts\",\"a36e7efc3709dc03ef30be2c923efeb698ecde7d\"],\n    [\"modules/sucafina/Sucafinav1/test/product/wp10/integration/portfolio-criteria-invocation.test.ts\",\"abcf80346b94fe2dd5fa727b3aba212b21dd4a1d\"],\n    [\"modules/sucafina/Sucafinav1/test/product/wp10/integration/planner-record-proof-scope.test.ts\",\"3fa4b1344593e40d830f1abb1d92e43cf90a56a1\"],\n    [\"modules/sucafina/Sucafinav1/test/product/wp10/integration/planner-record-proof-wiring.test.ts\",\"1ffa2d55d2fee0b1d02d0c4311b13e54030b3c77\"],\n    [\"modules/sucafina/Sucafinav1/test/product/wp10/integration/planner-record-proof-admission.test.ts\",\"175c580509bf0363f709eeb272ab8cf2213482ba\"],\n    [\"apps/cli/test/fixture/sucafina-planner-record-admission.test.ts\",\"c6f206095a855f9e2a967c66764cc750ac451f60\"],\n    [\"apps/cli/test/fixture/sucafina-planner-record-wiring.test.ts\",\"699c7ca4793d46ed5a90d880a6d8412ab19cd79d\"],\n    [\"apps/cli/test/sucafina-planner-scenario-work.test.ts\",\"0dd289777e88e2a344bff30989bbe78322db4c9e\"],\n    [\"apps/cli/test/fixture/sucafina-planner-scenario-work.test.ts\",\"b1f9ffd23c41ae9857b6cd79f538bb717a3abf11\"],\n  ] as const\n",
+      "count": 1
+    },
+    {
+      "before": "checks.live(\"Comparison criterion observation preserves native admission, original fallback and fresh authority\", () => Effect.gen(function* () {\n  requireHostedCandidate()\n  expectSpawn(import.meta.path)\n  const output = yield* runCommand(\"Comparison criterion observation whole-file\", process.execPath,\n    [\"test\", \"./test/product/wp10/integration/criterion-comparison-preferences-read.test.ts\"], module, 450_000)\n  expect(output.split(\"\\n\").filter((line) => line.startsWith(\"SF_C22_COMPARISON_CRITERIA_OBSERVATION \"))).toHaveLength(3)\n}), 510_000)\n",
+      "after": "checks.live(\"Comparison criterion observation preserves native admission, original fallback and fresh authority\", () => Effect.gen(function* () {\n  requireHostedCandidate()\n  expectSpawn(import.meta.path)\n  const output = yield* runCommand(\"Comparison criterion observation whole-file\", process.execPath,\n    [\"test\", \"./test/product/wp10/integration/criterion-comparison-preferences-read.test.ts\"], module, 450_000)\n  expect(output.split(\"\\n\").filter((line) => line.startsWith(\"SF_C22_COMPARISON_CRITERIA_OBSERVATION \"))).toHaveLength(3)\n}), 510_000)\n\nchecks.live(\"Portfolio criteria composition preserves its original controls\", () => Effect.gen(function* () {\n  requireHostedCandidate()\n  expectSpawn(import.meta.path)\n  yield* runCommand(\"4 original Portfolio criteria and sibling controls\", process.execPath, [\n    \"test\", \"./test/product/wp10/integration/portfolio-criteria-invocation.test.ts\",\n  ], module, 600_000)\n}), 660_000)\n\nchecks.live(\"Planner record proof preserves scope wiring and admission controls\", () => Effect.gen(function* () {\n  requireHostedCandidate()\n  expectSpawn(import.meta.path)\n  yield* runCommand(\"10 Planner proof parent controls; six isolated children declared\", process.execPath, [\n    \"test\", \"./test/product/wp10/integration/planner-record-proof-scope.test.ts\",\n    \"./test/product/wp10/integration/planner-record-proof-wiring.test.ts\",\n    \"./test/product/wp10/integration/planner-record-proof-admission.test.ts\",\n  ], module, 600_000)\n}), 660_000)\n\nchecks.live(\"Planner scenario work keeps exact private admission and complete canonical reads\", () => Effect.gen(function* () {\n  requireHostedCandidate()\n  expectSpawn(import.meta.path)\n  const output = yield* runCommand(\"Planner scenario work lease whole-file with one isolated child\", process.execPath,\n    [\"test\", \"./test/sucafina-planner-scenario-work.test.ts\"], path.join(repository, \"apps/cli\"), 180_000)\n  expect(output.split(\"\\n\").filter((line) => line.startsWith(\"SF_PLANNER_SCENARIO_WORK_LEASE \"))).toHaveLength(1)\n}), 240_000)\n",
+      "count": 1
+    }
+  ],
+  "inverse": "Apply operations in reverse order with before/after swapped and exact occurrence counts.",
+  "pins": [
+    {
+      "path": "modules/sucafina/Sucafinav1/product/decisions/current-choice-preview.ts",
+      "gitBlob": "1017609000bdbdb39fc0510b045dc6dfde371faf"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/product/integration/source-lifecycle.ts",
+      "gitBlob": "b7de9404461591ce0162d496ec917a47fb72a479"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/runtime/local-store.ts",
+      "gitBlob": "91413a24723c27cc5102368c3fe9a6090d9cdcea"
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/planner-calculation-root.ts",
+      "gitBlob": "244d46ee41e9ce288a7260938174a57161137bab"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/product/integration/source-inventory.ts",
+      "gitBlob": "eac8e0b28e591b7cc50ef5cb7fb1ebe768526509"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/product/integration/source-projections.ts",
+      "gitBlob": "ccc5ea87046144843e1751b1288e907974d24ca5"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/product/host-binding/acl-state-authorize.ts",
+      "gitBlob": "f183dd1049ef205c38395bda99c83efa8eddc80a"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/product/integration/product-authority.ts",
+      "gitBlob": "dc483ab92936e410f529bf5c5d2bd52fbc6ffffb"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/product/host-binding/state-provider.ts",
+      "gitBlob": "6287eedc5387f5e7495963a12364bc31157a7789"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/runtime/contract.ts",
+      "gitBlob": "b3bcbd8e9842ce3e8f966eb7e988474e3ba3f149"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/c08-snapshot-projection.test.ts",
+      "gitBlob": "6bef21db9129db064b018f5f0bf632306e3a16ec"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/product/host-binding/captured-context-identity.ts",
+      "gitBlob": "11661b32f4dc782558b39902c0f396145cbe8a4a"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/product/decisions/portfolio-selection.ts",
+      "gitBlob": "44cff7d70fca11ca022f863d7811b9a2610186fd"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/cases-read-contract.test.ts",
+      "gitBlob": "b6938565cb8b468a454178688ea88a4ec88da9fa"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/portfolio-selection-preferences-read.test.ts",
+      "gitBlob": "68ae48f9a039180824f5471a1de27c0ca34be088"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/product/decisions/scenario-lookup.ts",
+      "gitBlob": "c8dd1c26b46ea7c287db80d0ca5746205e45f1ef"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/scenario-lookup-selection.test.ts",
+      "gitBlob": "1c4b73e4d170a358c0065bd674817f98edd6e86f"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/scenario-candidates-native-projection.test.ts",
+      "gitBlob": "b62d93080073964d7adc993c3a5c02277abab38a"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/product/decisions/criterion-comparison.ts",
+      "gitBlob": "0b03c45e7288985b99914c186522bf062f9e3595"
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/portfolio-authority.ts",
+      "gitBlob": "05f6f4fd963dd2746220a44ec8115ea4c0a40e1a"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/criterion-comparison-preferences-read.test.ts",
+      "gitBlob": "1f4aeea29d8b730698c64f538b6015f5ef4b874b"
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/portfolio-comparison-observation.ts",
+      "gitBlob": "6c34520bf11aa42c0d42244a830bf00433894757"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/sensitivity-observation-fixture.ts",
+      "gitBlob": "120f4169cec2e5e82a961399230476a83a5425b7"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/composition-test-deadline.ts",
+      "gitBlob": "3eb140557b597156baf52578d8981d332e52aef3"
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/portfolio-services.ts",
+      "gitBlob": "ee6a5c7a9476ce1786d3532985571f7097becc35"
+    },
+    {
+      "path": "packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts",
+      "gitBlob": "8441167f6857c6517db863f353cc9a158a153b7f"
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/planner-record-proof-scope.ts",
+      "gitBlob": "5d28257b3867825adee4fc09e10f996f6fcacbab"
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/finance-pair-observation.ts",
+      "gitBlob": "ae9f30104fab5f16413c6409f4b85f5b9cb4872c"
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/business-services.ts",
+      "gitBlob": "52b19af5ce623b92190df013351295e0a56305d7"
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/portfolio-comparison-scope.ts",
+      "gitBlob": "a36e7efc3709dc03ef30be2c923efeb698ecde7d"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/portfolio-criteria-invocation.test.ts",
+      "gitBlob": "abcf80346b94fe2dd5fa727b3aba212b21dd4a1d"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/planner-record-proof-scope.test.ts",
+      "gitBlob": "3fa4b1344593e40d830f1abb1d92e43cf90a56a1"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/planner-record-proof-wiring.test.ts",
+      "gitBlob": "1ffa2d55d2fee0b1d02d0c4311b13e54030b3c77"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/planner-record-proof-admission.test.ts",
+      "gitBlob": "175c580509bf0363f709eeb272ab8cf2213482ba"
+    },
+    {
+      "path": "apps/cli/test/fixture/sucafina-planner-record-admission.test.ts",
+      "gitBlob": "c6f206095a855f9e2a967c66764cc750ac451f60"
+    },
+    {
+      "path": "apps/cli/test/fixture/sucafina-planner-record-wiring.test.ts",
+      "gitBlob": "699c7ca4793d46ed5a90d880a6d8412ab19cd79d"
+    },
+    {
+      "path": "apps/cli/test/sucafina-planner-scenario-work.test.ts",
+      "gitBlob": "0dd289777e88e2a344bff30989bbe78322db4c9e"
+    },
+    {
+      "path": "apps/cli/test/fixture/sucafina-planner-scenario-work.test.ts",
+      "gitBlob": "b1f9ffd23c41ae9857b6cd79f538bb717a3abf11"
+    }
+  ],
+  "workingSource": {
+    "deltaBase": "cc387c4b707f3b110a787634293d9ee93825fb58",
+    "delta": {
+      "modifiedProduct": 4,
+      "addedControl": 2,
+      "total": 6
+    },
+    "source": null,
+    "sourceTree": null
+  },
+  "binding": {
+    "sourceToken": "__SF613_SOURCE_SHA__",
+    "treeToken": "__SF613_SOURCE_TREE__",
+    "sourceOccurrences": 1,
+    "treeOccurrences": 1,
+    "exactFutureSubstitutions": 2
+  },
+  "selection": {
+    "groups": 13,
+    "commands": 19,
+    "functionalProcesses": 9,
+    "declaredParentCases": 37,
+    "knownIsolatedChildren": 7,
+    "reports": 18,
+    "pins": 38,
+    "nameFilter": null
+  },
+  "preservation": {
+    "G2ToG10Literal": true,
+    "G11G12CopiedD33": {
+      "gitBlob": "6e621343ac701b2017654ff2228011df48793c1a",
+      "bytes": 20047,
+      "sha256": "2dbe18196ab07448ebe8afb041823b604ba738391ddedeb44081d2f4555a72c3",
+      "lf": 369,
+      "endsWithLF": true
+    },
+    "inheritedGroupsMeta": {
+      "gitBlob": "a5a63d5da80d91963e204a1bf383d74b5c323ffc",
+      "bytes": 936,
+      "sha256": "fdca807cf2e9f67657759438ddc7815583c6cc2e823118c682b8055b39a0f7e2",
+      "lf": 18,
+      "endsWithLF": true
+    },
+    "runnerAppProcessAndChildProcessUnchanged": true,
+    "outputBoundsUnchanged": true,
+    "request": "4a7b64a8392138f1b79d386557e48ac4453617f5",
+    "noTimeoutIncrease": true
+  },
+  "limits": {
+    "commandCapsMs": 3450000,
+    "parentCapsMs": 4290000,
+    "jobMinutes": 45,
+    "aggregateCapsFitJob": false,
+    "commandMinutes": 57.5,
+    "parentMinutes": 71.5,
+    "description": "Sum of caps, not an estimated duration or assurance that all caps fit the 45-minute job. Source/test budgets and existing caps are retained.",
+    "childOutputEnvelopeMayExceedOuterCaptureAtDeclaredWorstCase": true,
+    "captureOverflowFailsClosed": true,
+    "noRuntimeResult": true,
+    "noUIQualification": true,
+    "noAutomaticAnalytics": true,
+    "production": false
+  }
+}

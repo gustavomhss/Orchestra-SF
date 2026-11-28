@@ -1,0 +1,176 @@
+{
+  "schema": "sf613-c24-clean-analytics-proposal-v1",
+  "status": "PREPARED_NOT_EXECUTED",
+  "at": {
+    "current_time": "2026-11-28 18:51:45 UTC"
+  },
+  "source": {
+    "sha": "ff1dc37ddd004ee35b53170c41c4d1fdc56866d3",
+    "tree": "05155baf56c3e9a6e52c88d9387855f72815cf14",
+    "focalRun": 46175895509,
+    "rootFocalReceipt": {
+      "gitBlob": "102b7b6503f903468ea6e10eadd06f96faacbfff",
+      "bytes": 16566,
+      "sha256": "31c938d86637c5b1ef9aec5e2674df86e85c7c8c6cb4e110c910ca140e1c9aba",
+      "lf": 727,
+      "endsWithLF": true
+    },
+    "independentFocalReceipt": null
+  },
+  "request": {
+    "gitBlob": "eda49a023c07599de00f5af9642ee92b9d9adf3b",
+    "bytes": 295,
+    "sha256": "57ce93b730ddf4535548d255126b5bdd665c2a8e9cac62fdd01fcbc36add0a1e",
+    "lf": 0,
+    "endsWithLF": false,
+    "json": {
+      "package": "app",
+      "directory": "packages/app-shell",
+      "packageSelector": "@orchestra/app",
+      "runner": "playwright",
+      "args": [
+        "e2e/sucafina/design-wave-five-analytics.spec.ts"
+      ],
+      "env": {
+        "ORCHESTRA_EXPERIMENTAL_OMNI_SPAWNER": "strict",
+        "ORCHESTRA_CHANNEL": "prod"
+      },
+      "config": "e2e/playwright.production.config.ts"
+    },
+    "literalHistoricalRequest": true
+  },
+  "changes": [
+    {
+      "path": ".ci-run.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eda49a023c07599de00f5af9642ee92b9d9adf3b"
+    }
+  ],
+  "calculatedTree": {
+    "sha": "f677367d762d8fc9f8e94fb7e7a91204b0369511",
+    "actual": false
+  },
+  "preconditions": {
+    "requestAbsent": {
+      "present": false,
+      "path": ".ci-run.json",
+      "trees": [
+        "05155baf56c3e9a6e52c88d9387855f72815cf14"
+      ]
+    },
+    "preservedSourceAbsences": [
+      {
+        "path": ".ci-run.json",
+        "present": false
+      },
+      {
+        "path": "apps/cli/test/sucafina-proof-verification.test.ts",
+        "present": false
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/runtime/preview-progress-e16-diagnostic.ts",
+        "present": false
+      },
+      {
+        "path": "apps/cli/test/fixture/sucafina-preview-route-e16-diagnostic.ts",
+        "present": false
+      }
+    ],
+    "focalIntakeClosed": true,
+    "focalMainOriginalGets": 1,
+    "focalCleanupOriginalGets": 1,
+    "zipGets": 0
+  },
+  "pins": [
+    {
+      "path": ".github/workflows/test-ci.yml",
+      "gitBlob": "8cdc9485b3c26b75b6157981ca5c3300b1847151",
+      "bytes": 18476,
+      "sha256": "f8554fed390d2c1b1e40cc433abc0fddde95fea8b346c3b0bdc1eaee628b6a44",
+      "lf": 337,
+      "endsWithLF": true
+    },
+    {
+      "path": "script/test-ci-request.ts",
+      "gitBlob": "5007e48270b80c83eb719d35cec9e6343206a195",
+      "bytes": 17001,
+      "sha256": "4097286f73438bf767cf47561fc03e29338eef8ffd48149b2dcba0b3323fa4cc",
+      "lf": 280,
+      "endsWithLF": true
+    },
+    {
+      "path": "packages/app-shell/e2e/playwright.production.config.ts",
+      "gitBlob": "6dfd2ddffb73d3efc8cfe4b492aef25418c7930c",
+      "bytes": 4384,
+      "sha256": "cccd36594aa600935e3b0ca310bdf7cbb4eaf26e66147d22aee689fb206598ac",
+      "lf": 75,
+      "endsWithLF": true
+    },
+    {
+      "path": "packages/app-shell/playwright.config.ts",
+      "gitBlob": "d935c68f5b996c0e53195ec832b969c217fcf858",
+      "bytes": 1892,
+      "sha256": "8f324ab055ef943afc2e1deb1f7a3c9bb809e9530583e5641f3586bfc9d4d4b5",
+      "lf": 53,
+      "endsWithLF": true
+    },
+    {
+      "path": "packages/app-shell/package.json",
+      "gitBlob": "32567c3e0d67a3cceacab355bb34e291cd419c26",
+      "bytes": 4225,
+      "sha256": "b2e1fa57886983bc308f37db40c401afd2fcdecc09a6abbe68db2897f611f155",
+      "lf": 109,
+      "endsWithLF": true
+    },
+    {
+      "path": "packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts",
+      "gitBlob": "8441167f6857c6517db863f353cc9a158a153b7f",
+      "bytes": 56668,
+      "sha256": "236021a67bfbb6031e0f8919994c8f2b558f31234737b453d17fab95e42f5c19",
+      "lf": 815,
+      "endsWithLF": true
+    }
+  ],
+  "population": {
+    "specFiles": 1,
+    "originalJourneys": 2,
+    "selection": "whole original design-wave-five-analytics.spec.ts",
+    "workers": 1,
+    "retries": 0,
+    "repeatEach": 1,
+    "testBudgetsMs": [
+      780000,
+      660000
+    ],
+    "testBudgetSumMs": 1440000,
+    "jobMinutes": 45,
+    "performanceOrFitGuarantee": false
+  },
+  "planning": {
+    "branch": "ci-run-sf613c24a",
+    "sourceParentOnly": true,
+    "delta": "1A .ci-run.json; all product, UI and workflow bytes stay literal to the clean C24 source.",
+    "actualCommit": null,
+    "run": null,
+    "activation": null,
+    "originalIntake": "not applicable before own terminal run; retain originals before interpretation"
+  },
+  "claimLimits": [
+    "This is the existing hosted installed Analytics lane using the built production profile, not a production deployment and not G08 real Microsoft identity qualification.",
+    "The C24 source passed focal controls; this proposal does not transfer focal proof into installed UI acceptance.",
+    "Only actual original journey receipts and reviewable complete artifact evidence can qualify UI42-UI44.",
+    "E16 diagnostics and the C24 focal wrapper are absent; no timeout, retry, test selection or product fence is widened.",
+    "A previous run failure is retained; this new candidate includes C23 UI synchronization and C24 product changes, not an unchanged rerun."
+  ],
+  "authority": {
+    "production": false,
+    "execute": false,
+    "requires": [
+      "independent C24 focal receipt",
+      "actual one-addition snapshot audit and independent review",
+      "fresh protected-ref and no-existing-run preflight",
+      "one branch activation"
+    ]
+  }
+}

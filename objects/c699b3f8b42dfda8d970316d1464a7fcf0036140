@@ -1,0 +1,300 @@
+{
+  "schema": "sf-planner-scenario-work-package-v1",
+  "status": "PROPOSED_STATIC_REVIEW_PENDING_NO_EXECUTION",
+  "repository": "gustavomhss/Orchestra-SF",
+  "purpose": "Select the complete canonical sibling reader only inside the exact live native Finance work already admitted for this ordered pair, while preserving the original logical path otherwise.",
+  "base": {
+    "commit": "cc387c4b707f3b110a787634293d9ee93825fb58",
+    "tree": "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+    "description": "clean C23; no diagnostic overlay"
+  },
+  "proposedParent": "cc387c4b707f3b110a787634293d9ee93825fb58",
+  "delta": {
+    "modified": 4,
+    "added": 2,
+    "deleted": 0,
+    "paths": [
+      "apps/cli/src/sucafina-product/planner-record-proof-scope.ts",
+      "apps/cli/src/sucafina-product/finance-pair-observation.ts",
+      "apps/cli/src/sucafina-product/business-services.ts",
+      "apps/cli/src/sucafina-product/portfolio-comparison-scope.ts",
+      "apps/cli/test/fixture/sucafina-planner-scenario-work.test.ts",
+      "apps/cli/test/sucafina-planner-scenario-work.test.ts"
+    ],
+    "bytes": 27665,
+    "LF": 451,
+    "hunks": 17,
+    "addedLines": 460,
+    "removedLines": 9
+  },
+  "source": [
+    {
+      "role": "record",
+      "path": "apps/cli/src/sucafina-product/planner-record-proof-scope.ts",
+      "preimage": {
+        "bytes": 8729,
+        "sha256": "7af9317e7575f02adfe811ff9fcade1472b3d7a65eda19af64451e22a74b0e33",
+        "gitBlob": "e795e2154900e1b7c006a765f76bfe568fa1da03"
+      },
+      "postimage": {
+        "bytes": 11104,
+        "sha256": "d5f22032b8730608ad55c202278f78d3c4eb6483d0de4c9778b77e08a3ea688e",
+        "gitBlob": "5d28257b3867825adee4fc09e10f996f6fcacbab"
+      },
+      "readbackLiteral": true,
+      "uniqueAnchors": 10
+    },
+    {
+      "role": "finance",
+      "path": "apps/cli/src/sucafina-product/finance-pair-observation.ts",
+      "preimage": {
+        "bytes": 16776,
+        "sha256": "91aafd39be34b0fa812b4696486bbd79439f6bbc151d8d3febac755f88c51679",
+        "gitBlob": "baef3e2fe2169bc556d0358eac8cc74419a4b697"
+      },
+      "postimage": {
+        "bytes": 16803,
+        "sha256": "c875555ae63aaf80d97f02a15bd15dff01b7fbcc08ebf855ec4a703f0ccc3b85",
+        "gitBlob": "ae9f30104fab5f16413c6409f4b85f5b9cb4872c"
+      },
+      "readbackLiteral": true,
+      "uniqueAnchors": 1
+    },
+    {
+      "role": "business",
+      "path": "apps/cli/src/sucafina-product/business-services.ts",
+      "preimage": {
+        "bytes": 80982,
+        "sha256": "176cbd4105a73e90d22d10de3b19443a14de6206001e9a2b4a5f6dcefc3d0688",
+        "gitBlob": "3be682e658192bd3fe9c14805fb9e15591f7cc80"
+      },
+      "postimage": {
+        "bytes": 82697,
+        "sha256": "efb5ac0de8b22969895688b4434fcfc713c7a2d76a33a825114ac69f05604acf",
+        "gitBlob": "52b19af5ce623b92190df013351295e0a56305d7"
+      },
+      "readbackLiteral": true,
+      "uniqueAnchors": 6
+    },
+    {
+      "role": "scope",
+      "path": "apps/cli/src/sucafina-product/portfolio-comparison-scope.ts",
+      "preimage": {
+        "bytes": 23985,
+        "sha256": "4239d022a499250280de7b8eed31a7155a98db3fda15ef04248c88b08de64772",
+        "gitBlob": "b29b78a9d5d4159d1eec763e773ff34464e34821"
+      },
+      "postimage": {
+        "bytes": 24763,
+        "sha256": "70cd1c63226342d5e7fa5ce7fc81e1d752d109e4987a90f00f6c74f01fdff7cb",
+        "gitBlob": "a36e7efc3709dc03ef30be2c923efeb698ecde7d"
+      },
+      "readbackLiteral": true,
+      "uniqueAnchors": 2
+    }
+  ],
+  "controls": [
+    {
+      "role": "isolated child fixture",
+      "path": "apps/cli/test/fixture/sucafina-planner-scenario-work.test.ts",
+      "postimage": {
+        "bytes": 20874,
+        "sha256": "393c480fba6c8f01885bf0497eae3f25faf824e0a071732b6d00346e4614d673",
+        "gitBlob": "b1f9ffd23c41ae9857b6cd79f538bb717a3abf11"
+      },
+      "readbackLiteral": true,
+      "conditionalTestEnvironment": "SF_PLANNER_SCENARIO_WORK_CHILD=1",
+      "declarations": 1
+    },
+    {
+      "role": "whole-file parent",
+      "path": "apps/cli/test/sucafina-planner-scenario-work.test.ts",
+      "postimage": {
+        "bytes": 1896,
+        "sha256": "0c9bf5cee6f9aacf5c507c89b9ae4e17020d0522858396651e747a8c9fe52467",
+        "gitBlob": "0dd289777e88e2a344bff30989bbe78322db4c9e"
+      },
+      "readbackLiteral": true,
+      "declarations": 1
+    }
+  ],
+  "supports": {
+    "sourceDiff": {
+      "bytes": 17420,
+      "sha256": "f72773546fc3a75b50e633604aad01db1daacebddba2300db89f9112aff9bc35",
+      "gitBlob": "4e31fadc42703c319eed2709546325afc52c1984",
+      "readbackLiteral": true
+    },
+    "fullDiff": {
+      "bytes": 41191,
+      "sha256": "a471a5955a335c24a13a14d2f09e10dea092c1d2f7ff6ae222641863d858ccc3",
+      "gitBlob": "c32260803e0880c542f862368f0cb8f4798b5f16",
+      "readbackLiteral": true
+    },
+    "derivation": {
+      "bytes": 53201,
+      "sha256": "9e3efdb794603b26259d5eb28c9bea2eaaad15552cbb46f229e4e9b957fe9693",
+      "gitBlob": "4b77dc50060c2d586cd300171e3b020e0d1b635d",
+      "readbackLiteral": true
+    },
+    "bounds": {
+      "bytes": 14885,
+      "sha256": "99bba6e394a9d0dbdc9ccae6f78ae65f1431345c69034e04c3c20af8b422a6aa",
+      "gitBlob": "07af94a4186e611c3cb588c345dc1828e73f202f",
+      "readbackLiteral": true
+    }
+  },
+  "sourceContract": {
+    "exactNativeGate": "factory-born private record frame + live native owner + call + ordered pair + original business/reader identities",
+    "scopeRestriction": "only criteria=true resolveMany, after existing guards; scalar and criteria=false unchanged",
+    "absent": "original scenarioFences and memo branch literal",
+    "invalid": "denied without canonical replay or reacquisition of a replacement lease",
+    "reader": "product.scenarios original factory object with its pinned methods, never Decisions scenarioLookup; full original batch and canonical producer remain unchanged",
+    "noRegistrar": "both maps are private and registrations happen only inside their factories; exported functions only query",
+    "work": "exact Frame captured once; workOpen closes before final acceptance and in finally; captured lease must still refer to that Frame after await",
+    "compatibility": "recordProof returns exactly {observe,run}; optional last run argument preserves old six-argument callers and structural fixtures"
+  },
+  "controlledEvidence": {
+    "classification": "finite native composition control with isolated transparent factory delegation counters; not installed UI qualification",
+    "nativePositive": "actual Finance observation, registered scope, native readonly identity/bytes and canonical reader body once per read",
+    "privateFrameNegatives": "real factory scope and real root proof; unchanged callback supplied by the control, not a second complete Finance witness",
+    "sameOwnerReplacement": "L1 full-reader result remains pending; L1 closes; L2 with same owner/call/pair becomes current; L1 lease/result must stay refused with exactly one full producer call",
+    "noSwallowedNegativeAssertions": "negative returned values and work counts checked outside catch-converting boundaries",
+    "projectionComparison": "uses existing projectionDigest only in assertion to exclude contextual timestamps; product values are never normalized or rewritten",
+    "futureOutcomeLabels": [
+      "absent-keeps-original-logical-route",
+      "real-finance-owner",
+      "original-factory-reader",
+      "full-reader-once-per-call",
+      "unregistered-scope-absent",
+      "foreign-host-reader-call-refused",
+      "ordered-pair-only",
+      "work-lease-closes",
+      "exact-frame-not-compatible-replacement",
+      "late-read-denied-without-replay",
+      "reentrant-frame-denied-without-work-or-replay",
+      "caller-pair-change-denied-after-await",
+      "native-resources-closed"
+    ],
+    "report": {
+      "prefix": "SF_PLANNER_SCENARIO_WORK_LEASE ",
+      "schema": "sf-planner-scenario-work-v1",
+      "qualification": false,
+      "byteCapWithLF": 8192,
+      "modelChildBytes": 704,
+      "modelParentBytes": 739,
+      "runtimePID": true,
+      "actual": null
+    },
+    "sites": {
+      "childExpect": 62,
+      "parentExpect": 7,
+      "childAwaitTokens": 46,
+      "parentDeclarations": 1,
+      "childDeclarations": 1,
+      "runtimeAssertions": null
+    }
+  },
+  "executionEnvelope": {
+    "childCooperativeMs": 105000,
+    "childBunMs": 120000,
+    "childProcessMs": 135000,
+    "parentBunMs": 150000,
+    "childStdoutBytes": 1048576,
+    "childStderrBytes": 1048576,
+    "killSignal": "SIGTERM",
+    "forceKillAfterMs": 1000,
+    "proposedFocalProcessMs": 180000,
+    "proposedFocalParentMs": 240000,
+    "note": "Nested configured limits, not an empirical duration or a guarantee of fitting the global campaign."
+  },
+  "existingReferenceInputs": [
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/sensitivity-observation-fixture.ts",
+      "bytes": 11755,
+      "sha256": "a5ab56d35dfb0e8c7824110c83e4e33496a6bf39815a3ec5a51cc5e3dd411355",
+      "gitBlob": "120f4169cec2e5e82a961399230476a83a5425b7",
+      "role": "actual native fixture, canonical projector opt-in"
+    },
+    {
+      "path": "apps/cli/test/fixture/sucafina-planner-record-wiring.test.ts",
+      "bytes": 26582,
+      "sha256": "e0beb75c56afb8cd0947cf7e3f10b8e52623444ca5ad2f3704e1c9d274e97e86",
+      "gitBlob": "699c7ca4793d46ed5a90d880a6d8412ab19cd79d",
+      "role": "isolated process/factory-delegation pattern; remains unchanged and does not prove new gate"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/planner-record-proof-scope.test.ts",
+      "bytes": 48989,
+      "sha256": "7e28b82d02616a154a6b8a4a6a6af7fbf37d52381749b6d78e4381ad0d06d179",
+      "gitBlob": "3fa4b1344593e40d830f1abb1d92e43cf90a56a1",
+      "role": "existing actual native root/frame control pattern, remains unchanged"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/portfolio-criteria-invocation.test.ts",
+      "bytes": 14755,
+      "sha256": "4c9845a157e8f77c7908f1e24464aff29d32550ead6c9a7e124e4a4026f5309f",
+      "gitBlob": "abcf80346b94fe2dd5fa727b3aba212b21dd4a1d",
+      "role": "existing logical memo/source/coverage/drift controls, remain unchanged"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/product/planner/scenario-comparison-port.ts",
+      "gitBlob": "1782c2094239c3712d3a895a6a25f4160fb429c7",
+      "role": "canonical batch remains literal"
+    },
+    {
+      "path": "modules/sucafina/Sucafinav1/product/planner/stored-scenarios.ts",
+      "bytes": 8878,
+      "sha256": "320525a745a90455ca7db255350ad3daa756be0e2781e26086a6280a355e031c",
+      "gitBlob": "7779595b7440daca4769883432ac81fc3c8bb0e2",
+      "role": "full canonical sibling reader remains literal"
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/planner-calculation-root.ts",
+      "bytes": 12451,
+      "sha256": "11b611014da00ba0192527dc79ded7a97d65a2a01e37f5d3305e7845def15a28",
+      "gitBlob": "244d46ee41e9ce288a7260938174a57161137bab",
+      "role": "private native owner/proof remains literal"
+    }
+  ],
+  "review": {
+    "author": "data-only unique-anchor reconstruction and inverse, minimal patches for all six paths, Git creation and literal readback; no repository execution",
+    "peer": "Focal reported preliminary source/control and full roundtrip review without a material finding; final documentary receipt remains pending at this package cut",
+    "peerReceipt": null,
+    "basePathResolution": "root and Focal confirmed the four preimages; Focal confirmed both added paths absent in C23",
+    "noTransferOfPeerCounts": true
+  },
+  "limitations": [
+    "No repository module was executed, compiled, typechecked or tested by this proposal.",
+    "No performance improvement, exclusive CPU cost, cache hit, installed preview success or UI qualification is inferred.",
+    "criteria=true alone cannot issue the lease. The static UI44 sensitivity route has not demonstrated this Finance work, and scalar reads are unchanged.",
+    "No common cause is inferred between preview timeout and BI06 aborted acquisition.",
+    "The test-controlled module factory delegates are not a new source authenticity theorem for arbitrary pre-bootstrap module replacement.",
+    "Existing logical source/coverage/authority/sibling and record-proof owner controls remain separate selected cases; their future execution is root-owned.",
+    "No new source tree, commit, ref, CI run, original log acquisition or ZIP acquisition is included."
+  ],
+  "remaining": [
+    "Root and peer documentary review of this exact package.",
+    "Root-only creation and independent audit of actual clean source and focal objects, bindings and complete carrier selection.",
+    "Any authorized focal run and reception must use its exact future snapshot; no expected report or static site count is a runtime result.",
+    "Analytics, installed UI acceptance, final C613 composition and Migration remain separate gates."
+  ],
+  "finalBindings": {
+    "source": null,
+    "sourceTree": null,
+    "focal": null,
+    "focalTree": null,
+    "run": null
+  },
+  "acquisitions": {
+    "originalLogGets": 0,
+    "zipGets": 0
+  },
+  "mutations": {
+    "blobsOnly": true,
+    "trees": 0,
+    "commits": 0,
+    "refs": 0,
+    "runs": 0
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "schema": "sf-bi06-selection-precondition-draft-v1",
+  "status": "STATIC_DRAFT_NO_EXECUTION",
+  "scope": "One BI06 selection precondition in the original Analytics spec; same-request acquisition unchanged.",
+  "sourceReference": {
+    "commit": "ad3a4a7527baf1e092e87b5478626b2f0a3be57c",
+    "tree": "11bf210f469be26630c39db586bcfcce87e0de1b",
+    "candidate": null,
+    "candidateTree": null
+  },
+  "file": {
+    "path": "packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts",
+    "mode": "100644",
+    "before": {
+      "git": "f8a62baf167a1a4374122552a770f1ec49f56313",
+      "bytes": 56661,
+      "sha256": "468767263b4495ce78204206d8ae3c33f836e6724ce7125afcbd79ae8c9a74f6",
+      "lf": 814,
+      "endsWithLF": true
+    },
+    "after": {
+      "git": "8441167f6857c6517db863f353cc9a158a153b7f",
+      "bytes": 56668,
+      "sha256": "236021a67bfbb6031e0f8919994c8f2b558f31234737b453d17fab95e42f5c19",
+      "lf": 815,
+      "endsWithLF": true,
+      "readbackLiteral": true
+    }
+  },
+  "operations": [
+    {
+      "kind": "unique-literal-replace",
+      "occurrences": 1,
+      "before": "  if (await operationsSelection.isVisible()) await operationsSelection.selectOption({ index: 1 })\n",
+      "after": "  await expect(operationsSelection).toBeVisible()\n  await operationsSelection.selectOption({ index: 1 })\n"
+    }
+  ],
+  "patch": {
+    "git": "376e55175e759b9566c48262816d34afcf65c61b",
+    "bytes": 1083,
+    "sha256": "fbc451a27c372157cf4f0e322f76e2a85ab60738fb79c0ee6374fccbd5528abf",
+    "lf": 14,
+    "endsWithLF": true,
+    "readbackLiteral": true,
+    "forwardLiteral": true,
+    "inverseLiteral": true
+  },
+  "change": {
+    "files": 1,
+    "hunks": 1,
+    "addedLines": 2,
+    "removedLines": 1,
+    "byteDelta": 7,
+    "lfDelta": 1,
+    "expectSiteDelta": 1,
+    "awaitTokenDelta": 0
+  },
+  "derivation": {
+    "anchorForwardLiteral": true,
+    "anchorInverseLiteral": true,
+    "patchForwardLiteral": true,
+    "patchInverseLiteral": true,
+    "allOtherBytesLiteral": true
+  },
+  "reason": {
+    "concretePrecondition": "chooseBi awaits the options Response headers. A following immediate isVisible probe may skip selecting BI06 while the option body has not yet become visible.",
+    "revisedPrecondition": "Await the selection control's visible state, then perform the same single selectOption({index:1}); no new data acquisition.",
+    "failureCause": "NOT_DEMONSTRATED: the ERR_ABORTED origin remains unknown. This draft is not an asserted fix for that abort.",
+    "observedFailure": {
+      "run": "46165435477/1",
+      "source": "c53f203066ab94f8db25d02e9ecc0a5a8d9c48ba",
+      "tree": "6b8fb4e676d778745ccc851efd5ad272a15254a7",
+      "mainCopiesManifest": "fa2c6d4de11a18fba9cdcd9a3247c17ab00df509",
+      "nativeRequestFailedAt": "2026-11-28T16:38:37.6427120Z",
+      "networkLoadingFailedAt": "2026-11-28T16:38:37.6506699Z",
+      "fieldLimit": "sameNativeRequest=false/bodyObserved=false/http=null are not proof of a different Request or absent response headers."
+    }
+  },
+  "preserved": {
+    "originalObserver": {
+      "path": "packages/app-shell/e2e/sucafina/design-support/wave-five-analytics.ts",
+      "git": "5f4e4ec23187f2b8eaa4a3796372d4c3ce4fdb5e",
+      "changed": false
+    },
+    "captureOriginalBiDataBodyLiteral": true,
+    "requestOwnershipAndIdentityAssertionsLiteral": true,
+    "originalGetResponseBodyOnly": true,
+    "originalClickCountUnchanged": true,
+    "allOtherSpecBytesLiteral": true,
+    "noRefetch": true,
+    "noActionRetry": true,
+    "noIgnoredFailure": true,
+    "noFixedSleep": true,
+    "noObserverRelaxation": true,
+    "previewWaiterMs": 60000,
+    "sensitivityWaiterMs": 120000,
+    "testTimeoutsMs": [
+      780000,
+      660000
+    ]
+  },
+  "officialReferences": [
+    {
+      "url": "https://playwright.dev/docs/api/class-locator#locator-is-visible",
+      "use": "isVisible returns immediately and does not wait for the element to become visible."
+    },
+    {
+      "url": "https://playwright.dev/docs/test-assertions",
+      "use": "Awaited visible assertion waits for the required UI state; assertions do not repeat the data acquisition action."
+    },
+    {
+      "url": "https://playwright.dev/docs/api/class-request",
+      "use": "Response headers precede requestfinished/full body completion."
+    }
+  ],
+  "runtime": {
+    "executed": false,
+    "result": null,
+    "assertionsObserved": null,
+    "qualification": null
+  },
+  "mutations": {
+    "createdGitBlobsOnly": true,
+    "treeCreated": false,
+    "commitCreated": false,
+    "refChanged": false,
+    "runStarted": false,
+    "originalLogGets": 0,
+    "zipGets": 0
+  }
+}

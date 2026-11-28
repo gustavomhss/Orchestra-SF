@@ -1,0 +1,4539 @@
+{
+  "schema": "sf613-c24-analytics-derived-extraction-v1",
+  "status": "DERIVED_FROM_PERMANENTLY_CLOSED_ORIGINAL_COPIES",
+  "at": {
+    "current_time": "2026-11-28 19:25:30 UTC"
+  },
+  "source": {
+    "sha": "ff1dc37ddd004ee35b53170c41c4d1fdc56866d3",
+    "tree": "05155baf56c3e9a6e52c88d9387855f72815cf14"
+  },
+  "snapshot": {
+    "sha": "7a75a00d21dd875045387b236194e367659c002a",
+    "tree": "f677367d762d8fc9f8e94fb7e7a91204b0369511"
+  },
+  "runId": 46178973326,
+  "originalMainManifest": {
+    "gitBlob": "59298b9e3beb971094ae3cb2ca6633e53014a5ab",
+    "bytes": 7865,
+    "sha256": "a7d53a6fb729b79dac22f393031ce3d2583929cfd4d75a1467f7f5bb874a7aa9",
+    "lf": 272,
+    "endsWithLF": true
+  },
+  "originalClosure": {
+    "gitBlob": "1874e1dccedeb7cb4d7a5a19f8dd8b6a121f29f4",
+    "bytes": 9572,
+    "sha256": "8935e250212c7232db6f40eafb987824d676cb71052adc62fc586a04d37974e3",
+    "lf": 305,
+    "endsWithLF": true
+  },
+  "markerUnion": {
+    "gitBlob": "3a2ee2ef76257741bd8c8eb931eb1aa5c60d3591",
+    "bytes": 34309,
+    "sha256": "16bf7b59ed77b92fbcac7e40562568cc762be4f4a34b83c69d60babf14c54651",
+    "lf": 97,
+    "endsWithLF": true
+  },
+  "counts": {
+    "SF_DESIGN_DISCOVERY": 2,
+    "SF_ANALYTICS_SOURCE": 45,
+    "SF_OWNER_ADMISSION_READS": 8,
+    "SF_ANALYTICS_CONTEXT": 2,
+    "SF_DESIGN_PREVIEW": 212,
+    "SF_ANALYTICS_CAPTURE": 46,
+    "SF_DESIGN_DIAGNOSTICS": 5,
+    "SF_ANALYTICS_SCOPE": 1
+  },
+  "semanticReports": [
+    {
+      "line": 1114,
+      "prefix": "SF_DESIGN_DISCOVERY",
+      "payload": "{\"selector\":\"native-workspace\",\"count\":1,\"installations\":[{\"installationId\":\"836659f8-1f0a-497d-a15e-0d5bd1a98db0\",\"projectId\":\"global\",\"hostId\":\"c31124b4-25d3-45f1-924a-55f0fa24d376\"}]}",
+      "value": {
+        "selector": "native-workspace",
+        "count": 1,
+        "installations": [
+          {
+            "installationId": "836659f8-1f0a-497d-a15e-0d5bd1a98db0",
+            "projectId": "global",
+            "hostId": "c31124b4-25d3-45f1-924a-55f0fa24d376"
+          }
+        ]
+      }
+    },
+    {
+      "line": 1116,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"decision-controls\",\"http\":200,\"status\":\"ok\"}",
+      "value": {
+        "operation": "decision-controls",
+        "http": 200,
+        "status": "ok"
+      }
+    },
+    {
+      "line": 1118,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"decision-controls\",\"http\":200,\"status\":\"ok\"}",
+      "value": {
+        "operation": "decision-controls",
+        "http": 200,
+        "status": "ok"
+      }
+    },
+    {
+      "line": 1120,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"parameter-source-read\",\"http\":200,\"status\":\"ok\"}",
+      "value": {
+        "operation": "parameter-source-read",
+        "http": 200,
+        "status": "ok"
+      }
+    },
+    {
+      "line": 1122,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"decision-promote-parameter\",\"http\":200,\"status\":\"ok\",\"parameterPeriod\":{\"start\":\"2026-02-01\",\"end\":\"2026-02-28\"},\"parameterUnit\":\"USD\"}",
+      "value": {
+        "operation": "decision-promote-parameter",
+        "http": 200,
+        "status": "ok",
+        "parameterPeriod": {
+          "start": "2026-02-01",
+          "end": "2026-02-28"
+        },
+        "parameterUnit": "USD"
+      }
+    },
+    {
+      "line": 1124,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"decision-controls\",\"http\":200,\"status\":\"ok\"}",
+      "value": {
+        "operation": "decision-controls",
+        "http": 200,
+        "status": "ok"
+      }
+    },
+    {
+      "line": 1126,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"sensitivity-controls-units-read\",\"http\":200,\"status\":\"ok\"}",
+      "value": {
+        "operation": "sensitivity-controls-units-read",
+        "http": 200,
+        "status": "ok"
+      }
+    },
+    {
+      "line": 1128,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"decision-criteria\",\"phase\":\"source-request\",\"method\":\"POST\",\"ownerBinding\":\"exact\"}",
+      "value": {
+        "operation": "decision-criteria",
+        "phase": "source-request",
+        "method": "POST",
+        "ownerBinding": "exact"
+      }
+    },
+    {
+      "line": 1130,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"decision-criteria\",\"http\":200,\"status\":\"ok\",\"elapsedMs\":941}",
+      "value": {
+        "operation": "decision-criteria",
+        "http": 200,
+        "status": "ok",
+        "elapsedMs": 941
+      }
+    },
+    {
+      "line": 1132,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"sensitivity-controls-units-read\",\"http\":200,\"status\":\"ok\"}",
+      "value": {
+        "operation": "sensitivity-controls-units-read",
+        "http": 200,
+        "status": "ok"
+      }
+    },
+    {
+      "line": 1134,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"sensitivity-rule-fixture-registered-readback\",\"status\":\"ok\",\"caseVersion\":6,\"criterionId\":\"8e0d18ea-99cc-472c-872b-cb300fb420a4\",\"ruleRef\":\"criterion-rule:76e4afecfc9499e8999bd92f5f3c7db5c64c73acc2748e5ffce28a7f55b9d65e\",\"previousVersion\":1,\"ruleVersion\":2,\"baselineRef\":\"decision-result:fb0e386940795342fd11c2e6d5c57cef26931a997011d6cc93b14d81473e1df8\",\"scenarioRef\":\"decision-result:665966c89ed743fbf8dc6aa7eab065d05c0adca6c8e67562903b1dc9eb873cb9\",\"parameterRef\":\"639fbded-e9bd-4f33-a1f8-bc12aff391d7:2\",\"parameterUnit\":\"USD\",\"resultUnit\":\"USD\",\"engineVersion\":\"planner-runtime-v1\",\"sourceReferences\":[{\"refId\":\"planner-version:4ef53677-9b4e-403b-a533-ad160cbb41ec:81e83245-5c0b-41c6-9453-c760170f0924:1\",\"refDigest\":\"b860dd6891fcf6f9daef1c10584c0e48bcac332e8c65d130facf852aed6b5108\"},{\"refId\":\"planner-version:e1daa1ee-bda8-4b16-8861-67259598c0e3:4a5844a3-9712-4a47-8879-2a8f788d8c4e:1\",\"refDigest\":\"5d942a0de2800aab901c5ae01c8136fd3cbbd718570d478c9cd8184d0986b371\"}],\"originalCaseUnchanged\":true,\"originalUnitsReadbackMatched\":true,\"acquisition\":\"original-register-canonical-resolve-then-controls-units-and-version\"}",
+      "value": {
+        "operation": "sensitivity-rule-fixture-registered-readback",
+        "status": "ok",
+        "caseVersion": 6,
+        "criterionId": "8e0d18ea-99cc-472c-872b-cb300fb420a4",
+        "ruleRef": "criterion-rule:76e4afecfc9499e8999bd92f5f3c7db5c64c73acc2748e5ffce28a7f55b9d65e",
+        "previousVersion": 1,
+        "ruleVersion": 2,
+        "baselineRef": "decision-result:fb0e386940795342fd11c2e6d5c57cef26931a997011d6cc93b14d81473e1df8",
+        "scenarioRef": "decision-result:665966c89ed743fbf8dc6aa7eab065d05c0adca6c8e67562903b1dc9eb873cb9",
+        "parameterRef": "639fbded-e9bd-4f33-a1f8-bc12aff391d7:2",
+        "parameterUnit": "USD",
+        "resultUnit": "USD",
+        "engineVersion": "planner-runtime-v1",
+        "sourceReferences": [
+          {
+            "refId": "planner-version:4ef53677-9b4e-403b-a533-ad160cbb41ec:81e83245-5c0b-41c6-9453-c760170f0924:1",
+            "refDigest": "b860dd6891fcf6f9daef1c10584c0e48bcac332e8c65d130facf852aed6b5108"
+          },
+          {
+            "refId": "planner-version:e1daa1ee-bda8-4b16-8861-67259598c0e3:4a5844a3-9712-4a47-8879-2a8f788d8c4e:1",
+            "refDigest": "5d942a0de2800aab901c5ae01c8136fd3cbbd718570d478c9cd8184d0986b371"
+          }
+        ],
+        "originalCaseUnchanged": true,
+        "originalUnitsReadbackMatched": true,
+        "acquisition": "original-register-canonical-resolve-then-controls-units-and-version"
+      }
+    },
+    {
+      "line": 1136,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"decision-compare\",\"phase\":\"source-request\",\"method\":\"POST\",\"ownerBinding\":\"exact\"}",
+      "value": {
+        "operation": "decision-compare",
+        "phase": "source-request",
+        "method": "POST",
+        "ownerBinding": "exact"
+      }
+    },
+    {
+      "line": 1138,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"decision-compare\",\"http\":200,\"status\":\"ok\",\"elapsedMs\":35529}",
+      "value": {
+        "operation": "decision-compare",
+        "http": 200,
+        "status": "ok",
+        "elapsedMs": 35529
+      }
+    },
+    {
+      "line": 1140,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"portfolio-selection-fixture-basis\",\"initialVersion\":0,\"basis\":\"new-isolated-fixture-with-no-prior-registration\",\"caseVersion\":6,\"criteriaCount\":1}",
+      "value": {
+        "operation": "portfolio-selection-fixture-basis",
+        "initialVersion": 0,
+        "basis": "new-isolated-fixture-with-no-prior-registration",
+        "caseVersion": 6,
+        "criteriaCount": 1
+      }
+    },
+    {
+      "line": 1142,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"decision-select-portfolio\",\"phase\":\"source-request\",\"method\":\"POST\",\"ownerBinding\":\"exact\"}",
+      "value": {
+        "operation": "decision-select-portfolio",
+        "phase": "source-request",
+        "method": "POST",
+        "ownerBinding": "exact"
+      }
+    },
+    {
+      "line": 1144,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"decision-select-portfolio\",\"http\":200,\"status\":\"ok\",\"elapsedMs\":20750}",
+      "value": {
+        "operation": "decision-select-portfolio",
+        "http": 200,
+        "status": "ok",
+        "elapsedMs": 20750
+      }
+    },
+    {
+      "line": 1146,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"decision-controls\",\"http\":200,\"status\":\"ok\"}",
+      "value": {
+        "operation": "decision-controls",
+        "http": 200,
+        "status": "ok"
+      }
+    },
+    {
+      "line": 1148,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"decision-compare\",\"phase\":\"source-request\",\"method\":\"POST\",\"ownerBinding\":\"exact\"}",
+      "value": {
+        "operation": "decision-compare",
+        "phase": "source-request",
+        "method": "POST",
+        "ownerBinding": "exact"
+      }
+    },
+    {
+      "line": 1150,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"decision-compare\",\"http\":200,\"status\":\"ok\",\"elapsedMs\":33186}",
+      "value": {
+        "operation": "decision-compare",
+        "http": 200,
+        "status": "ok",
+        "elapsedMs": 33186
+      }
+    },
+    {
+      "line": 1152,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"portfolio-selection-registered-readback\",\"status\":\"ok\",\"selectionVersion\":1,\"caseVersion\":6,\"originalAlternativePairMatched\":true,\"originalCriteriaMatched\":true,\"currentComparisonUnchanged\":true,\"acquisition\":\"original-register-canonical-read-then-controls-and-comparison\"}",
+      "value": {
+        "operation": "portfolio-selection-registered-readback",
+        "status": "ok",
+        "selectionVersion": 1,
+        "caseVersion": 6,
+        "originalAlternativePairMatched": true,
+        "originalCriteriaMatched": true,
+        "currentComparisonUnchanged": true,
+        "acquisition": "original-register-canonical-read-then-controls-and-comparison"
+      }
+    },
+    {
+      "line": 1154,
+      "prefix": "SF_OWNER_ADMISSION_READS",
+      "payload": "{\"contexts\":[{\"status\":200,\"elapsedMs\":4152.374040999974},{\"status\":200,\"elapsedMs\":5969.605335999979}]}",
+      "value": {
+        "contexts": [
+          {
+            "status": 200,
+            "elapsedMs": 4152.374040999974
+          },
+          {
+            "status": 200,
+            "elapsedMs": 5969.605335999979
+          }
+        ]
+      }
+    },
+    {
+      "line": 1156,
+      "prefix": "SF_ANALYTICS_CONTEXT",
+      "payload": "{\"stage\":\"UI42-list\",\"http\":200,\"status\":\"ok\",\"acquisition\":\"authenticated-original-readback\",\"ownerBinding\":\"exact\",\"resources\":[{\"family\":\"decisions\",\"resource\":\"case-intent\",\"state\":\"partial\",\"operations\":[{\"operationId\":\"decisions.controls.read\",\"state\":\"ready\",\"operational\":true,\"reason\":null}]},{\"family\":\"decisions\",\"resource\":\"assumptions\",\"state\":\"partial\",\"operations\":[{\"operationId\":\"decisions.controls.read\",\"state\":\"ready\",\"operational\":true,\"reason\":null}]},{\"family\":\"portfolio\",\"resource\":\"campaign\",\"state\":\"partial\",\"operations\":[{\"operationId\":\"portfolio.decision-portfolio-evaluate\",\"state\":\"ready\",\"operational\":true,\"reason\":null},{\"operationId\":\"portfolio.decision-portfolio-preview\",\"state\":\"ready\",\"operational\":true,\"reason\":null},{\"operationId\":\"portfolio.decision-portfolio-read\",\"state\":\"ready\",\"operational\":true,\"reason\":null},{\"operationId\":\"portfolio.decision-portfolio-reconcile\",\"state\":\"unavailable\",\"operational\":false,\"reason\":\"operational-source-unavailable\"},{\"operationId\":\"portfolio.decision-portfolio-results\",\"state\":\"ready\",\"operational\":true,\"reason\":null},{\"operationId\":\"portfolio.decision-prepare-portfolio\",\"state\":\"unavailable\",\"operational\":false,\"reason\":\"operational-source-unavailable\"},{\"operationId\":\"portfolio.decision-promote-portfolio\",\"state\":\"unavailable\",\"operational\":false,\"reason\":\"operational-source-unavailable\"}]},{\"family\":\"portfolio\",\"resource\":\"results\",\"state\":\"partial\",\"operations\":[{\"operationId\":\"portfolio.decision-portfolio-evaluate\",\"state\":\"ready\",\"operational\":true,\"reason\":null},{\"operationId\":\"portfolio.decision-portfolio-preview\",\"state\":\"ready\",\"operational\":true,\"reason\":null},{\"operationId\":\"portfolio.decision-portfolio-read\",\"state\":\"ready\",\"operational\":true,\"reason\":null},{\"operationId\":\"portfolio.decision-portfolio-reconcile\",\"state\":\"unavailable\",\"operational\":false,\"reason\":\"operational-source-unavailable\"},{\"operationId\":\"portfolio.decision-portfolio-results\",\"state\":\"ready\",\"operational\":true,\"reason\":null},{\"operationId\":\"portfolio.decision-prepare-portfolio\",\"state\":\"unavailable\",\"operational\":false,\"reason\":\"operational-source-unavailable\"},{\"operationId\":\"portfolio.decision-promote-portfolio\",\"state\":\"unavailable\",\"operational\":false,\"reason\":\"operational-source-unavailable\"}]},{\"family\":\"portfolio\",\"resource\":\"sensitivity\",\"state\":\"ready\",\"operations\":[{\"operationId\":\"portfolio.decision-sensitivity-evaluate\",\"state\":\"ready\",\"operational\":true,\"reason\":null},{\"operationId\":\"portfolio.decision-sensitivity-read\",\"state\":\"ready\",\"operational\":true,\"reason\":null},{\"operationId\":\"portfolio.decision-sensitivity-units\",\"state\":\"ready\",\"operational\":true,\"reason\":null}]}]}",
+      "value": {
+        "stage": "UI42-list",
+        "http": 200,
+        "status": "ok",
+        "acquisition": "authenticated-original-readback",
+        "ownerBinding": "exact",
+        "resources": [
+          {
+            "family": "decisions",
+            "resource": "case-intent",
+            "state": "partial",
+            "operations": [
+              {
+                "operationId": "decisions.controls.read",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              }
+            ]
+          },
+          {
+            "family": "decisions",
+            "resource": "assumptions",
+            "state": "partial",
+            "operations": [
+              {
+                "operationId": "decisions.controls.read",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              }
+            ]
+          },
+          {
+            "family": "portfolio",
+            "resource": "campaign",
+            "state": "partial",
+            "operations": [
+              {
+                "operationId": "portfolio.decision-portfolio-evaluate",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              },
+              {
+                "operationId": "portfolio.decision-portfolio-preview",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              },
+              {
+                "operationId": "portfolio.decision-portfolio-read",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              },
+              {
+                "operationId": "portfolio.decision-portfolio-reconcile",
+                "state": "unavailable",
+                "operational": false,
+                "reason": "operational-source-unavailable"
+              },
+              {
+                "operationId": "portfolio.decision-portfolio-results",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              },
+              {
+                "operationId": "portfolio.decision-prepare-portfolio",
+                "state": "unavailable",
+                "operational": false,
+                "reason": "operational-source-unavailable"
+              },
+              {
+                "operationId": "portfolio.decision-promote-portfolio",
+                "state": "unavailable",
+                "operational": false,
+                "reason": "operational-source-unavailable"
+              }
+            ]
+          },
+          {
+            "family": "portfolio",
+            "resource": "results",
+            "state": "partial",
+            "operations": [
+              {
+                "operationId": "portfolio.decision-portfolio-evaluate",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              },
+              {
+                "operationId": "portfolio.decision-portfolio-preview",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              },
+              {
+                "operationId": "portfolio.decision-portfolio-read",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              },
+              {
+                "operationId": "portfolio.decision-portfolio-reconcile",
+                "state": "unavailable",
+                "operational": false,
+                "reason": "operational-source-unavailable"
+              },
+              {
+                "operationId": "portfolio.decision-portfolio-results",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              },
+              {
+                "operationId": "portfolio.decision-prepare-portfolio",
+                "state": "unavailable",
+                "operational": false,
+                "reason": "operational-source-unavailable"
+              },
+              {
+                "operationId": "portfolio.decision-promote-portfolio",
+                "state": "unavailable",
+                "operational": false,
+                "reason": "operational-source-unavailable"
+              }
+            ]
+          },
+          {
+            "family": "portfolio",
+            "resource": "sensitivity",
+            "state": "ready",
+            "operations": [
+              {
+                "operationId": "portfolio.decision-sensitivity-evaluate",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              },
+              {
+                "operationId": "portfolio.decision-sensitivity-read",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              },
+              {
+                "operationId": "portfolio.decision-sensitivity-units",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "line": 1168,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI42-list-dark-desktop-test-data\",\"width\":1440,\"surface\":\"UI42\",\"stage\":\"list\"}",
+      "value": {
+        "name": "UI42-list-dark-desktop-test-data",
+        "width": 1440,
+        "surface": "UI42",
+        "stage": "list"
+      }
+    },
+    {
+      "line": 1180,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI42-list-light-desktop-test-data\",\"width\":1440,\"surface\":\"UI42\",\"stage\":\"list\"}",
+      "value": {
+        "name": "UI42-list-light-desktop-test-data",
+        "width": 1440,
+        "surface": "UI42",
+        "stage": "list"
+      }
+    },
+    {
+      "line": 1186,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI42-list-dark-390-test-data\",\"width\":390,\"surface\":\"UI42\",\"stage\":\"list\"}",
+      "value": {
+        "name": "UI42-list-dark-390-test-data",
+        "width": 390,
+        "surface": "UI42",
+        "stage": "list"
+      }
+    },
+    {
+      "line": 1192,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI42-list-light-320-test-data\",\"width\":320,\"surface\":\"UI42\",\"stage\":\"list\"}",
+      "value": {
+        "name": "UI42-list-light-320-test-data",
+        "width": 320,
+        "surface": "UI42",
+        "stage": "list"
+      }
+    },
+    {
+      "line": 1194,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"decision-portfolio-results\",\"phase\":\"native-request\",\"sequence\":1,\"method\":\"POST\",\"ownerBinding\":\"exact\"}",
+      "value": {
+        "operation": "decision-portfolio-results",
+        "phase": "native-request",
+        "sequence": 1,
+        "method": "POST",
+        "ownerBinding": "exact"
+      }
+    },
+    {
+      "line": 1196,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"decision-portfolio-results\",\"phase\":\"native-request-failed\",\"sequence\":1,\"ownerBinding\":\"exact\",\"elapsedMs\":282}",
+      "value": {
+        "operation": "decision-portfolio-results",
+        "phase": "native-request-failed",
+        "sequence": 1,
+        "ownerBinding": "exact",
+        "elapsedMs": 282
+      }
+    },
+    {
+      "line": 1198,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"decision-portfolio-results\",\"phase\":\"native-response\",\"sequence\":1,\"ownerBinding\":\"exact\",\"elapsedMs\":280,\"http\":200,\"acquisitionFailure\":\"response-body-unavailable\"}",
+      "value": {
+        "operation": "decision-portfolio-results",
+        "phase": "native-response",
+        "sequence": 1,
+        "ownerBinding": "exact",
+        "elapsedMs": 280,
+        "http": 200,
+        "acquisitionFailure": "response-body-unavailable"
+      }
+    },
+    {
+      "line": 1200,
+      "prefix": "SF_ANALYTICS_CONTEXT",
+      "payload": "{\"stage\":\"UI42-empty-case\",\"http\":200,\"status\":\"ok\",\"acquisition\":\"authenticated-original-readback\",\"ownerBinding\":\"exact\",\"resources\":[{\"family\":\"decisions\",\"resource\":\"case-intent\",\"state\":\"partial\",\"operations\":[{\"operationId\":\"decisions.controls.read\",\"state\":\"ready\",\"operational\":true,\"reason\":null}]},{\"family\":\"decisions\",\"resource\":\"assumptions\",\"state\":\"partial\",\"operations\":[{\"operationId\":\"decisions.controls.read\",\"state\":\"ready\",\"operational\":true,\"reason\":null}]},{\"family\":\"portfolio\",\"resource\":\"campaign\",\"state\":\"partial\",\"operations\":[{\"operationId\":\"portfolio.decision-portfolio-evaluate\",\"state\":\"ready\",\"operational\":true,\"reason\":null},{\"operationId\":\"portfolio.decision-portfolio-preview\",\"state\":\"ready\",\"operational\":true,\"reason\":null},{\"operationId\":\"portfolio.decision-portfolio-read\",\"state\":\"ready\",\"operational\":true,\"reason\":null},{\"operationId\":\"portfolio.decision-portfolio-reconcile\",\"state\":\"unavailable\",\"operational\":false,\"reason\":\"operational-source-unavailable\"},{\"operationId\":\"portfolio.decision-portfolio-results\",\"state\":\"ready\",\"operational\":true,\"reason\":null},{\"operationId\":\"portfolio.decision-prepare-portfolio\",\"state\":\"unavailable\",\"operational\":false,\"reason\":\"operational-source-unavailable\"},{\"operationId\":\"portfolio.decision-promote-portfolio\",\"state\":\"unavailable\",\"operational\":false,\"reason\":\"operational-source-unavailable\"}]},{\"family\":\"portfolio\",\"resource\":\"results\",\"state\":\"partial\",\"operations\":[{\"operationId\":\"portfolio.decision-portfolio-evaluate\",\"state\":\"ready\",\"operational\":true,\"reason\":null},{\"operationId\":\"portfolio.decision-portfolio-preview\",\"state\":\"ready\",\"operational\":true,\"reason\":null},{\"operationId\":\"portfolio.decision-portfolio-read\",\"state\":\"ready\",\"operational\":true,\"reason\":null},{\"operationId\":\"portfolio.decision-portfolio-reconcile\",\"state\":\"unavailable\",\"operational\":false,\"reason\":\"operational-source-unavailable\"},{\"operationId\":\"portfolio.decision-portfolio-results\",\"state\":\"ready\",\"operational\":true,\"reason\":null},{\"operationId\":\"portfolio.decision-prepare-portfolio\",\"state\":\"unavailable\",\"operational\":false,\"reason\":\"operational-source-unavailable\"},{\"operationId\":\"portfolio.decision-promote-portfolio\",\"state\":\"unavailable\",\"operational\":false,\"reason\":\"operational-source-unavailable\"}]},{\"family\":\"portfolio\",\"resource\":\"sensitivity\",\"state\":\"ready\",\"operations\":[{\"operationId\":\"portfolio.decision-sensitivity-evaluate\",\"state\":\"ready\",\"operational\":true,\"reason\":null},{\"operationId\":\"portfolio.decision-sensitivity-read\",\"state\":\"ready\",\"operational\":true,\"reason\":null},{\"operationId\":\"portfolio.decision-sensitivity-units\",\"state\":\"ready\",\"operational\":true,\"reason\":null}]}]}",
+      "value": {
+        "stage": "UI42-empty-case",
+        "http": 200,
+        "status": "ok",
+        "acquisition": "authenticated-original-readback",
+        "ownerBinding": "exact",
+        "resources": [
+          {
+            "family": "decisions",
+            "resource": "case-intent",
+            "state": "partial",
+            "operations": [
+              {
+                "operationId": "decisions.controls.read",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              }
+            ]
+          },
+          {
+            "family": "decisions",
+            "resource": "assumptions",
+            "state": "partial",
+            "operations": [
+              {
+                "operationId": "decisions.controls.read",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              }
+            ]
+          },
+          {
+            "family": "portfolio",
+            "resource": "campaign",
+            "state": "partial",
+            "operations": [
+              {
+                "operationId": "portfolio.decision-portfolio-evaluate",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              },
+              {
+                "operationId": "portfolio.decision-portfolio-preview",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              },
+              {
+                "operationId": "portfolio.decision-portfolio-read",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              },
+              {
+                "operationId": "portfolio.decision-portfolio-reconcile",
+                "state": "unavailable",
+                "operational": false,
+                "reason": "operational-source-unavailable"
+              },
+              {
+                "operationId": "portfolio.decision-portfolio-results",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              },
+              {
+                "operationId": "portfolio.decision-prepare-portfolio",
+                "state": "unavailable",
+                "operational": false,
+                "reason": "operational-source-unavailable"
+              },
+              {
+                "operationId": "portfolio.decision-promote-portfolio",
+                "state": "unavailable",
+                "operational": false,
+                "reason": "operational-source-unavailable"
+              }
+            ]
+          },
+          {
+            "family": "portfolio",
+            "resource": "results",
+            "state": "partial",
+            "operations": [
+              {
+                "operationId": "portfolio.decision-portfolio-evaluate",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              },
+              {
+                "operationId": "portfolio.decision-portfolio-preview",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              },
+              {
+                "operationId": "portfolio.decision-portfolio-read",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              },
+              {
+                "operationId": "portfolio.decision-portfolio-reconcile",
+                "state": "unavailable",
+                "operational": false,
+                "reason": "operational-source-unavailable"
+              },
+              {
+                "operationId": "portfolio.decision-portfolio-results",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              },
+              {
+                "operationId": "portfolio.decision-prepare-portfolio",
+                "state": "unavailable",
+                "operational": false,
+                "reason": "operational-source-unavailable"
+              },
+              {
+                "operationId": "portfolio.decision-promote-portfolio",
+                "state": "unavailable",
+                "operational": false,
+                "reason": "operational-source-unavailable"
+              }
+            ]
+          },
+          {
+            "family": "portfolio",
+            "resource": "sensitivity",
+            "state": "ready",
+            "operations": [
+              {
+                "operationId": "portfolio.decision-sensitivity-evaluate",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              },
+              {
+                "operationId": "portfolio.decision-sensitivity-read",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              },
+              {
+                "operationId": "portfolio.decision-sensitivity-units",
+                "state": "ready",
+                "operational": true,
+                "reason": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "line": 1214,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI42-empty-authorized-case-test-data\",\"width\":1440,\"surface\":\"UI42\",\"stage\":\"configure\"}",
+      "value": {
+        "name": "UI42-empty-authorized-case-test-data",
+        "width": 1440,
+        "surface": "UI42",
+        "stage": "configure"
+      }
+    },
+    {
+      "line": 1216,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"decision-portfolio-results\",\"phase\":\"native-request\",\"sequence\":2,\"method\":\"POST\",\"ownerBinding\":\"exact\"}",
+      "value": {
+        "operation": "decision-portfolio-results",
+        "phase": "native-request",
+        "sequence": 2,
+        "method": "POST",
+        "ownerBinding": "exact"
+      }
+    },
+    {
+      "line": 1218,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"decision-portfolio-results\",\"phase\":\"native-response\",\"sequence\":2,\"ownerBinding\":\"exact\",\"elapsedMs\":495,\"http\":200,\"status\":\"ok\",\"reason\":null,\"valueShape\":\"array\"}",
+      "value": {
+        "operation": "decision-portfolio-results",
+        "phase": "native-response",
+        "sequence": 2,
+        "ownerBinding": "exact",
+        "elapsedMs": 495,
+        "http": 200,
+        "status": "ok",
+        "reason": null,
+        "valueShape": "array"
+      }
+    },
+    {
+      "line": 1234,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI42-configure-focused-candidate-test-data\",\"width\":1440,\"surface\":\"UI42\",\"stage\":\"configure\"}",
+      "value": {
+        "name": "UI42-configure-focused-candidate-test-data",
+        "width": 1440,
+        "surface": "UI42",
+        "stage": "configure"
+      }
+    },
+    {
+      "line": 1236,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"decision-portfolio-preview\",\"phase\":\"native-request\",\"sequence\":3,\"method\":\"POST\",\"ownerBinding\":\"exact\"}",
+      "value": {
+        "operation": "decision-portfolio-preview",
+        "phase": "native-request",
+        "sequence": 3,
+        "method": "POST",
+        "ownerBinding": "exact"
+      }
+    },
+    {
+      "line": 1238,
+      "prefix": "SF_DESIGN_DIAGNOSTICS",
+      "payload": "{\"kind\":\"wave-three-failure\",\"consoleErrors\":[],\"pageErrors\":[]}",
+      "value": {
+        "kind": "wave-three-failure",
+        "consoleErrors": [],
+        "pageErrors": []
+      }
+    },
+    {
+      "line": 1240,
+      "prefix": "SF_DESIGN_DIAGNOSTICS",
+      "payload": "{\"kind\":\"native-view\",\"state\":{\"discovery\":\"ready\",\"provider\":\"ready\",\"view\":\"ready\",\"text\":\"Context and access⁨127.0.0.1:43145⁩ · Portfolio scenariosPortfolio scenariosPreview combinationsRunningDesign test data · Compare regional operating plans with explicit cost uncertaintiesCurrencyUSDHorizonJan 1, 2026 — Dec 31, 2026Case version6Choose a caseScenario universeNo client-side feasibility, coverage or cost evaluation is performed.Candidate scenariosDesign test data · Decision baseline plan · v1Design test data · Decision candidate plan · v1Design test data · Regional monthly amount hypothesis · v1ConstraintsCheck each constraint reference before selecting.8e0d18ea-99cc-472c-872b-cb300fb420a4 · v2Priority criteriaKeep the difference in known subtotal at or below 2000 USDExploration limitPreview is not yet available.HistoryNo recorded results for this case.\"}}",
+      "value": {
+        "kind": "native-view",
+        "state": {
+          "discovery": "ready",
+          "provider": "ready",
+          "view": "ready",
+          "text": "Context and access⁨127.0.0.1:43145⁩ · Portfolio scenariosPortfolio scenariosPreview combinationsRunningDesign test data · Compare regional operating plans with explicit cost uncertaintiesCurrencyUSDHorizonJan 1, 2026 — Dec 31, 2026Case version6Choose a caseScenario universeNo client-side feasibility, coverage or cost evaluation is performed.Candidate scenariosDesign test data · Decision baseline plan · v1Design test data · Decision candidate plan · v1Design test data · Regional monthly amount hypothesis · v1ConstraintsCheck each constraint reference before selecting.8e0d18ea-99cc-472c-872b-cb300fb420a4 · v2Priority criteriaKeep the difference in known subtotal at or below 2000 USDExploration limitPreview is not yet available.HistoryNo recorded results for this case."
+        }
+      }
+    },
+    {
+      "line": 1256,
+      "prefix": "SF_DESIGN_DIAGNOSTICS",
+      "payload": "{\"kind\":\"wave-three-page-closed\",\"consoleErrors\":[],\"pageErrors\":[]}",
+      "value": {
+        "kind": "wave-three-page-closed",
+        "consoleErrors": [],
+        "pageErrors": []
+      }
+    },
+    {
+      "line": 1400,
+      "prefix": "SF_DESIGN_DISCOVERY",
+      "payload": "{\"selector\":\"native-workspace\",\"count\":1,\"installations\":[{\"installationId\":\"4f4c2db5-8eb1-43a7-ada5-a921331b9fa0\",\"projectId\":\"global\",\"hostId\":\"274df955-9f71-41ac-8afd-f2d00b75c428\"}]}",
+      "value": {
+        "selector": "native-workspace",
+        "count": 1,
+        "installations": [
+          {
+            "installationId": "4f4c2db5-8eb1-43a7-ada5-a921331b9fa0",
+            "projectId": "global",
+            "hostId": "274df955-9f71-41ac-8afd-f2d00b75c428"
+          }
+        ]
+      }
+    },
+    {
+      "line": 1402,
+      "prefix": "SF_OWNER_ADMISSION_READS",
+      "payload": "{\"contexts\":[{\"status\":200,\"elapsedMs\":4102.801569999996},{\"status\":200,\"elapsedMs\":5797.773985000007}]}",
+      "value": {
+        "contexts": [
+          {
+            "status": 200,
+            "elapsedMs": 4102.801569999996
+          },
+          {
+            "status": 200,
+            "elapsedMs": 5797.773985000007
+          }
+        ]
+      }
+    },
+    {
+      "line": 1416,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI45-question-catalog-dark-desktop-test-data\",\"width\":1440,\"surface\":\"UI45\",\"stage\":\"catalog\"}",
+      "value": {
+        "name": "UI45-question-catalog-dark-desktop-test-data",
+        "width": 1440,
+        "surface": "UI45",
+        "stage": "catalog"
+      }
+    },
+    {
+      "line": 1430,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI45-question-catalog-light-desktop-test-data\",\"width\":1440,\"surface\":\"UI45\",\"stage\":\"catalog\"}",
+      "value": {
+        "name": "UI45-question-catalog-light-desktop-test-data",
+        "width": 1440,
+        "surface": "UI45",
+        "stage": "catalog"
+      }
+    },
+    {
+      "line": 1436,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI45-question-catalog-dark-390-test-data\",\"width\":390,\"surface\":\"UI45\",\"stage\":\"catalog\"}",
+      "value": {
+        "name": "UI45-question-catalog-dark-390-test-data",
+        "width": 390,
+        "surface": "UI45",
+        "stage": "catalog"
+      }
+    },
+    {
+      "line": 1442,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI45-question-catalog-light-320-test-data\",\"width\":320,\"surface\":\"UI45\",\"stage\":\"catalog\"}",
+      "value": {
+        "name": "UI45-question-catalog-light-320-test-data",
+        "width": 320,
+        "surface": "UI45",
+        "stage": "catalog"
+      }
+    },
+    {
+      "line": 1454,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI45-authorized-financial-context-test-data\",\"width\":1440,\"surface\":\"UI45\",\"stage\":\"context\"}",
+      "value": {
+        "name": "UI45-authorized-financial-context-test-data",
+        "width": 1440,
+        "surface": "UI45",
+        "stage": "context"
+      }
+    },
+    {
+      "line": 1468,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI45-financial-source-values-test-data\",\"width\":1440,\"surface\":\"UI45\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI45-financial-source-values-test-data",
+        "width": 1440,
+        "surface": "UI45",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1470,
+      "prefix": "SF_OWNER_ADMISSION_READS",
+      "payload": "{\"contexts\":[{\"status\":200,\"elapsedMs\":2056.4893879999872},{\"status\":200,\"elapsedMs\":3724.5390740000003}]}",
+      "value": {
+        "contexts": [
+          {
+            "status": 200,
+            "elapsedMs": 2056.4893879999872
+          },
+          {
+            "status": 200,
+            "elapsedMs": 3724.5390740000003
+          }
+        ]
+      }
+    },
+    {
+      "line": 1472,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"bi-source-binding-readback\",\"view\":\"BI01\",\"selectedValueId\":\"budget:2026-01:effective\",\"referenceId\":\"sf-source:5afc1bb8-feb0-4776-97e6-c9db98378266:1\",\"valueBindingCount\":48,\"distinctReferenceDigests\":1,\"bindings\":[{\"valueId\":\"budget:2026-01:basis\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-01-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-01:effective\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-01-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-01:actual\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-01-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-01:forecast\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-01-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-02:basis\",\"period\":{\"start\":\"2026-02-01\",\"end\":\"2026-02-28\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-02:effective\",\"period\":{\"start\":\"2026-02-01\",\"end\":\"2026-02-28\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-02:actual\",\"period\":{\"start\":\"2026-02-01\",\"end\":\"2026-02-28\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-02:forecast\",\"period\":{\"start\":\"2026-02-01\",\"end\":\"2026-02-28\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-03:basis\",\"period\":{\"start\":\"2026-03-01\",\"end\":\"2026-03-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-03:effective\",\"period\":{\"start\":\"2026-03-01\",\"end\":\"2026-03-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-03:actual\",\"period\":{\"start\":\"2026-03-01\",\"end\":\"2026-03-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-03:forecast\",\"period\":{\"start\":\"2026-03-01\",\"end\":\"2026-03-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-04:basis\",\"period\":{\"start\":\"2026-04-01\",\"end\":\"2026-04-30\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-04:effective\",\"period\":{\"start\":\"2026-04-01\",\"end\":\"2026-04-30\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-04:actual\",\"period\":{\"start\":\"2026-04-01\",\"end\":\"2026-04-30\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-04:forecast\",\"period\":{\"start\":\"2026-04-01\",\"end\":\"2026-04-30\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-05:basis\",\"period\":{\"start\":\"2026-05-01\",\"end\":\"2026-05-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-05:effective\",\"period\":{\"start\":\"2026-05-01\",\"end\":\"2026-05-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-05:actual\",\"period\":{\"start\":\"2026-05-01\",\"end\":\"2026-05-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-05:forecast\",\"period\":{\"start\":\"2026-05-01\",\"end\":\"2026-05-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-06:basis\",\"period\":{\"start\":\"2026-06-01\",\"end\":\"2026-06-30\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-06:effective\",\"period\":{\"start\":\"2026-06-01\",\"end\":\"2026-06-30\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-06:actual\",\"period\":{\"start\":\"2026-06-01\",\"end\":\"2026-06-30\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-06:forecast\",\"period\":{\"start\":\"2026-06-01\",\"end\":\"2026-06-30\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-07:basis\",\"period\":{\"start\":\"2026-07-01\",\"end\":\"2026-07-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-07:effective\",\"period\":{\"start\":\"2026-07-01\",\"end\":\"2026-07-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-07:actual\",\"period\":{\"start\":\"2026-07-01\",\"end\":\"2026-07-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-07:forecast\",\"period\":{\"start\":\"2026-07-01\",\"end\":\"2026-07-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-08:basis\",\"period\":{\"start\":\"2026-08-01\",\"end\":\"2026-08-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-08:effective\",\"period\":{\"start\":\"2026-08-01\",\"end\":\"2026-08-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-08:actual\",\"period\":{\"start\":\"2026-08-01\",\"end\":\"2026-08-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-08:forecast\",\"period\":{\"start\":\"2026-08-01\",\"end\":\"2026-08-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-09:basis\",\"period\":{\"start\":\"2026-09-01\",\"end\":\"2026-09-30\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-09:effective\",\"period\":{\"start\":\"2026-09-01\",\"end\":\"2026-09-30\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-09:actual\",\"period\":{\"start\":\"2026-09-01\",\"end\":\"2026-09-30\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-09:forecast\",\"period\":{\"start\":\"2026-09-01\",\"end\":\"2026-09-30\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-10:basis\",\"period\":{\"start\":\"2026-10-01\",\"end\":\"2026-10-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-10:effective\",\"period\":{\"start\":\"2026-10-01\",\"end\":\"2026-10-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-10:actual\",\"period\":{\"start\":\"2026-10-01\",\"end\":\"2026-10-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-10:forecast\",\"period\":{\"start\":\"2026-10-01\",\"end\":\"2026-10-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-11:basis\",\"period\":{\"start\":\"2026-11-01\",\"end\":\"2026-11-30\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-11:effective\",\"period\":{\"start\":\"2026-11-01\",\"end\":\"2026-11-30\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-11:actual\",\"period\":{\"start\":\"2026-11-01\",\"end\":\"2026-11-30\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-11:forecast\",\"period\":{\"start\":\"2026-11-01\",\"end\":\"2026-11-30\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-12:basis\",\"period\":{\"start\":\"2026-12-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-12:effective\",\"period\":{\"start\":\"2026-12-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-12:actual\",\"period\":{\"start\":\"2026-12-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"budget:2026-12:forecast\",\"period\":{\"start\":\"2026-12-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]}]}",
+      "value": {
+        "operation": "bi-source-binding-readback",
+        "view": "BI01",
+        "selectedValueId": "budget:2026-01:effective",
+        "referenceId": "sf-source:5afc1bb8-feb0-4776-97e6-c9db98378266:1",
+        "valueBindingCount": 48,
+        "distinctReferenceDigests": 1,
+        "bindings": [
+          {
+            "valueId": "budget:2026-01:basis",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-01-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-01:effective",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-01-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-01:actual",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-01-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-01:forecast",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-01-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-02:basis",
+            "period": {
+              "start": "2026-02-01",
+              "end": "2026-02-28"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-02:effective",
+            "period": {
+              "start": "2026-02-01",
+              "end": "2026-02-28"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-02:actual",
+            "period": {
+              "start": "2026-02-01",
+              "end": "2026-02-28"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-02:forecast",
+            "period": {
+              "start": "2026-02-01",
+              "end": "2026-02-28"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-03:basis",
+            "period": {
+              "start": "2026-03-01",
+              "end": "2026-03-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-03:effective",
+            "period": {
+              "start": "2026-03-01",
+              "end": "2026-03-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-03:actual",
+            "period": {
+              "start": "2026-03-01",
+              "end": "2026-03-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-03:forecast",
+            "period": {
+              "start": "2026-03-01",
+              "end": "2026-03-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-04:basis",
+            "period": {
+              "start": "2026-04-01",
+              "end": "2026-04-30"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-04:effective",
+            "period": {
+              "start": "2026-04-01",
+              "end": "2026-04-30"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-04:actual",
+            "period": {
+              "start": "2026-04-01",
+              "end": "2026-04-30"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-04:forecast",
+            "period": {
+              "start": "2026-04-01",
+              "end": "2026-04-30"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-05:basis",
+            "period": {
+              "start": "2026-05-01",
+              "end": "2026-05-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-05:effective",
+            "period": {
+              "start": "2026-05-01",
+              "end": "2026-05-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-05:actual",
+            "period": {
+              "start": "2026-05-01",
+              "end": "2026-05-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-05:forecast",
+            "period": {
+              "start": "2026-05-01",
+              "end": "2026-05-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-06:basis",
+            "period": {
+              "start": "2026-06-01",
+              "end": "2026-06-30"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-06:effective",
+            "period": {
+              "start": "2026-06-01",
+              "end": "2026-06-30"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-06:actual",
+            "period": {
+              "start": "2026-06-01",
+              "end": "2026-06-30"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-06:forecast",
+            "period": {
+              "start": "2026-06-01",
+              "end": "2026-06-30"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-07:basis",
+            "period": {
+              "start": "2026-07-01",
+              "end": "2026-07-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-07:effective",
+            "period": {
+              "start": "2026-07-01",
+              "end": "2026-07-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-07:actual",
+            "period": {
+              "start": "2026-07-01",
+              "end": "2026-07-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-07:forecast",
+            "period": {
+              "start": "2026-07-01",
+              "end": "2026-07-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-08:basis",
+            "period": {
+              "start": "2026-08-01",
+              "end": "2026-08-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-08:effective",
+            "period": {
+              "start": "2026-08-01",
+              "end": "2026-08-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-08:actual",
+            "period": {
+              "start": "2026-08-01",
+              "end": "2026-08-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-08:forecast",
+            "period": {
+              "start": "2026-08-01",
+              "end": "2026-08-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-09:basis",
+            "period": {
+              "start": "2026-09-01",
+              "end": "2026-09-30"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-09:effective",
+            "period": {
+              "start": "2026-09-01",
+              "end": "2026-09-30"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-09:actual",
+            "period": {
+              "start": "2026-09-01",
+              "end": "2026-09-30"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-09:forecast",
+            "period": {
+              "start": "2026-09-01",
+              "end": "2026-09-30"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-10:basis",
+            "period": {
+              "start": "2026-10-01",
+              "end": "2026-10-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-10:effective",
+            "period": {
+              "start": "2026-10-01",
+              "end": "2026-10-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-10:actual",
+            "period": {
+              "start": "2026-10-01",
+              "end": "2026-10-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-10:forecast",
+            "period": {
+              "start": "2026-10-01",
+              "end": "2026-10-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-11:basis",
+            "period": {
+              "start": "2026-11-01",
+              "end": "2026-11-30"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-11:effective",
+            "period": {
+              "start": "2026-11-01",
+              "end": "2026-11-30"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-11:actual",
+            "period": {
+              "start": "2026-11-01",
+              "end": "2026-11-30"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-11:forecast",
+            "period": {
+              "start": "2026-11-01",
+              "end": "2026-11-30"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-12:basis",
+            "period": {
+              "start": "2026-12-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-12:effective",
+            "period": {
+              "start": "2026-12-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-12:actual",
+            "period": {
+              "start": "2026-12-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "budget:2026-12:forecast",
+            "period": {
+              "start": "2026-12-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "line": 1474,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"bi-original-scalar-dom\",\"locale\":\"en-US\",\"observations\":[]}",
+      "value": {
+        "operation": "bi-original-scalar-dom",
+        "locale": "en-US",
+        "observations": []
+      }
+    },
+    {
+      "line": 1476,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"bi-data-readback\",\"view\":\"BI01\",\"http\":200,\"rows\":36,\"numericValues\":14,\"missing\":22}",
+      "value": {
+        "operation": "bi-data-readback",
+        "view": "BI01",
+        "http": 200,
+        "rows": 36,
+        "numericValues": 14,
+        "missing": 22
+      }
+    },
+    {
+      "line": 1490,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-financial-selected-context-test-data\",\"width\":1440,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-financial-selected-context-test-data",
+        "width": 1440,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1506,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-financial-original-values-dark-desktop-test-data\",\"width\":1440,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-financial-original-values-dark-desktop-test-data",
+        "width": 1440,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1522,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-financial-original-values-light-desktop-test-data\",\"width\":1440,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-financial-original-values-light-desktop-test-data",
+        "width": 1440,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1530,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-financial-original-values-dark-390-test-data\",\"width\":390,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-financial-original-values-dark-390-test-data",
+        "width": 390,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1536,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-financial-original-values-dark-390-scrolled-values-test-data\",\"width\":390,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-financial-original-values-dark-390-scrolled-values-test-data",
+        "width": 390,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1542,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-financial-original-values-light-320-test-data\",\"width\":320,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-financial-original-values-light-320-test-data",
+        "width": 320,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1548,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-financial-original-values-light-320-scrolled-values-test-data\",\"width\":320,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-financial-original-values-light-320-scrolled-values-test-data",
+        "width": 320,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1566,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-financial-source-table-dark-desktop-test-data\",\"width\":1440,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-financial-source-table-dark-desktop-test-data",
+        "width": 1440,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1584,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-financial-source-table-light-desktop-test-data\",\"width\":1440,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-financial-source-table-light-desktop-test-data",
+        "width": 1440,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1590,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-financial-source-table-dark-390-test-data\",\"width\":390,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-financial-source-table-dark-390-test-data",
+        "width": 390,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1596,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-financial-source-table-light-320-test-data\",\"width\":320,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-financial-source-table-light-320-test-data",
+        "width": 320,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1598,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"bi-source-body-acquisition\",\"selectedValueId\":\"budget:2026-01:effective\",\"http\":200,\"acquisition\":\"native-response\"}",
+      "value": {
+        "operation": "bi-source-body-acquisition",
+        "selectedValueId": "budget:2026-01:effective",
+        "http": 200,
+        "acquisition": "native-response"
+      }
+    },
+    {
+      "line": 1600,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"bi-source-original-destinations\",\"selectedValueId\":\"budget:2026-01:effective\",\"installedOrigin\":\"http://127.0.0.1:40079\",\"installedMount\":\"/sucafina\",\"links\":[{\"label\":\"dashboard · Budget Overview · v1 · 2026-01-01 a 2026-12-31\",\"url\":\"http://127.0.0.1:40079/orchestra/sf-dashboard/budget?year=2026\"}]}",
+      "value": {
+        "operation": "bi-source-original-destinations",
+        "selectedValueId": "budget:2026-01:effective",
+        "installedOrigin": "http://127.0.0.1:40079",
+        "installedMount": "/sucafina",
+        "links": [
+          {
+            "label": "dashboard · Budget Overview · v1 · 2026-01-01 a 2026-12-31",
+            "url": "http://127.0.0.1:40079/orchestra/sf-dashboard/budget?year=2026"
+          }
+        ]
+      }
+    },
+    {
+      "line": 1618,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-resolved-original-source-1-test-data\",\"width\":1440,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-resolved-original-source-1-test-data",
+        "width": 1440,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1620,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"bi-source-body-acquisition\",\"selectedValueId\":\"budget:2026-01:actual\",\"http\":200,\"acquisition\":\"native-response\"}",
+      "value": {
+        "operation": "bi-source-body-acquisition",
+        "selectedValueId": "budget:2026-01:actual",
+        "http": 200,
+        "acquisition": "native-response"
+      }
+    },
+    {
+      "line": 1622,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"bi-source-original-destinations\",\"selectedValueId\":\"budget:2026-01:actual\",\"installedOrigin\":\"http://127.0.0.1:40079\",\"installedMount\":\"/sucafina\",\"links\":[{\"label\":\"dashboard · Budget Overview · v1 · 2026-01-01 a 2026-12-31\",\"url\":\"http://127.0.0.1:40079/orchestra/sf-dashboard/budget?year=2026\"}]}",
+      "value": {
+        "operation": "bi-source-original-destinations",
+        "selectedValueId": "budget:2026-01:actual",
+        "installedOrigin": "http://127.0.0.1:40079",
+        "installedMount": "/sucafina",
+        "links": [
+          {
+            "label": "dashboard · Budget Overview · v1 · 2026-01-01 a 2026-12-31",
+            "url": "http://127.0.0.1:40079/orchestra/sf-dashboard/budget?year=2026"
+          }
+        ]
+      }
+    },
+    {
+      "line": 1640,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-resolved-original-source-2-test-data\",\"width\":1440,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-resolved-original-source-2-test-data",
+        "width": 1440,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1642,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"bi-source-identity-regression\",\"selectedValues\":[\"budget:2026-01:effective\",\"budget:2026-01:actual\"],\"samePublishedReference\":true,\"exactValueAndDigestQueries\":2,\"originalProjectionRetained\":true}",
+      "value": {
+        "operation": "bi-source-identity-regression",
+        "selectedValues": [
+          "budget:2026-01:effective",
+          "budget:2026-01:actual"
+        ],
+        "samePublishedReference": true,
+        "exactValueAndDigestQueries": 2,
+        "originalProjectionRetained": true
+      }
+    },
+    {
+      "line": 1644,
+      "prefix": "SF_OWNER_ADMISSION_READS",
+      "payload": "{\"contexts\":[{\"status\":200,\"elapsedMs\":2195.2563119999977},{\"status\":200,\"elapsedMs\":3800.404687999995}]}",
+      "value": {
+        "contexts": [
+          {
+            "status": 200,
+            "elapsedMs": 2195.2563119999977
+          },
+          {
+            "status": 200,
+            "elapsedMs": 3800.404687999995
+          }
+        ]
+      }
+    },
+    {
+      "line": 1646,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"bi-data-original-acquisition\",\"view\":\"BI06\",\"acquisition\":\"native-response-cdp\",\"phase\":\"original-request-completed\",\"http\":200,\"sameNativeRequest\":true,\"nativeRequestFinished\":true,\"observer\":\"Network\"}",
+      "value": {
+        "operation": "bi-data-original-acquisition",
+        "view": "BI06",
+        "acquisition": "native-response-cdp",
+        "phase": "original-request-completed",
+        "http": 200,
+        "sameNativeRequest": true,
+        "nativeRequestFinished": true,
+        "observer": "Network"
+      }
+    },
+    {
+      "line": 1648,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"bi-data-original-acquisition\",\"view\":\"BI06\",\"http\":200,\"acquisition\":\"native-response-cdp\"}",
+      "value": {
+        "operation": "bi-data-original-acquisition",
+        "view": "BI06",
+        "http": 200,
+        "acquisition": "native-response-cdp"
+      }
+    },
+    {
+      "line": 1650,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"bi-source-binding-readback\",\"view\":\"BI06\",\"selectedValueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays\",\"referenceId\":\"1cd8cda5-b6af-4e04-8f02-03810899681f\",\"valueBindingCount\":17,\"distinctReferenceDigests\":1,\"bindings\":[{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:status\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:holder\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:approvalStage\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:stageEnteredAt\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:baseAmount\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:submittedAmount\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:submittedCurrency\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:submittedFxRate\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:originalAmount\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:originalCurrency\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:fxRate\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:fxSource\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:monetaryState\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:subject\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:reason\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:nextStep\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]}]}",
+      "value": {
+        "operation": "bi-source-binding-readback",
+        "view": "BI06",
+        "selectedValueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays",
+        "referenceId": "1cd8cda5-b6af-4e04-8f02-03810899681f",
+        "valueBindingCount": 17,
+        "distinctReferenceDigests": 1,
+        "bindings": [
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:status",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:holder",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:approvalStage",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:stageEnteredAt",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:baseAmount",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:submittedAmount",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:submittedCurrency",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:submittedFxRate",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:originalAmount",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:originalCurrency",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:fxRate",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:fxSource",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:monetaryState",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:subject",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:reason",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:nextStep",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "line": 1652,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"bi-original-scalar-dom\",\"locale\":\"en-US\",\"observations\":[{\"id\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays\",\"original\":0.001231423611111111,\"table\":0.00123142,\"plot\":0.00123142,\"unit\":\"days\"},{\"id\":\"PR-2026-0005:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays\",\"original\":0.001231423611111111,\"table\":0.00123142,\"plot\":0.00123142,\"unit\":\"days\"},{\"id\":\"PR-2026-0006:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays\",\"original\":0.001231423611111111,\"table\":0.00123142,\"plot\":0.00123142,\"unit\":\"days\"}]}",
+      "value": {
+        "operation": "bi-original-scalar-dom",
+        "locale": "en-US",
+        "observations": [
+          {
+            "id": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays",
+            "original": 0.001231423611111111,
+            "table": 0.00123142,
+            "plot": 0.00123142,
+            "unit": "days"
+          },
+          {
+            "id": "PR-2026-0005:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays",
+            "original": 0.001231423611111111,
+            "table": 0.00123142,
+            "plot": 0.00123142,
+            "unit": "days"
+          },
+          {
+            "id": "PR-2026-0006:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays",
+            "original": 0.001231423611111111,
+            "table": 0.00123142,
+            "plot": 0.00123142,
+            "unit": "days"
+          }
+        ]
+      }
+    },
+    {
+      "line": 1654,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"bi-data-readback\",\"view\":\"BI06\",\"http\":200,\"rows\":3,\"numericValues\":3,\"missing\":1}",
+      "value": {
+        "operation": "bi-data-readback",
+        "view": "BI06",
+        "http": 200,
+        "rows": 3,
+        "numericValues": 3,
+        "missing": 1
+      }
+    },
+    {
+      "line": 1656,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"bi06-original-ages\",\"request\":{\"viewId\":\"BI06\",\"selectionRef\":\"a1d89b05-0fe5-4cce-8b57-5eb768cd21da\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"}},\"ages\":[{\"id\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays\",\"value\":0.001231423611111111,\"unit\":\"days\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"evidenceState\":\"confirmed\"},{\"id\":\"PR-2026-0005:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays\",\"value\":0.001231423611111111,\"unit\":\"days\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"evidenceState\":\"confirmed\"},{\"id\":\"PR-2026-0006:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays\",\"value\":0.001231423611111111,\"unit\":\"days\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"evidenceState\":\"confirmed\"}]}",
+      "value": {
+        "operation": "bi06-original-ages",
+        "request": {
+          "viewId": "BI06",
+          "selectionRef": "a1d89b05-0fe5-4cce-8b57-5eb768cd21da",
+          "period": {
+            "start": "2026-01-01",
+            "end": "2026-12-31"
+          }
+        },
+        "ages": [
+          {
+            "id": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays",
+            "value": 0.001231423611111111,
+            "unit": "days",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "evidenceState": "confirmed"
+          },
+          {
+            "id": "PR-2026-0005:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays",
+            "value": 0.001231423611111111,
+            "unit": "days",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "evidenceState": "confirmed"
+          },
+          {
+            "id": "PR-2026-0006:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays",
+            "value": 0.001231423611111111,
+            "unit": "days",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "evidenceState": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "line": 1670,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-operations-original-coverage-test-data\",\"width\":1440,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-operations-original-coverage-test-data",
+        "width": 1440,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1684,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-operations-original-values-dark-desktop-test-data\",\"width\":1440,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-operations-original-values-dark-desktop-test-data",
+        "width": 1440,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1698,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-operations-original-values-light-desktop-test-data\",\"width\":1440,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-operations-original-values-light-desktop-test-data",
+        "width": 1440,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1704,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-operations-original-values-dark-390-test-data\",\"width\":390,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-operations-original-values-dark-390-test-data",
+        "width": 390,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1710,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-operations-original-values-dark-390-scrolled-values-test-data\",\"width\":390,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-operations-original-values-dark-390-scrolled-values-test-data",
+        "width": 390,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1716,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-operations-original-values-light-320-test-data\",\"width\":320,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-operations-original-values-light-320-test-data",
+        "width": 320,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1722,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-operations-original-values-light-320-scrolled-values-test-data\",\"width\":320,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-operations-original-values-light-320-scrolled-values-test-data",
+        "width": 320,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1738,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-operations-original-table-dark-desktop-test-data\",\"width\":1440,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-operations-original-table-dark-desktop-test-data",
+        "width": 1440,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1754,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-operations-original-table-light-desktop-test-data\",\"width\":1440,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-operations-original-table-light-desktop-test-data",
+        "width": 1440,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1760,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-operations-original-table-dark-390-test-data\",\"width\":390,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-operations-original-table-dark-390-test-data",
+        "width": 390,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1766,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-operations-original-table-light-320-test-data\",\"width\":320,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-operations-original-table-light-320-test-data",
+        "width": 320,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1772,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-operations-dark-320-test-data\",\"width\":320,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-operations-dark-320-test-data",
+        "width": 320,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1788,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-operations-resolved-original-source-test-data\",\"width\":1440,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-operations-resolved-original-source-test-data",
+        "width": 1440,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1790,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"bi06-original-source-resolution\",\"http\":200,\"acquisition\":\"native-response\",\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays\",\"links\":[{\"label\":\"procurement · PR-2026-0003 · v1 · 2026-01-01 a 2026-12-31\",\"url\":\"http://127.0.0.1:40079/orchestra/sf-procurement/requests?request=PR-2026-0003\"}],\"negativeHttp\":403,\"negative\":{\"status\":\"denied\",\"reason\":\"bi-source-outside-selected-value\"}}",
+      "value": {
+        "operation": "bi06-original-source-resolution",
+        "http": 200,
+        "acquisition": "native-response",
+        "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays",
+        "links": [
+          {
+            "label": "procurement · PR-2026-0003 · v1 · 2026-01-01 a 2026-12-31",
+            "url": "http://127.0.0.1:40079/orchestra/sf-procurement/requests?request=PR-2026-0003"
+          }
+        ],
+        "negativeHttp": 403,
+        "negative": {
+          "status": "denied",
+          "reason": "bi-source-outside-selected-value"
+        }
+      }
+    },
+    {
+      "line": 1792,
+      "prefix": "SF_OWNER_ADMISSION_READS",
+      "payload": "{\"contexts\":[{\"status\":200,\"elapsedMs\":2133.1244089999964},{\"status\":200,\"elapsedMs\":3755.463824999999}]}",
+      "value": {
+        "contexts": [
+          {
+            "status": 200,
+            "elapsedMs": 2133.1244089999964
+          },
+          {
+            "status": 200,
+            "elapsedMs": 3755.463824999999
+          }
+        ]
+      }
+    },
+    {
+      "line": 1806,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-source-empty-sensitivity-catalog-test-data\",\"width\":1440,\"surface\":\"UI46\",\"stage\":\"context\"}",
+      "value": {
+        "name": "UI46-source-empty-sensitivity-catalog-test-data",
+        "width": 1440,
+        "surface": "UI46",
+        "stage": "context"
+      }
+    },
+    {
+      "line": 1808,
+      "prefix": "SF_OWNER_ADMISSION_READS",
+      "payload": "{\"contexts\":[{\"status\":200,\"elapsedMs\":2322.316665999999},{\"status\":200,\"elapsedMs\":4040.3498589999945}]}",
+      "value": {
+        "contexts": [
+          {
+            "status": 200,
+            "elapsedMs": 2322.316665999999
+          },
+          {
+            "status": 200,
+            "elapsedMs": 4040.3498589999945
+          }
+        ]
+      }
+    },
+    {
+      "line": 1822,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI45-pt-BR-dark-desktop-catalog-test-data\",\"width\":1440,\"surface\":\"UI45\",\"stage\":\"catalog\"}",
+      "value": {
+        "name": "UI45-pt-BR-dark-desktop-catalog-test-data",
+        "width": 1440,
+        "surface": "UI45",
+        "stage": "catalog"
+      }
+    },
+    {
+      "line": 1824,
+      "prefix": "SF_OWNER_ADMISSION_READS",
+      "payload": "{\"contexts\":[{\"status\":200,\"elapsedMs\":2128.0641310000065},{\"status\":200,\"elapsedMs\":3787.7896579999942}]}",
+      "value": {
+        "contexts": [
+          {
+            "status": 200,
+            "elapsedMs": 2128.0641310000065
+          },
+          {
+            "status": 200,
+            "elapsedMs": 3787.7896579999942
+          }
+        ]
+      }
+    },
+    {
+      "line": 1840,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-pt-BR-dark-desktop-values-test-data\",\"width\":1440,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-pt-BR-dark-desktop-values-test-data",
+        "width": 1440,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1846,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-pt-BR-dark-320-values-test-data\",\"width\":320,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-pt-BR-dark-320-values-test-data",
+        "width": 320,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1848,
+      "prefix": "SF_OWNER_ADMISSION_READS",
+      "payload": "{\"contexts\":[{\"status\":200,\"elapsedMs\":2219.1022800000064},{\"status\":200,\"elapsedMs\":3904.2352960000135}]}",
+      "value": {
+        "contexts": [
+          {
+            "status": 200,
+            "elapsedMs": 2219.1022800000064
+          },
+          {
+            "status": 200,
+            "elapsedMs": 3904.2352960000135
+          }
+        ]
+      }
+    },
+    {
+      "line": 1850,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"bi-data-original-acquisition\",\"view\":\"BI06\",\"acquisition\":\"native-response-cdp\",\"phase\":\"original-request-completed\",\"http\":200,\"sameNativeRequest\":true,\"nativeRequestFinished\":true,\"observer\":\"Network\"}",
+      "value": {
+        "operation": "bi-data-original-acquisition",
+        "view": "BI06",
+        "acquisition": "native-response-cdp",
+        "phase": "original-request-completed",
+        "http": 200,
+        "sameNativeRequest": true,
+        "nativeRequestFinished": true,
+        "observer": "Network"
+      }
+    },
+    {
+      "line": 1852,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"bi-data-original-acquisition\",\"view\":\"BI06\",\"locale\":\"pt-BR\",\"http\":200,\"acquisition\":\"native-response-cdp\"}",
+      "value": {
+        "operation": "bi-data-original-acquisition",
+        "view": "BI06",
+        "locale": "pt-BR",
+        "http": 200,
+        "acquisition": "native-response-cdp"
+      }
+    },
+    {
+      "line": 1854,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"bi-source-binding-readback\",\"view\":\"BI06\",\"selectedValueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays\",\"referenceId\":\"3dbda684-1a29-4de3-8c8f-db31da5e7969\",\"valueBindingCount\":17,\"distinctReferenceDigests\":1,\"bindings\":[{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:status\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:holder\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:approvalStage\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:stageEnteredAt\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:baseAmount\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:submittedAmount\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:submittedCurrency\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:submittedFxRate\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:originalAmount\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:originalCurrency\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:fxRate\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:fxSource\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:monetaryState\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:subject\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:reason\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]},{\"valueId\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:nextStep\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-12-31\"},\"sourceKeys\":[\"evidenceLevel\",\"installationId\",\"kind\",\"projectId\",\"refDigest\",\"refId\",\"schema\",\"target\"]}]}",
+      "value": {
+        "operation": "bi-source-binding-readback",
+        "view": "BI06",
+        "selectedValueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays",
+        "referenceId": "3dbda684-1a29-4de3-8c8f-db31da5e7969",
+        "valueBindingCount": 17,
+        "distinctReferenceDigests": 1,
+        "bindings": [
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:status",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:holder",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:approvalStage",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:stageEnteredAt",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:baseAmount",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:submittedAmount",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:submittedCurrency",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:submittedFxRate",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:originalAmount",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:originalCurrency",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:fxRate",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:fxSource",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:monetaryState",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:subject",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:reason",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          },
+          {
+            "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:nextStep",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2026-12-31"
+            },
+            "sourceKeys": [
+              "evidenceLevel",
+              "installationId",
+              "kind",
+              "projectId",
+              "refDigest",
+              "refId",
+              "schema",
+              "target"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "line": 1856,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"bi-original-scalar-dom\",\"locale\":\"pt-BR\",\"observations\":[{\"id\":\"PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays\",\"original\":0.0015130902777777777,\"table\":0.00151309,\"plot\":0.00151309,\"unit\":\"days\"},{\"id\":\"PR-2026-0005:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays\",\"original\":0.0015130902777777777,\"table\":0.00151309,\"plot\":0.00151309,\"unit\":\"days\"},{\"id\":\"PR-2026-0006:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays\",\"original\":0.0015130902777777777,\"table\":0.00151309,\"plot\":0.00151309,\"unit\":\"days\"}]}",
+      "value": {
+        "operation": "bi-original-scalar-dom",
+        "locale": "pt-BR",
+        "observations": [
+          {
+            "id": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays",
+            "original": 0.0015130902777777777,
+            "table": 0.00151309,
+            "plot": 0.00151309,
+            "unit": "days"
+          },
+          {
+            "id": "PR-2026-0005:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays",
+            "original": 0.0015130902777777777,
+            "table": 0.00151309,
+            "plot": 0.00151309,
+            "unit": "days"
+          },
+          {
+            "id": "PR-2026-0006:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays",
+            "original": 0.0015130902777777777,
+            "table": 0.00151309,
+            "plot": 0.00151309,
+            "unit": "days"
+          }
+        ]
+      }
+    },
+    {
+      "line": 1858,
+      "prefix": "SF_ANALYTICS_SOURCE",
+      "payload": "{\"operation\":\"bi-data-readback\",\"view\":\"BI06\",\"http\":200,\"rows\":3,\"numericValues\":3,\"missing\":1}",
+      "value": {
+        "operation": "bi-data-readback",
+        "view": "BI06",
+        "http": 200,
+        "rows": 3,
+        "numericValues": 3,
+        "missing": 1
+      }
+    },
+    {
+      "line": 1872,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-pt-BR-dark-desktop-operations-test-data\",\"width\":1440,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-pt-BR-dark-desktop-operations-test-data",
+        "width": 1440,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1878,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-pt-BR-dark-320-operations-test-data\",\"width\":320,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-pt-BR-dark-320-operations-test-data",
+        "width": 320,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1884,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-pt-BR-dark-320-operations-scrolled-values-test-data\",\"width\":320,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-pt-BR-dark-320-operations-scrolled-values-test-data",
+        "width": 320,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1890,
+      "prefix": "SF_ANALYTICS_CAPTURE",
+      "payload": "{\"name\":\"UI46-pt-BR-dark-320-operations-scrolled-units-test-data\",\"width\":320,\"surface\":\"UI46\",\"stage\":\"result\"}",
+      "value": {
+        "name": "UI46-pt-BR-dark-320-operations-scrolled-units-test-data",
+        "width": 320,
+        "surface": "UI46",
+        "stage": "result"
+      }
+    },
+    {
+      "line": 1892,
+      "prefix": "SF_DESIGN_DIAGNOSTICS",
+      "payload": "{\"kind\":\"wave-three-page-closed\",\"consoleErrors\":[],\"pageErrors\":[]}",
+      "value": {
+        "kind": "wave-three-page-closed",
+        "consoleErrors": [],
+        "pageErrors": []
+      }
+    },
+    {
+      "line": 1894,
+      "prefix": "SF_ANALYTICS_SCOPE",
+      "payload": "{\"surfaces\":[\"UI45\",\"UI46\"],\"catalogViews\":11,\"originalFinancialRead\":true,\"originalOperationalRead\":true,\"originalSourceResolution\":true,\"originalOperationalSourceResolution\":true,\"originalOperationalSourceNegative\":\"bi-source-outside-selected-value\",\"originalSensitivityChoices\":0,\"invalidatedOnPeriodChange\":true,\"fabricatedResult\":false}",
+      "value": {
+        "surfaces": [
+          "UI45",
+          "UI46"
+        ],
+        "catalogViews": 11,
+        "originalFinancialRead": true,
+        "originalOperationalRead": true,
+        "originalSourceResolution": true,
+        "originalOperationalSourceResolution": true,
+        "originalOperationalSourceNegative": "bi-source-outside-selected-value",
+        "originalSensitivityChoices": 0,
+        "invalidatedOnPeriodChange": true,
+        "fabricatedResult": false
+      }
+    },
+    {
+      "line": 1896,
+      "prefix": "SF_DESIGN_DIAGNOSTICS",
+      "payload": "{\"kind\":\"wave-three-page-closed\",\"consoleErrors\":[],\"pageErrors\":[]}",
+      "value": {
+        "kind": "wave-three-page-closed",
+        "consoleErrors": [],
+        "pageErrors": []
+      }
+    }
+  ],
+  "diagnosticPreviews": [
+    {
+      "name": "UI42-list-dark-desktop-test-data",
+      "firstLine": 1158,
+      "lastLine": 1166,
+      "parts": 5,
+      "base64Chars": 107948,
+      "metadata": {
+        "gitBlob": "e175fad838af7824168aa652295590e9d5f94e9b",
+        "bytes": 80960,
+        "sha256": "1dee8f5a4270402db469827cce97cd981a1050a8062b7a1f3fda48ed463d1422",
+        "lf": 400,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI42-list-light-desktop-test-data",
+      "firstLine": 1170,
+      "lastLine": 1178,
+      "parts": 5,
+      "base64Chars": 114712,
+      "metadata": {
+        "gitBlob": "3ebd83e814c73af691f2ffd8c7709786a28f9994",
+        "bytes": 86032,
+        "sha256": "899b3e42983663b05f89e8395d72866b89f021f5957a676cdabc374fdb54b666",
+        "lf": 450,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI42-list-dark-390-test-data",
+      "firstLine": 1182,
+      "lastLine": 1184,
+      "parts": 2,
+      "base64Chars": 38204,
+      "metadata": {
+        "gitBlob": "b4ec8db5efa274e5b1997eba89006f6e1a94e971",
+        "bytes": 28652,
+        "sha256": "cc0e5dd0c5bb34caae566338e8083b96a633aa7c88171d291573b955415aefcc",
+        "lf": 100,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 844,
+        "width": 390,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI42-list-light-320-test-data",
+      "firstLine": 1188,
+      "lastLine": 1190,
+      "parts": 2,
+      "base64Chars": 37436,
+      "metadata": {
+        "gitBlob": "c5b0da92224c359076c35a606308c3eda930b55f",
+        "bytes": 28077,
+        "sha256": "9a1b24d5bbb048ec78f39fe3bf8fa4c8876882d83be237ac38ed170c6cff8281",
+        "lf": 68,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 800,
+        "width": 320,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI42-empty-authorized-case-test-data",
+      "firstLine": 1202,
+      "lastLine": 1212,
+      "parts": 6,
+      "base64Chars": 132920,
+      "metadata": {
+        "gitBlob": "5eb2ba719b77a5d6446260aa9a7427a89dd7aa7d",
+        "bytes": 99690,
+        "sha256": "830bf78ed56224609ca169a4f7f0b5aef7cf16df1b909796cee51989dac24413",
+        "lf": 305,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI42-configure-focused-candidate-test-data",
+      "firstLine": 1220,
+      "lastLine": 1232,
+      "parts": 7,
+      "base64Chars": 145544,
+      "metadata": {
+        "gitBlob": "3c18f7a44e2ea2faac7cf7c6a7a4d33a91b61983",
+        "bytes": 109157,
+        "sha256": "c90177ac0a5c2b462112b9f69f64edc7402adf566ddaf2a3e013102c6194364e",
+        "lf": 367,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "FAILED-native-wave-three-test-data",
+      "firstLine": 1242,
+      "lastLine": 1254,
+      "parts": 7,
+      "base64Chars": 147364,
+      "metadata": {
+        "gitBlob": "23aa889a66802e24ffa4830eeb4f14463e99dc77",
+        "bytes": 110522,
+        "sha256": "b90d4af3f7cfcc91f3423d7ba6f0c427c02672703f4413264b1fad74d55d4d99",
+        "lf": 375,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI45-question-catalog-dark-desktop-test-data",
+      "firstLine": 1404,
+      "lastLine": 1414,
+      "parts": 6,
+      "base64Chars": 133320,
+      "metadata": {
+        "gitBlob": "81936ba090511b9acaa77649e5337bae8f083c3d",
+        "bytes": 99990,
+        "sha256": "bcea51474915e979c6d94f4a1168f4977e84a31c8d45fc7df93e7b730bfac1d7",
+        "lf": 342,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI45-question-catalog-light-desktop-test-data",
+      "firstLine": 1418,
+      "lastLine": 1428,
+      "parts": 6,
+      "base64Chars": 140320,
+      "metadata": {
+        "gitBlob": "21a554f677fe0b7c5ee050a25bcc56e3594dd7f6",
+        "bytes": 105239,
+        "sha256": "adf70c44c149df296688632c7643a46210b229c4674459784e136bbf7e6f440e",
+        "lf": 484,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI45-question-catalog-dark-390-test-data",
+      "firstLine": 1432,
+      "lastLine": 1434,
+      "parts": 2,
+      "base64Chars": 45628,
+      "metadata": {
+        "gitBlob": "f8ccea776b7c23ba2197e8344d386514ce69e7bb",
+        "bytes": 34219,
+        "sha256": "5610a4815efac23aa3c659779934e555417110b871a36d7508c8ccf316df98c6",
+        "lf": 91,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 844,
+        "width": 390,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI45-question-catalog-light-320-test-data",
+      "firstLine": 1438,
+      "lastLine": 1440,
+      "parts": 2,
+      "base64Chars": 37580,
+      "metadata": {
+        "gitBlob": "8b65117b6feda9189aed72d44aeccb676e59b0df",
+        "bytes": 28184,
+        "sha256": "c4edcf0f8c874c5e025fa72263fe51ca979e1fe87b0e9f1da375763f26cbd5d4",
+        "lf": 68,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 800,
+        "width": 320,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI45-authorized-financial-context-test-data",
+      "firstLine": 1444,
+      "lastLine": 1452,
+      "parts": 5,
+      "base64Chars": 117588,
+      "metadata": {
+        "gitBlob": "7ac820d649c845f7299608d0e3f7f72aab8efbda",
+        "bytes": 88189,
+        "sha256": "1b6d05223badff5b7c0705ea36a59a2f223921647bbd01cff2ae4b9285726877",
+        "lf": 376,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI45-financial-source-values-test-data",
+      "firstLine": 1456,
+      "lastLine": 1466,
+      "parts": 6,
+      "base64Chars": 139720,
+      "metadata": {
+        "gitBlob": "5defd1e0a0112ae3ae473f822c041275a27c47f2",
+        "bytes": 104790,
+        "sha256": "d59b310038a888835a6ef6f8e2204819476bdcbf8b9aee3d464905acae9751f4",
+        "lf": 403,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-financial-selected-context-test-data",
+      "firstLine": 1478,
+      "lastLine": 1488,
+      "parts": 6,
+      "base64Chars": 140276,
+      "metadata": {
+        "gitBlob": "29e2ab600f699674ccd4a117a12a4f5ca38a294a",
+        "bytes": 105207,
+        "sha256": "d8bd1be474fc0222901d65886edb5efa204bb959eb6c24a32918c32c9946c358",
+        "lf": 418,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-financial-original-values-dark-desktop-test-data",
+      "firstLine": 1492,
+      "lastLine": 1504,
+      "parts": 7,
+      "base64Chars": 144896,
+      "metadata": {
+        "gitBlob": "b74cd72745b8e7bed9abd86f6c2875d4ea2bf661",
+        "bytes": 108672,
+        "sha256": "b3084926b8f92438dec2b127a77dd0240f00763538e953652697adbb1f4fafea",
+        "lf": 372,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-financial-original-values-light-desktop-test-data",
+      "firstLine": 1508,
+      "lastLine": 1520,
+      "parts": 7,
+      "base64Chars": 152144,
+      "metadata": {
+        "gitBlob": "770a0bb435471edca0d2e2b71ebe526639eeeefa",
+        "bytes": 114107,
+        "sha256": "f5959458ee4a78419af3d1cee8625b9840b2c7fdb700f2fe5b057ffeea937f73",
+        "lf": 449,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-financial-original-values-dark-390-test-data",
+      "firstLine": 1524,
+      "lastLine": 1528,
+      "parts": 3,
+      "base64Chars": 49556,
+      "metadata": {
+        "gitBlob": "3144c20cbf2b965b905a57d8e4368ace08152442",
+        "bytes": 37165,
+        "sha256": "f76798a99a78fa0a7f29722a5cb1b90ab60535135a23eed471b7bea1fa81def9",
+        "lf": 78,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 844,
+        "width": 390,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-financial-original-values-dark-390-scrolled-values-test-data",
+      "firstLine": 1532,
+      "lastLine": 1534,
+      "parts": 2,
+      "base64Chars": 46644,
+      "metadata": {
+        "gitBlob": "76d8981b804ffc7fa977184ffb53f48f20de4dd3",
+        "bytes": 34982,
+        "sha256": "56b23f90001f5ab2c22f1071cdb910de8293b5b5557c01558f07767b9833f326",
+        "lf": 91,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 844,
+        "width": 390,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-financial-original-values-light-320-test-data",
+      "firstLine": 1538,
+      "lastLine": 1540,
+      "parts": 2,
+      "base64Chars": 41416,
+      "metadata": {
+        "gitBlob": "a0af1a28df2f5332ae83afa822ebd295e9e5bf50",
+        "bytes": 31062,
+        "sha256": "33503aab1fab5f190f3d2ee1c97edeed337ff6517e7fdde0e5711aea3dd24c2d",
+        "lf": 85,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 800,
+        "width": 320,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-financial-original-values-light-320-scrolled-values-test-data",
+      "firstLine": 1544,
+      "lastLine": 1546,
+      "parts": 2,
+      "base64Chars": 40496,
+      "metadata": {
+        "gitBlob": "4011c520d17a46ac66671b80fa1a683659886bbd",
+        "bytes": 30371,
+        "sha256": "78639ab4444e0d9c68ab737d096e9e5046307a8edbb2c2bc2a30f5e31bf95bce",
+        "lf": 54,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 800,
+        "width": 320,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-financial-source-table-dark-desktop-test-data",
+      "firstLine": 1550,
+      "lastLine": 1564,
+      "parts": 8,
+      "base64Chars": 175228,
+      "metadata": {
+        "gitBlob": "0f7489498153187e2afa1ab26e6204e74a447d56",
+        "bytes": 131421,
+        "sha256": "934bfb09f0518a4f82212458672489427f664ba366e11272e2f3f4b7de199966",
+        "lf": 438,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-financial-source-table-light-desktop-test-data",
+      "firstLine": 1568,
+      "lastLine": 1582,
+      "parts": 8,
+      "base64Chars": 180396,
+      "metadata": {
+        "gitBlob": "4ed6561c6c0a1879c4d226c7d9b2499270913064",
+        "bytes": 135297,
+        "sha256": "121f988cd2bda953f78c77f78e5de46f2518585ce90c9a1175a12c90e8e633b5",
+        "lf": 514,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-financial-source-table-dark-390-test-data",
+      "firstLine": 1586,
+      "lastLine": 1588,
+      "parts": 2,
+      "base64Chars": 45960,
+      "metadata": {
+        "gitBlob": "bf02fff288b7f91d570680953bbf8d0a3bcac3e2",
+        "bytes": 34469,
+        "sha256": "da96ee663ee1ee0deda697900b699ba00a50f58e7b9c4d6b0ff9a515ef42bee2",
+        "lf": 77,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 844,
+        "width": 390,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-financial-source-table-light-320-test-data",
+      "firstLine": 1592,
+      "lastLine": 1594,
+      "parts": 2,
+      "base64Chars": 37784,
+      "metadata": {
+        "gitBlob": "d138b30eb46350cf9e35604c090ceec6338e0542",
+        "bytes": 28337,
+        "sha256": "6e9b345ea5189ea2dc1abc1f798afed6d70c6091cf39ced798f4c9884c499773",
+        "lf": 49,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 800,
+        "width": 320,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-resolved-original-source-1-test-data",
+      "firstLine": 1602,
+      "lastLine": 1616,
+      "parts": 8,
+      "base64Chars": 182920,
+      "metadata": {
+        "gitBlob": "eaeefa1d85281ad45e0af8aaac288905d450e548",
+        "bytes": 137189,
+        "sha256": "8f0c0364c77e0d43a69c080d8f72953978568540f5a95e395dd8f72b8900da79",
+        "lf": 449,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-resolved-original-source-2-test-data",
+      "firstLine": 1624,
+      "lastLine": 1638,
+      "parts": 8,
+      "base64Chars": 182920,
+      "metadata": {
+        "gitBlob": "eaeefa1d85281ad45e0af8aaac288905d450e548",
+        "bytes": 137189,
+        "sha256": "8f0c0364c77e0d43a69c080d8f72953978568540f5a95e395dd8f72b8900da79",
+        "lf": 449,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-operations-original-coverage-test-data",
+      "firstLine": 1658,
+      "lastLine": 1668,
+      "parts": 6,
+      "base64Chars": 134900,
+      "metadata": {
+        "gitBlob": "0a06cd02998ea484bb5d740b828e2fac432d4abf",
+        "bytes": 101175,
+        "sha256": "56939adcab9b50e310d065e59d6cfef8fe66a661b3b6e1e43ec668d769fbdc5e",
+        "lf": 325,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-operations-original-values-dark-desktop-test-data",
+      "firstLine": 1672,
+      "lastLine": 1682,
+      "parts": 6,
+      "base64Chars": 134900,
+      "metadata": {
+        "gitBlob": "0a06cd02998ea484bb5d740b828e2fac432d4abf",
+        "bytes": 101175,
+        "sha256": "56939adcab9b50e310d065e59d6cfef8fe66a661b3b6e1e43ec668d769fbdc5e",
+        "lf": 325,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-operations-original-values-light-desktop-test-data",
+      "firstLine": 1686,
+      "lastLine": 1696,
+      "parts": 6,
+      "base64Chars": 139924,
+      "metadata": {
+        "gitBlob": "9c2f9ca4f0201eb2841403a21b3dd123f9b44538",
+        "bytes": 104943,
+        "sha256": "04c273848138e242e1d91e314c4a15f0d691b73f026f5c4a5d472fc1167db908",
+        "lf": 413,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-operations-original-values-dark-390-test-data",
+      "firstLine": 1700,
+      "lastLine": 1702,
+      "parts": 2,
+      "base64Chars": 46252,
+      "metadata": {
+        "gitBlob": "d15b7eb36969d14c31920bd849f7328555e523ad",
+        "bytes": 34688,
+        "sha256": "324d2589864b96e2df5183c5fefeadd6160703fd21ebb891384a11b4d984aac6",
+        "lf": 111,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 844,
+        "width": 390,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-operations-original-values-dark-390-scrolled-values-test-data",
+      "firstLine": 1706,
+      "lastLine": 1708,
+      "parts": 2,
+      "base64Chars": 44168,
+      "metadata": {
+        "gitBlob": "ab6f55bcfb68fec1e49e9e4d14ce4e8650c60562",
+        "bytes": 33124,
+        "sha256": "86501ac645124a29a455df5521dce12c135588ec8a787ea7aa0cd518cca01c59",
+        "lf": 128,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 844,
+        "width": 390,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-operations-original-values-light-320-test-data",
+      "firstLine": 1712,
+      "lastLine": 1714,
+      "parts": 2,
+      "base64Chars": 42024,
+      "metadata": {
+        "gitBlob": "fc21b82ad812add4c75293c80c892d73d51ce897",
+        "bytes": 31516,
+        "sha256": "e993c2bfdfd019363ca796b051f82c37ceef3e084e2a8f88e4ce5db6ca07d487",
+        "lf": 49,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 800,
+        "width": 320,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-operations-original-values-light-320-scrolled-values-test-data",
+      "firstLine": 1718,
+      "lastLine": 1720,
+      "parts": 2,
+      "base64Chars": 39952,
+      "metadata": {
+        "gitBlob": "d302da84089da15201cab3933696c7d20922f937",
+        "bytes": 29962,
+        "sha256": "93d92edea7256235a7c7bf17ea91fa957c200e1bc122cd6e0d180325da5a6bd1",
+        "lf": 53,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 800,
+        "width": 320,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-operations-original-table-dark-desktop-test-data",
+      "firstLine": 1724,
+      "lastLine": 1736,
+      "parts": 7,
+      "base64Chars": 157336,
+      "metadata": {
+        "gitBlob": "3faccae5d9e22cc199172ba3c9b78f1bbc703680",
+        "bytes": 118002,
+        "sha256": "d06b351a21fc927b1aa8fcfab2ec8226f76d2b248294326ad873da13ef42c47e",
+        "lf": 410,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-operations-original-table-light-desktop-test-data",
+      "firstLine": 1740,
+      "lastLine": 1752,
+      "parts": 7,
+      "base64Chars": 163596,
+      "metadata": {
+        "gitBlob": "ba5c6120c53ae229847e5716709ce00455b1ee36",
+        "bytes": 122697,
+        "sha256": "2655c960bf68e80d883d65ecabb8b45926882d58f154772127e88596a1ba6dca",
+        "lf": 412,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-operations-original-table-dark-390-test-data",
+      "firstLine": 1756,
+      "lastLine": 1758,
+      "parts": 2,
+      "base64Chars": 43880,
+      "metadata": {
+        "gitBlob": "322a4dad1f82c3a6f5625dcb0c22add7ed71d805",
+        "bytes": 32910,
+        "sha256": "ffc6a70628384f15132b392a1e4f72200ae8250ccc86f113cdb8518f1e064c93",
+        "lf": 101,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 844,
+        "width": 390,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-operations-original-table-light-320-test-data",
+      "firstLine": 1762,
+      "lastLine": 1764,
+      "parts": 2,
+      "base64Chars": 38620,
+      "metadata": {
+        "gitBlob": "98874d6fb6bf99e1e03ab8006f65680c3a522532",
+        "bytes": 28965,
+        "sha256": "5e8720e78a532e65b03df21fa48a199ff3e624f71917483fd847b84f46fc2174",
+        "lf": 51,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 800,
+        "width": 320,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-operations-dark-320-test-data",
+      "firstLine": 1768,
+      "lastLine": 1770,
+      "parts": 2,
+      "base64Chars": 37984,
+      "metadata": {
+        "gitBlob": "817f1bda8d194dcabfe3be6d203669b9db626ebc",
+        "bytes": 28486,
+        "sha256": "eb656677d3e859cedf0b1c1aa51b0418c6b3879eda305e7b674258640bba706c",
+        "lf": 101,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 800,
+        "width": 320,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-operations-resolved-original-source-test-data",
+      "firstLine": 1774,
+      "lastLine": 1786,
+      "parts": 7,
+      "base64Chars": 164344,
+      "metadata": {
+        "gitBlob": "a0b1bdccfba7683727cf0637e6339182708f2305",
+        "bytes": 123258,
+        "sha256": "f417980807795c2b816de9dac91b3aff30eb4d558664c931dccb3b6f67dca5eb",
+        "lf": 427,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-source-empty-sensitivity-catalog-test-data",
+      "firstLine": 1794,
+      "lastLine": 1804,
+      "parts": 6,
+      "base64Chars": 121896,
+      "metadata": {
+        "gitBlob": "f1f9cc72afef92dd2baf11b8bd479da2615f98b9",
+        "bytes": 91422,
+        "sha256": "98f50561c91226b509c61a3e654c7b2fb45cfcc1f5e5a276c867d60fc54c5d6e",
+        "lf": 371,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI45-pt-BR-dark-desktop-catalog-test-data",
+      "firstLine": 1810,
+      "lastLine": 1820,
+      "parts": 6,
+      "base64Chars": 135344,
+      "metadata": {
+        "gitBlob": "69984dc6b728433078300b9f37e25d6233b82d4a",
+        "bytes": 101508,
+        "sha256": "4802f475e39910944c6636e9b7f3cdb6c85b5d08fabea50fc4ccaee4a2409fc0",
+        "lf": 303,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-pt-BR-dark-desktop-values-test-data",
+      "firstLine": 1826,
+      "lastLine": 1838,
+      "parts": 7,
+      "base64Chars": 160992,
+      "metadata": {
+        "gitBlob": "5ffa8e44c462bd51495984246ab0eaf85041a710",
+        "bytes": 120743,
+        "sha256": "57068ce699a3f2c1620e3e81336dc2826299e2680a270392cb082bfd38301412",
+        "lf": 464,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-pt-BR-dark-320-values-test-data",
+      "firstLine": 1842,
+      "lastLine": 1844,
+      "parts": 2,
+      "base64Chars": 38504,
+      "metadata": {
+        "gitBlob": "45b11265323e65b6753f538855cf564680b36690",
+        "bytes": 28878,
+        "sha256": "e946397c4d29a5653c17ad3fcf3d3c81e7449d920e69ddd2baa2c588cfc6b952",
+        "lf": 60,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 800,
+        "width": 320,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-pt-BR-dark-desktop-operations-test-data",
+      "firstLine": 1860,
+      "lastLine": 1870,
+      "parts": 6,
+      "base64Chars": 143484,
+      "metadata": {
+        "gitBlob": "6e598b7dabdaa974e2a01fe73ac8e7431f3dd1bc",
+        "bytes": 107611,
+        "sha256": "f1d3186e01b29c9a383295a27f0763b3b85f45f22563b1e20749b0c86fef6f44",
+        "lf": 359,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 1100,
+        "width": 1440,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-pt-BR-dark-320-operations-test-data",
+      "firstLine": 1874,
+      "lastLine": 1876,
+      "parts": 2,
+      "base64Chars": 39120,
+      "metadata": {
+        "gitBlob": "410d87591086fa71bf7a740857871393a0f92c54",
+        "bytes": 29339,
+        "sha256": "6b5bfabf06ea4b3806d07c9c58633a4181526e201b3e2347b9420d3c6ee39d0e",
+        "lf": 77,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 800,
+        "width": 320,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-pt-BR-dark-320-operations-scrolled-values-test-data",
+      "firstLine": 1880,
+      "lastLine": 1882,
+      "parts": 2,
+      "base64Chars": 39488,
+      "metadata": {
+        "gitBlob": "019c939e217db512f68136b7f2d900dd3948d16f",
+        "bytes": 29615,
+        "sha256": "2e772ed696cfae726930df04e35cf737f98227afb2ad71dd331c9154ea2a364d",
+        "lf": 103,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 800,
+        "width": 320,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    },
+    {
+      "name": "UI46-pt-BR-dark-320-operations-scrolled-units-test-data",
+      "firstLine": 1886,
+      "lastLine": 1888,
+      "parts": 2,
+      "base64Chars": 39508,
+      "metadata": {
+        "gitBlob": "78e3bf8e5aefc62aa97e296c69eac12bc8ff571d",
+        "bytes": 29629,
+        "sha256": "07741945c2ad33762335c1a7cf4064138227dc83f49e4d6b65b6b9279a797033",
+        "lf": 134,
+        "endsWithLF": false,
+        "calculatedOnly": true,
+        "actualBlobCreated": false
+      },
+      "structure": {
+        "soi": true,
+        "eoi": true,
+        "precision": 8,
+        "height": 800,
+        "width": 320,
+        "sof": 192,
+        "scope": "header and final marker only; no pixel decoding or PNG equivalence"
+      },
+      "withinPerImageCap": true
+    }
+  ],
+  "caseLines": [
+    {
+      "line": 1018,
+      "body": "Running 2 tests using 1 worker"
+    },
+    {
+      "line": 1020,
+      "body": "[1/2] [chromium] › e2e/sucafina/design-wave-five-analytics.spec.ts:12:1 › wave five analytics: native scenarios, recorded results and sensitivity"
+    },
+    {
+      "line": 1021,
+      "body": "[chromium] › e2e/sucafina/design-wave-five-analytics.spec.ts:12:1 › wave five analytics: native scenarios, recorded results and sensitivity"
+    },
+    {
+      "line": 1258,
+      "body": "  1) [chromium] › e2e/sucafina/design-wave-five-analytics.spec.ts:12:1 › wave five analytics: native scenarios, recorded results and sensitivity "
+    },
+    {
+      "line": 1306,
+      "body": "[2/2] [chromium] › e2e/sucafina/design-wave-five-analytics.spec.ts:443:1 › wave five analytics: question catalog and original contextual BI"
+    },
+    {
+      "line": 1307,
+      "body": "[chromium] › e2e/sucafina/design-wave-five-analytics.spec.ts:443:1 › wave five analytics: question catalog and original contextual BI"
+    },
+    {
+      "line": 1898,
+      "body": "  1 failed"
+    },
+    {
+      "line": 1899,
+      "body": "    [chromium] › e2e/sucafina/design-wave-five-analytics.spec.ts:12:1 › wave five analytics: native scenarios, recorded results and sensitivity "
+    },
+    {
+      "line": 1900,
+      "body": "  1 passed (8.1m)"
+    }
+  ],
+  "failureContext": [
+    {
+      "line": 1258,
+      "body": "  1) [chromium] › e2e/sucafina/design-wave-five-analytics.spec.ts:12:1 › wave five analytics: native scenarios, recorded results and sensitivity "
+    },
+    {
+      "line": 1259,
+      "body": ""
+    },
+    {
+      "line": 1260,
+      "body": "    TimeoutError: page.waitForResponse: Timeout 60000ms exceeded while waiting for event \"response\""
+    },
+    {
+      "line": 1261,
+      "body": ""
+    },
+    {
+      "line": 1262,
+      "body": "      70 |   await expect(limit).toHaveCSS(\"outline-style\", \"solid\")"
+    },
+    {
+      "line": 1263,
+      "body": "      71 |   await captureAnalytics(page, info, \"UI42-configure-focused-candidate-test-data\")"
+    },
+    {
+      "line": 1264,
+      "body": "    > 72 |   const previewResponse = page.waitForResponse((response) => isOperation(response.request(), \"decision-portfolio-preview\"), { timeout: 60_000 })"
+    },
+    {
+      "line": 1265,
+      "body": "         |                                ^"
+    },
+    {
+      "line": 1266,
+      "body": "      73 |   await page.getByRole(\"button\", { name: \"Preview combinations\", exact: true }).click()"
+    },
+    {
+      "line": 1267,
+      "body": "      74 |   const originalPreview = await previewResponse"
+    },
+    {
+      "line": 1268,
+      "body": "      75 |   expect(originalPreview.status()).toBe(200)"
+    },
+    {
+      "line": 1269,
+      "body": "        at /home/runner/work/Orchestra-SF/Orchestra-SF/packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts:72:32"
+    },
+    {
+      "line": 1270,
+      "body": ""
+    }
+  ],
+  "pngEligibility": {
+    "required": 33,
+    "observedRequired": [
+      "UI42-list-dark-desktop-test-data",
+      "UI42-list-light-desktop-test-data",
+      "UI42-list-dark-390-test-data",
+      "UI42-list-light-320-test-data",
+      "UI42-empty-authorized-case-test-data",
+      "UI42-configure-focused-candidate-test-data"
+    ],
+    "missing": [
+      "UI43-recorded-conditioned-dark-desktop-test-data",
+      "UI43-recorded-conditioned-light-desktop-test-data",
+      "UI43-recorded-conditioned-dark-390-test-data",
+      "UI43-recorded-conditioned-light-320-test-data",
+      "UI44-issued-units-editor-dark-desktop-test-data",
+      "UI44-issued-units-editor-light-desktop-test-data",
+      "UI44-issued-units-editor-dark-390-test-data",
+      "UI44-issued-units-editor-light-320-test-data",
+      "UI44-recorded-samples-dark-desktop-test-data",
+      "UI44-recorded-samples-light-desktop-test-data",
+      "UI44-recorded-samples-dark-390-test-data",
+      "UI44-recorded-samples-light-320-test-data",
+      "UI44-recorded-sample-table-dark-desktop-test-data",
+      "UI44-recorded-sample-table-light-desktop-test-data",
+      "UI44-recorded-sample-table-dark-390-test-data",
+      "UI44-recorded-sample-table-light-320-test-data",
+      "UI42-preview-condition-preserved-test-data",
+      "UI42-dark-390-confirm-evaluation-test-data",
+      "UI43-source-restrictions-disclosure-test-data",
+      "UI44-no-source-scenarios-test-data",
+      "UI44-original-source-selection-test-data",
+      "UI44-dark-desktop-review-test-data",
+      "UI44-dark-320-review-actions-test-data",
+      "UI42-pt-BR-dark-desktop-test-data",
+      "UI43-pt-BR-dark-desktop-test-data",
+      "UI44-pt-BR-dark-desktop-test-data",
+      "UI44-pt-BR-dark-320-recorded-test-data"
+    ],
+    "eligible": false
+  },
+  "diagnosticLimit": "JPEG transport is diagnostic only. Structural/header and base64 checks are not original PNG receipt or visual qualification. No ZIP was acquired.",
+  "sourceDiagnosticOverlayPresent": false
+}

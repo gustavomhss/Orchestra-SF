@@ -1,0 +1,2753 @@
+{
+  "schema": "sf613-c24-analytics-independent-intake-v1",
+  "status": "CLOSED_NEGATIVE_INDEPENDENT_RECEIPT",
+  "reviewer": "/root/focal_migration",
+  "atUtc": "2026-11-28T19:24:57Z",
+  "purpose": "Independent reception of A24 from already closed, literally preserved Git copies. This receipt records the failed installed selection and does not authorize a correction, rerun, UI acceptance or PNG acceptance.",
+  "source": {
+    "sha": "ff1dc37ddd004ee35b53170c41c4d1fdc56866d3",
+    "tree": "05155baf56c3e9a6e52c88d9387855f72815cf14"
+  },
+  "snapshot": {
+    "sha": "7a75a00d21dd875045387b236194e367659c002a",
+    "tree": "f677367d762d8fc9f8e94fb7e7a91204b0369511"
+  },
+  "run": {
+    "id": 46178973326,
+    "attempt": 1,
+    "branch": "ci-run-sf613c24a",
+    "workflow": ".github/workflows/test-ci.yml",
+    "event": "push",
+    "url": "https://github.com/gustavomhss/Orchestra-SF/actions/runs/46178973326",
+    "conclusion": "failure",
+    "createdAt": "2026-11-28T19:01:33Z",
+    "main": {
+      "id": 141083990896,
+      "conclusion": "failure",
+      "completedAt": "2026-11-28T19:11:08Z"
+    },
+    "cleanup": {
+      "id": 141086658444,
+      "conclusion": "success",
+      "completedAt": "2026-11-28T19:11:15Z"
+    }
+  },
+  "inputs": {
+    "mainManifest": {
+      "gitBlob": "59298b9e3beb971094ae3cb2ca6633e53014a5ab",
+      "bytes": 7865,
+      "sha256": "a7d53a6fb729b79dac22f393031ce3d2583929cfd4d75a1467f7f5bb874a7aa9",
+      "lf": 272
+    },
+    "cleanup": {
+      "gitBlob": "d1dffed2a7ef397863ff6c353c8a2582eee7887c",
+      "bytes": 2281,
+      "sha256": "b56697004a90931a6930f2b9cf3345e35a9248cb0ba346e8ac6fbc42c294dc69",
+      "lf": 39
+    },
+    "cleanupManifest": {
+      "gitBlob": "ec117cfed1b479e3b04ede396925cb6cbc872058",
+      "bytes": 1692,
+      "sha256": "3fa43d2fefff2852266b27737965ae9306ebb6f0e934b83fecc4663cf840c51d",
+      "lf": 60
+    },
+    "terminalMetadata": {
+      "gitBlob": "1005cc43be5a4e1b9dcf2b011063833cb1b2f8a1",
+      "bytes": 27405,
+      "sha256": "124e7e77dd5c0bb2dadd2c46fcd070c770d6e4e52cc52b48a89178c3993b7e99",
+      "lf": 596
+    },
+    "closure": {
+      "gitBlob": "1874e1dccedeb7cb4d7a5a19f8dd8b6a121f29f4",
+      "bytes": 9572,
+      "sha256": "8935e250212c7232db6f40eafb987824d676cb71052adc62fc586a04d37974e3",
+      "lf": 305
+    }
+  },
+  "preservation": {
+    "rootOriginalGets": {
+      "main": 1,
+      "cleanup": 1
+    },
+    "peerOriginalGets": 0,
+    "zipGets": 0,
+    "closedBeforeInterpretationAt": "2026-11-28 19:15:12 UTC",
+    "mainWholeActualBlob": null,
+    "mainWholeCalculatedOnly": {
+      "gitBlob": "4b9b3ba5c29a238ce785ed95847d24d8759fbd96",
+      "bytes": 4865308,
+      "sha256": "fc2aa433d69df30c794dac94a490418e65920ac9cab41ec1ae8b30e5a3f83a1b",
+      "lf": 1965,
+      "endsWithLF": true
+    },
+    "calculatedWholeNeverFetched": true,
+    "parts": [
+      {
+        "ordinal": 1,
+        "gitBlob": "c6ab853484e0ec0a9fdb4a2b537a4c96d9c1d4f3",
+        "bytes": 300000,
+        "sha256": "04fdc0acd1aa990d44beb5002201ceac07eaaea0e537f1bf4bfd87794bd61332",
+        "lf": 1175,
+        "endsWithLF": false,
+        "byteStart": 0,
+        "byteEnd": 300000,
+        "utf16Start": 0,
+        "utf16End": 297350,
+        "independentlyRehashed": true
+      },
+      {
+        "ordinal": 2,
+        "gitBlob": "f83249bd17ae4abe0937d7dd886589100fc03604",
+        "bytes": 300000,
+        "sha256": "5254f1dff533c800fd48a49aaa7583e9a950d8f885ec78a7df90c7df5c4d0608",
+        "lf": 48,
+        "endsWithLF": false,
+        "byteStart": 300000,
+        "byteEnd": 600000,
+        "utf16Start": 297350,
+        "utf16End": 597350,
+        "independentlyRehashed": true
+      },
+      {
+        "ordinal": 3,
+        "gitBlob": "79d08e7f440e9171218d6625046e0d3dbbf19891",
+        "bytes": 300000,
+        "sha256": "b05f36f29018a8171eaa2087945b80a325345a05bbb18616682316faf3be240b",
+        "lf": 182,
+        "endsWithLF": false,
+        "byteStart": 600000,
+        "byteEnd": 900000,
+        "utf16Start": 597350,
+        "utf16End": 895187,
+        "independentlyRehashed": true
+      },
+      {
+        "ordinal": 4,
+        "gitBlob": "d25eab001f3cf393ec13c2b467e1327c095a0255",
+        "bytes": 300000,
+        "sha256": "7f1530739d377da8d6ab01594967a54d9e02906ecda6ddb85b560aec47f0e6b3",
+        "lf": 34,
+        "endsWithLF": false,
+        "byteStart": 900000,
+        "byteEnd": 1200000,
+        "utf16Start": 895187,
+        "utf16End": 1195187,
+        "independentlyRehashed": true
+      },
+      {
+        "ordinal": 5,
+        "gitBlob": "569a2a8df6abf07a4905b3b7e488cec730a4c723",
+        "bytes": 300000,
+        "sha256": "248ea5a7486fb4015b7270db1bf52e42348c875d4c27e08f011b96c1736a374a",
+        "lf": 38,
+        "endsWithLF": false,
+        "byteStart": 1200000,
+        "byteEnd": 1500000,
+        "utf16Start": 1195187,
+        "utf16End": 1495187,
+        "independentlyRehashed": true
+      },
+      {
+        "ordinal": 6,
+        "gitBlob": "e0ce09a12350b998714ef84a0fc3667d64607c8a",
+        "bytes": 300000,
+        "sha256": "a40f7f481432d826520e1c67322475cf019f6b8c563b2d2fd7a131571c1a4e8f",
+        "lf": 32,
+        "endsWithLF": false,
+        "byteStart": 1500000,
+        "byteEnd": 1800000,
+        "utf16Start": 1495187,
+        "utf16End": 1795187,
+        "independentlyRehashed": true
+      },
+      {
+        "ordinal": 7,
+        "gitBlob": "d92939664f14a3130f6128fd253d2144b67de7bb",
+        "bytes": 300000,
+        "sha256": "47ff613affdc07510a0137dd46a0f5b8f3ae725c7c23582c5abcf1f6e9128a82",
+        "lf": 36,
+        "endsWithLF": false,
+        "byteStart": 1800000,
+        "byteEnd": 2100000,
+        "utf16Start": 1795187,
+        "utf16End": 2095187,
+        "independentlyRehashed": true
+      },
+      {
+        "ordinal": 8,
+        "gitBlob": "84892d333c36ea577af807ef0858b4d3f29a9acd",
+        "bytes": 300000,
+        "sha256": "ae8490e48b3b88831c96acd3f49d11487614e962965af662480b933aeed5244f",
+        "lf": 30,
+        "endsWithLF": false,
+        "byteStart": 2100000,
+        "byteEnd": 2400000,
+        "utf16Start": 2095187,
+        "utf16End": 2395185,
+        "independentlyRehashed": true
+      },
+      {
+        "ordinal": 9,
+        "gitBlob": "2ed122ab895d103ad34289f0b316a93792e9d6ae",
+        "bytes": 300000,
+        "sha256": "af7225c3b0e5e923a9a709ecbcda6e9f0ef1a91f74b6c4190a5f865cc3f1dfe2",
+        "lf": 38,
+        "endsWithLF": false,
+        "byteStart": 2400000,
+        "byteEnd": 2700000,
+        "utf16Start": 2395185,
+        "utf16End": 2695182,
+        "independentlyRehashed": true
+      },
+      {
+        "ordinal": 10,
+        "gitBlob": "63ad4816218622fbe74decb4ee0de8365950a2dd",
+        "bytes": 300000,
+        "sha256": "d839de5966dd2c43b20179d5e5e63c525fbe7918e8fc8d57c2f96d944bd9ceb6",
+        "lf": 50,
+        "endsWithLF": false,
+        "byteStart": 2700000,
+        "byteEnd": 3000000,
+        "utf16Start": 2695182,
+        "utf16End": 2995179,
+        "independentlyRehashed": true
+      },
+      {
+        "ordinal": 11,
+        "gitBlob": "0bb258d738ccbc6f6cf5be025da40003be33f330",
+        "bytes": 300000,
+        "sha256": "e1fc410e33a2a6462a885fe884702eaf9aad96cac379624ad68980f43d74484e",
+        "lf": 30,
+        "endsWithLF": false,
+        "byteStart": 3000000,
+        "byteEnd": 3300000,
+        "utf16Start": 2995179,
+        "utf16End": 3295179,
+        "independentlyRehashed": true
+      },
+      {
+        "ordinal": 12,
+        "gitBlob": "4d5150c95a8181dd53cb570cfe8ff0fc3b9b5b5d",
+        "bytes": 300000,
+        "sha256": "ad1df5d6ed1aa6a9a47e0d88be3d3d92f27209767ec7239c8fad778cec3c819a",
+        "lf": 36,
+        "endsWithLF": false,
+        "byteStart": 3300000,
+        "byteEnd": 3600000,
+        "utf16Start": 3295179,
+        "utf16End": 3595179,
+        "independentlyRehashed": true
+      },
+      {
+        "ordinal": 13,
+        "gitBlob": "feeba8a499a156c29e67ae404ee187c4cb35e046",
+        "bytes": 300000,
+        "sha256": "1142dd30ad5288d0a5bca3c6e778a2d87f8dab665f2d6b291a1c7cf72e7ca39b",
+        "lf": 32,
+        "endsWithLF": false,
+        "byteStart": 3600000,
+        "byteEnd": 3900000,
+        "utf16Start": 3595179,
+        "utf16End": 3895179,
+        "independentlyRehashed": true
+      },
+      {
+        "ordinal": 14,
+        "gitBlob": "ddc161bfdec9ffd96e3cbd9fc906ce7877b44936",
+        "bytes": 300000,
+        "sha256": "ca046d7403ae9879b5111b35c02156258c27640f14de89c5fc17d982331043fe",
+        "lf": 38,
+        "endsWithLF": false,
+        "byteStart": 3900000,
+        "byteEnd": 4200000,
+        "utf16Start": 3895179,
+        "utf16End": 4195176,
+        "independentlyRehashed": true
+      },
+      {
+        "ordinal": 15,
+        "gitBlob": "2f389c919f0176454ec6e3b77d0384201bb4bff0",
+        "bytes": 300000,
+        "sha256": "bd8a901395dbac3cee49fe56149061219f8c3df4576d55eeed7a886c95ecd4e7",
+        "lf": 34,
+        "endsWithLF": false,
+        "byteStart": 4200000,
+        "byteEnd": 4500000,
+        "utf16Start": 4195176,
+        "utf16End": 4495174,
+        "independentlyRehashed": true
+      },
+      {
+        "ordinal": 16,
+        "gitBlob": "75149c23d6e08b21c66bcce7feba5ac09dbbffda",
+        "bytes": 300000,
+        "sha256": "d8d24d8660933ef1b6b9446432a34d5b8af94a52b327f7e3e0049ca43c28edc1",
+        "lf": 46,
+        "endsWithLF": false,
+        "byteStart": 4500000,
+        "byteEnd": 4800000,
+        "utf16Start": 4495174,
+        "utf16End": 4795174,
+        "independentlyRehashed": true
+      },
+      {
+        "ordinal": 17,
+        "gitBlob": "4ab5eefc93fb3d5c1d92b011dfb216ea179de866",
+        "bytes": 65308,
+        "sha256": "0337170e7eca1ee66183994de60507cbaf0bc9efac7fcea054b8de2e04349045",
+        "lf": 86,
+        "endsWithLF": true,
+        "byteStart": 4800000,
+        "byteEnd": 4865308,
+        "utf16Start": 4795174,
+        "utf16End": 4860478,
+        "independentlyRehashed": true
+      }
+    ],
+    "recompositionLiteral": true,
+    "bomByteOffsets": [
+      0,
+      2104595,
+      4222785
+    ],
+    "bomCodeUnitOffsets": [
+      0,
+      2099782,
+      4217961
+    ],
+    "mainBytes": 4865308,
+    "mainLf": 1965,
+    "cleanupBytes": 2281,
+    "cleanupLf": 39,
+    "cleanupBomByteOffsets": [
+      0
+    ],
+    "lineNumbering": "1-based physical LF lines in the exact reconstituted main string; final empty split entry is not a further LF."
+  },
+  "method": {
+    "noOriginalEndpoints": true,
+    "noZipOrArtifactBody": true,
+    "noRepositoryExecution": true,
+    "noMutationsToTreeCommitRefOrRun": true,
+    "rawBodiesNeverNormalized": true,
+    "analysisView": "For parsing only: remove a line-leading BOM, ANSI controls and GitHub timestamp. Preserve all raw strings before interpretation.",
+    "jsonMarkerLines": 321,
+    "ordinaryJsonMarkerLines": 109,
+    "previewFragments": 212,
+    "jsonParseFailures": [],
+    "previewPayloadsNotPrinted": true,
+    "previewAnalysis": "Recompose each diagnostic base64 name, check complete ordinal population, canonical base64, JPEG SOI/EOI and SOF dimensions; hash bytes only. No visual review or conversion to PNG."
+  },
+  "selection": {
+    "preflightPeer": {
+      "gitBlob": "b9a40476d8052f1ee15946fe8c0592e4c9437019",
+      "bytes": 16039,
+      "sha256": "509840cef419c9240cc715f5a318129634b8e349d3804334ca27ce2113bc2b2a",
+      "note": "Existing review reused only for immutable selection context; current runtime conclusions below are derived independently."
+    },
+    "request": {
+      "path": ".ci-run.json",
+      "gitBlob": "eda49a023c07599de00f5af9642ee92b9d9adf3b",
+      "bytes": 295,
+      "lf": 0
+    },
+    "spec": {
+      "path": "packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts",
+      "gitBlob": "8441167f6857c6517db863f353cc9a158a153b7f",
+      "basis": "Current C23 BI06 visibility-plus-one-selection patch, inherited by clean C24. Do not mislabel it as byte-identical to historic f8a62."
+    },
+    "validator": {
+      "path": "script/test-ci-request.ts",
+      "gitBlob": "5007e48270b80c83eb719d35cec9e6343206a195"
+    },
+    "workflow": {
+      "path": ".github/workflows/test-ci.yml",
+      "gitBlob": "8cdc9485b3c26b75b6157981ca5c3300b1847151"
+    },
+    "actualCommand": {
+      "line": 990,
+      "timestamp": "2026-11-28T19:02:55.1159410Z",
+      "text": "$ playwright test --config \"e2e/playwright.production.config.ts\" --workers \"1\" --retries \"0\" --repeat-each \"1\" \"(^|[\\\\\\\\/])e2e[\\\\\\\\/]sucafina[\\\\\\\\/]design-wave-five-analytics\\\\.spec\\\\.ts\\$\" --trace retain-on-failure \"--reporter=html,line,json,/home/runner/work/Orchestra-SF/Orchestra-SF/packages/app-shell/e2e/utils/flaky-reporter.ts\""
+    },
+    "workers": 1,
+    "retries": 0,
+    "repeatEach": 1,
+    "selectedWholeFiles": 1,
+    "journeys": 2,
+    "caseTimeoutsMs": [
+      780000,
+      660000
+    ],
+    "previewWaitMs": 60000,
+    "sensitivityWaitMs": 120000,
+    "sensitivityWaitReached": false,
+    "jobCapMinutes": 45,
+    "checkout": {
+      "line": 135,
+      "timestamp": "2026-11-28T19:01:49.8392785Z",
+      "text": "7a75a00d21dd875045387b236194e367659c002a"
+    },
+    "runtimeBun": {
+      "line": 248,
+      "timestamp": "2026-11-28T19:02:00.1580062Z",
+      "text": "1.3.14+0d9b296af"
+    },
+    "qualificationTransferredFromFocal": false
+  },
+  "outcome": {
+    "selectedJourneys": 2,
+    "passed": 1,
+    "failed": 1,
+    "footer": [
+      {
+        "line": 1898,
+        "timestamp": "2026-11-28T19:11:01.1758334Z",
+        "text": "1 failed"
+      },
+      {
+        "line": 1899,
+        "timestamp": "2026-11-28T19:11:01.1759018Z",
+        "text": "[chromium] › e2e/sucafina/design-wave-five-analytics.spec.ts:12:1 › wave five analytics: native scenarios, recorded results and sensitivity "
+      },
+      {
+        "line": 1900,
+        "timestamp": "2026-11-28T19:11:01.1759633Z",
+        "text": "1 passed (8.1m)"
+      },
+      {
+        "line": 1901,
+        "timestamp": "2026-11-28T19:11:01.2245304Z",
+        "text": "error: script \"test:e2e:local\" exited with code 1"
+      },
+      {
+        "line": 1902,
+        "timestamp": "2026-11-28T19:11:01.2300908Z",
+        "text": "##[error]Process completed with exit code 1."
+      }
+    ],
+    "reportedSuiteDuration": "8.1m",
+    "functionalAssertionTotal": null,
+    "assertionTotalReason": "The preserved Playwright main exposes no assertion-count footer. Do not import Bun focal assertion totals.",
+    "installedSelectionPass": false,
+    "ui42Complete": false,
+    "ui43Reached": false,
+    "ui44Reached": false,
+    "biJourneyPass": true,
+    "whole613Acceptance": false,
+    "pngAcceptance": false
+  },
+  "journeys": [
+    {
+      "ordinal": 1,
+      "title": "wave five analytics: native scenarios, recorded results and sensitivity",
+      "declarationLine": 12,
+      "status": "failed",
+      "start": {
+        "line": 1020,
+        "timestamp": "2026-11-28T19:03:42.6230814Z",
+        "text": "[1/2] [chromium] › e2e/sucafina/design-wave-five-analytics.spec.ts:12:1 › wave five analytics: native scenarios, recorded results and sensitivity"
+      },
+      "failure": {
+        "kind": "TimeoutError",
+        "message": "page.waitForResponse: Timeout 60000ms exceeded while waiting for event \"response\"",
+        "waiter": {
+          "path": "packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts",
+          "line": 72,
+          "column": 32,
+          "operation": "decision-portfolio-preview",
+          "timeoutMs": 60000
+        },
+        "errorLines": [
+          1260,
+          1264,
+          1269
+        ],
+        "observedRequest": {
+          "line": 1236,
+          "timestamp": "2026-11-28T19:07:45.0456427Z",
+          "data": {
+            "operation": "decision-portfolio-preview",
+            "phase": "native-request",
+            "sequence": 3,
+            "method": "POST",
+            "ownerBinding": "exact"
+          }
+        },
+        "observedPreviewResponse": null
+      },
+      "reached": {
+        "UI42": {
+          "state": "partial",
+          "captures": 6,
+          "stages": [
+            "list",
+            "configure"
+          ],
+          "firstPreviewRequest": true,
+          "firstPreviewResponse": false,
+          "repeatPreview": false,
+          "evaluate": false
+        },
+        "UI43": {
+          "reached": false
+        },
+        "UI44": {
+          "reached": false
+        }
+      },
+      "nativeView": {
+        "line": 1240,
+        "prefix": "SF_DESIGN_DIAGNOSTICS",
+        "data": {
+          "kind": "native-view",
+          "state": {
+            "discovery": "ready",
+            "provider": "ready",
+            "view": "ready",
+            "text": "Context and access⁨127.0.0.1:43145⁩ · Portfolio scenariosPortfolio scenariosPreview combinationsRunningDesign test data · Compare regional operating plans with explicit cost uncertaintiesCurrencyUSDHorizonJan 1, 2026 — Dec 31, 2026Case version6Choose a caseScenario universeNo client-side feasibility, coverage or cost evaluation is performed.Candidate scenariosDesign test data · Decision baseline plan · v1Design test data · Decision candidate plan · v1Design test data · Regional monthly amount hypothesis · v1ConstraintsCheck each constraint reference before selecting.8e0d18ea-99cc-472c-872b-cb300fb420a4 · v2Priority criteriaKeep the difference in known subtotal at or below 2000 USDExploration limitPreview is not yet available.HistoryNo recorded results for this case."
+          }
+        },
+        "timestamp": "2026-11-28T19:08:45.1013633Z"
+      },
+      "preparation": {
+        "decisionCompareElapsedMs": [
+          35529,
+          33186
+        ],
+        "selectPortfolioElapsedMs": 20750,
+        "selectionReadback": {
+          "status": "ok",
+          "selectionVersion": 1,
+          "caseVersion": 6,
+          "originalAlternativePairMatched": true,
+          "originalCriteriaMatched": true,
+          "currentComparisonUnchanged": true
+        },
+        "sensitivityFixtureRegisteredBeforePreview": true,
+        "sensitivityPreparationNotUi44Reach": true
+      },
+      "earlierResultsAcquisition": {
+        "sequence1": {
+          "lines": [
+            1194,
+            1196,
+            1198
+          ],
+          "observations": [
+            "native-request",
+            "native-request-failed",
+            "HTTP 200 native-response with response-body-unavailable"
+          ],
+          "causeNotEstablished": true
+        },
+        "sequence2": {
+          "lines": [
+            1216,
+            1218
+          ],
+          "http": 200,
+          "status": "ok",
+          "valueShape": "array"
+        },
+        "notEvidenceOfPreviewCause": true
+      },
+      "unobserved": "The clean run does not identify the server's internal preview substep, private C24 lease admission, CPU-only cost, subsequent request settlement, cancellation origin or a sensitivity failure."
+    },
+    {
+      "ordinal": 2,
+      "title": "wave five analytics: question catalog and original contextual BI",
+      "declarationLine": 443,
+      "status": "passed",
+      "start": {
+        "line": 1306,
+        "timestamp": "2026-11-28T19:08:48.2714092Z",
+        "text": "[2/2] [chromium] › e2e/sucafina/design-wave-five-analytics.spec.ts:443:1 › wave five analytics: question catalog and original contextual BI"
+      },
+      "completionMarker": {
+        "line": 1894,
+        "prefix": "SF_ANALYTICS_SCOPE",
+        "data": {
+          "surfaces": [
+            "UI45",
+            "UI46"
+          ],
+          "catalogViews": 11,
+          "originalFinancialRead": true,
+          "originalOperationalRead": true,
+          "originalSourceResolution": true,
+          "originalOperationalSourceResolution": true,
+          "originalOperationalSourceNegative": "bi-source-outside-selected-value",
+          "originalSensitivityChoices": 0,
+          "invalidatedOnPeriodChange": true,
+          "fabricatedResult": false
+        },
+        "timestamp": "2026-11-28T19:11:00.5003650Z"
+      },
+      "bi01": {
+        "readbackLine": 1476,
+        "http": 200,
+        "rows": 36,
+        "numericValues": 14,
+        "missing": 22
+      },
+      "bi06": {
+        "originalCompletions": [
+          {
+            "line": 1646,
+            "prefix": "SF_ANALYTICS_SOURCE",
+            "data": {
+              "operation": "bi-data-original-acquisition",
+              "view": "BI06",
+              "acquisition": "native-response-cdp",
+              "phase": "original-request-completed",
+              "http": 200,
+              "sameNativeRequest": true,
+              "nativeRequestFinished": true,
+              "observer": "Network"
+            },
+            "timestamp": "2026-11-28T19:10:35.4634965Z"
+          },
+          {
+            "line": 1648,
+            "prefix": "SF_ANALYTICS_SOURCE",
+            "data": {
+              "operation": "bi-data-original-acquisition",
+              "view": "BI06",
+              "http": 200,
+              "acquisition": "native-response-cdp"
+            },
+            "timestamp": "2026-11-28T19:10:35.4873515Z"
+          },
+          {
+            "line": 1850,
+            "prefix": "SF_ANALYTICS_SOURCE",
+            "data": {
+              "operation": "bi-data-original-acquisition",
+              "view": "BI06",
+              "acquisition": "native-response-cdp",
+              "phase": "original-request-completed",
+              "http": 200,
+              "sameNativeRequest": true,
+              "nativeRequestFinished": true,
+              "observer": "Network"
+            },
+            "timestamp": "2026-11-28T19:10:59.8005647Z"
+          },
+          {
+            "line": 1852,
+            "prefix": "SF_ANALYTICS_SOURCE",
+            "data": {
+              "operation": "bi-data-original-acquisition",
+              "view": "BI06",
+              "locale": "pt-BR",
+              "http": 200,
+              "acquisition": "native-response-cdp"
+            },
+            "timestamp": "2026-11-28T19:10:59.8151586Z"
+          }
+        ],
+        "readbacks": [
+          {
+            "line": 1654,
+            "prefix": "SF_ANALYTICS_SOURCE",
+            "data": {
+              "operation": "bi-data-readback",
+              "view": "BI06",
+              "http": 200,
+              "rows": 3,
+              "numericValues": 3,
+              "missing": 1
+            },
+            "timestamp": "2026-11-28T19:10:35.5540751Z"
+          },
+          {
+            "line": 1858,
+            "prefix": "SF_ANALYTICS_SOURCE",
+            "data": {
+              "operation": "bi-data-readback",
+              "view": "BI06",
+              "http": 200,
+              "rows": 3,
+              "numericValues": 3,
+              "missing": 1
+            },
+            "timestamp": "2026-11-28T19:10:59.8962623Z"
+          }
+        ],
+        "failedMarkerCount": 0,
+        "notAProofOfHistoricalRaceCauseOrPermanentResolution": true
+      },
+      "sourceResolution": {
+        "financialOriginalBodies": 2,
+        "selectedValueIds": [
+          "budget:2026-01:effective",
+          "budget:2026-01:actual"
+        ],
+        "samePublishedReference": true,
+        "exactValueAndDigestQueries": 2,
+        "operationalHttp": 200,
+        "operationalNegativeHttp": 403,
+        "operationalNegativeReason": "bi-source-outside-selected-value"
+      },
+      "scope": {
+        "surfaces": [
+          "UI45",
+          "UI46"
+        ],
+        "catalogViews": 11,
+        "originalFinancialRead": true,
+        "originalOperationalRead": true,
+        "originalSourceResolution": true,
+        "originalOperationalSourceResolution": true,
+        "originalSensitivityChoices": 0,
+        "invalidatedOnPeriodChange": true,
+        "fabricatedResult": false
+      },
+      "captureCounts": {
+        "UI45": 7,
+        "UI46": 33
+      },
+      "qualificationLimit": "This journey passed on this tuple. It does not qualify UI42–44 or certify unacquired PNGs."
+    }
+  ],
+  "markers": {
+    "families": [
+      {
+        "prefix": "SF_DESIGN_DISCOVERY",
+        "count": 2,
+        "firstLine": 1114,
+        "lastLine": 1400
+      },
+      {
+        "prefix": "SF_ANALYTICS_SOURCE",
+        "count": 45,
+        "firstLine": 1116,
+        "lastLine": 1858
+      },
+      {
+        "prefix": "SF_OWNER_ADMISSION_READS",
+        "count": 8,
+        "firstLine": 1154,
+        "lastLine": 1848
+      },
+      {
+        "prefix": "SF_ANALYTICS_CONTEXT",
+        "count": 2,
+        "firstLine": 1156,
+        "lastLine": 1200
+      },
+      {
+        "prefix": "SF_DESIGN_PREVIEW",
+        "count": 212,
+        "firstLine": 1158,
+        "lastLine": 1888
+      },
+      {
+        "prefix": "SF_ANALYTICS_CAPTURE",
+        "count": 46,
+        "firstLine": 1168,
+        "lastLine": 1890
+      },
+      {
+        "prefix": "SF_DESIGN_DIAGNOSTICS",
+        "count": 5,
+        "firstLine": 1238,
+        "lastLine": 1896
+      },
+      {
+        "prefix": "SF_ANALYTICS_SCOPE",
+        "count": 1,
+        "firstLine": 1894,
+        "lastLine": 1894
+      }
+    ],
+    "sourceRecords": [
+      {
+        "line": 1116,
+        "timestamp": "2026-11-28T19:05:08.3751573Z",
+        "operation": "decision-controls",
+        "http": 200,
+        "status": "ok"
+      },
+      {
+        "line": 1118,
+        "timestamp": "2026-11-28T19:05:12.1047158Z",
+        "operation": "decision-controls",
+        "http": 200,
+        "status": "ok"
+      },
+      {
+        "line": 1120,
+        "timestamp": "2026-11-28T19:05:16.4774360Z",
+        "operation": "parameter-source-read",
+        "http": 200,
+        "status": "ok"
+      },
+      {
+        "line": 1122,
+        "timestamp": "2026-11-28T19:05:17.9578101Z",
+        "operation": "decision-promote-parameter",
+        "http": 200,
+        "status": "ok"
+      },
+      {
+        "line": 1124,
+        "timestamp": "2026-11-28T19:05:22.5687166Z",
+        "operation": "decision-controls",
+        "http": 200,
+        "status": "ok"
+      },
+      {
+        "line": 1126,
+        "timestamp": "2026-11-28T19:05:31.5624090Z",
+        "operation": "sensitivity-controls-units-read",
+        "http": 200,
+        "status": "ok"
+      },
+      {
+        "line": 1128,
+        "timestamp": "2026-11-28T19:05:31.6054001Z",
+        "operation": "decision-criteria",
+        "phase": "source-request",
+        "ownerBinding": "exact"
+      },
+      {
+        "line": 1130,
+        "timestamp": "2026-11-28T19:05:32.5432990Z",
+        "operation": "decision-criteria",
+        "http": 200,
+        "status": "ok",
+        "elapsedMs": 941
+      },
+      {
+        "line": 1132,
+        "timestamp": "2026-11-28T19:05:41.9172523Z",
+        "operation": "sensitivity-controls-units-read",
+        "http": 200,
+        "status": "ok"
+      },
+      {
+        "line": 1134,
+        "timestamp": "2026-11-28T19:05:41.9286540Z",
+        "operation": "sensitivity-rule-fixture-registered-readback",
+        "status": "ok",
+        "acquisition": "original-register-canonical-resolve-then-controls-units-and-version",
+        "caseVersion": 6,
+        "originalCaseUnchanged": true,
+        "originalUnitsReadbackMatched": true
+      },
+      {
+        "line": 1136,
+        "timestamp": "2026-11-28T19:05:41.9306687Z",
+        "operation": "decision-compare",
+        "phase": "source-request",
+        "ownerBinding": "exact"
+      },
+      {
+        "line": 1138,
+        "timestamp": "2026-11-28T19:06:17.4577031Z",
+        "operation": "decision-compare",
+        "http": 200,
+        "status": "ok",
+        "elapsedMs": 35529
+      },
+      {
+        "line": 1140,
+        "timestamp": "2026-11-28T19:06:17.4607285Z",
+        "operation": "portfolio-selection-fixture-basis",
+        "caseVersion": 6,
+        "criteriaCount": 1
+      },
+      {
+        "line": 1142,
+        "timestamp": "2026-11-28T19:06:17.4610279Z",
+        "operation": "decision-select-portfolio",
+        "phase": "source-request",
+        "ownerBinding": "exact"
+      },
+      {
+        "line": 1144,
+        "timestamp": "2026-11-28T19:06:38.2113786Z",
+        "operation": "decision-select-portfolio",
+        "http": 200,
+        "status": "ok",
+        "elapsedMs": 20750
+      },
+      {
+        "line": 1146,
+        "timestamp": "2026-11-28T19:06:43.0654034Z",
+        "operation": "decision-controls",
+        "http": 200,
+        "status": "ok"
+      },
+      {
+        "line": 1148,
+        "timestamp": "2026-11-28T19:06:43.0743996Z",
+        "operation": "decision-compare",
+        "phase": "source-request",
+        "ownerBinding": "exact"
+      },
+      {
+        "line": 1150,
+        "timestamp": "2026-11-28T19:07:16.2595948Z",
+        "operation": "decision-compare",
+        "http": 200,
+        "status": "ok",
+        "elapsedMs": 33186
+      },
+      {
+        "line": 1152,
+        "timestamp": "2026-11-28T19:07:16.2627215Z",
+        "operation": "portfolio-selection-registered-readback",
+        "status": "ok",
+        "acquisition": "original-register-canonical-read-then-controls-and-comparison",
+        "selectionVersion": 1,
+        "caseVersion": 6,
+        "originalAlternativePairMatched": true,
+        "originalCriteriaMatched": true,
+        "currentComparisonUnchanged": true
+      },
+      {
+        "line": 1194,
+        "timestamp": "2026-11-28T19:07:31.7969328Z",
+        "operation": "decision-portfolio-results",
+        "phase": "native-request",
+        "sequence": 1,
+        "ownerBinding": "exact"
+      },
+      {
+        "line": 1196,
+        "timestamp": "2026-11-28T19:07:32.0786680Z",
+        "operation": "decision-portfolio-results",
+        "phase": "native-request-failed",
+        "sequence": 1,
+        "elapsedMs": 282,
+        "ownerBinding": "exact"
+      },
+      {
+        "line": 1198,
+        "timestamp": "2026-11-28T19:07:32.0801845Z",
+        "operation": "decision-portfolio-results",
+        "phase": "native-response",
+        "sequence": 1,
+        "http": 200,
+        "elapsedMs": 280,
+        "ownerBinding": "exact",
+        "acquisitionFailure": "response-body-unavailable"
+      },
+      {
+        "line": 1216,
+        "timestamp": "2026-11-28T19:07:43.6144207Z",
+        "operation": "decision-portfolio-results",
+        "phase": "native-request",
+        "sequence": 2,
+        "ownerBinding": "exact"
+      },
+      {
+        "line": 1218,
+        "timestamp": "2026-11-28T19:07:44.1106683Z",
+        "operation": "decision-portfolio-results",
+        "phase": "native-response",
+        "sequence": 2,
+        "http": 200,
+        "status": "ok",
+        "reason": null,
+        "elapsedMs": 495,
+        "ownerBinding": "exact",
+        "valueShape": "array"
+      },
+      {
+        "line": 1236,
+        "timestamp": "2026-11-28T19:07:45.0456427Z",
+        "operation": "decision-portfolio-preview",
+        "phase": "native-request",
+        "sequence": 3,
+        "ownerBinding": "exact"
+      },
+      {
+        "line": 1472,
+        "timestamp": "2026-11-28T19:10:24.4797900Z",
+        "operation": "bi-source-binding-readback",
+        "view": "BI01",
+        "valueBindingCount": 48,
+        "distinctReferenceDigests": 1
+      },
+      {
+        "line": 1474,
+        "timestamp": "2026-11-28T19:10:24.4859763Z",
+        "operation": "bi-original-scalar-dom",
+        "locale": "en-US"
+      },
+      {
+        "line": 1476,
+        "timestamp": "2026-11-28T19:10:24.5129289Z",
+        "operation": "bi-data-readback",
+        "view": "BI01",
+        "http": 200,
+        "rows": 36,
+        "numericValues": 14,
+        "missing": 22
+      },
+      {
+        "line": 1598,
+        "timestamp": "2026-11-28T19:10:29.6563848Z",
+        "operation": "bi-source-body-acquisition",
+        "http": 200,
+        "acquisition": "native-response"
+      },
+      {
+        "line": 1600,
+        "timestamp": "2026-11-28T19:10:29.6580461Z",
+        "operation": "bi-source-original-destinations"
+      },
+      {
+        "line": 1620,
+        "timestamp": "2026-11-28T19:10:30.7988514Z",
+        "operation": "bi-source-body-acquisition",
+        "http": 200,
+        "acquisition": "native-response"
+      },
+      {
+        "line": 1622,
+        "timestamp": "2026-11-28T19:10:30.8005671Z",
+        "operation": "bi-source-original-destinations"
+      },
+      {
+        "line": 1642,
+        "timestamp": "2026-11-28T19:10:31.3803273Z",
+        "operation": "bi-source-identity-regression",
+        "samePublishedReference": true,
+        "exactValueAndDigestQueries": 2,
+        "originalProjectionRetained": true
+      },
+      {
+        "line": 1646,
+        "timestamp": "2026-11-28T19:10:35.4634965Z",
+        "operation": "bi-data-original-acquisition",
+        "phase": "original-request-completed",
+        "view": "BI06",
+        "http": 200,
+        "acquisition": "native-response-cdp",
+        "sameNativeRequest": true,
+        "nativeRequestFinished": true,
+        "observer": "Network"
+      },
+      {
+        "line": 1648,
+        "timestamp": "2026-11-28T19:10:35.4873515Z",
+        "operation": "bi-data-original-acquisition",
+        "view": "BI06",
+        "http": 200,
+        "acquisition": "native-response-cdp"
+      },
+      {
+        "line": 1650,
+        "timestamp": "2026-11-28T19:10:35.4959878Z",
+        "operation": "bi-source-binding-readback",
+        "view": "BI06",
+        "valueBindingCount": 17,
+        "distinctReferenceDigests": 1
+      },
+      {
+        "line": 1652,
+        "timestamp": "2026-11-28T19:10:35.5503626Z",
+        "operation": "bi-original-scalar-dom",
+        "locale": "en-US"
+      },
+      {
+        "line": 1654,
+        "timestamp": "2026-11-28T19:10:35.5540751Z",
+        "operation": "bi-data-readback",
+        "view": "BI06",
+        "http": 200,
+        "rows": 3,
+        "numericValues": 3,
+        "missing": 1
+      },
+      {
+        "line": 1656,
+        "timestamp": "2026-11-28T19:10:35.5549352Z",
+        "operation": "bi06-original-ages"
+      },
+      {
+        "line": 1790,
+        "timestamp": "2026-11-28T19:10:40.3528768Z",
+        "operation": "bi06-original-source-resolution",
+        "http": 200,
+        "acquisition": "native-response",
+        "negativeHttp": 403,
+        "negative": {
+          "status": "denied",
+          "reason": "bi-source-outside-selected-value"
+        }
+      },
+      {
+        "line": 1850,
+        "timestamp": "2026-11-28T19:10:59.8005647Z",
+        "operation": "bi-data-original-acquisition",
+        "phase": "original-request-completed",
+        "view": "BI06",
+        "http": 200,
+        "acquisition": "native-response-cdp",
+        "sameNativeRequest": true,
+        "nativeRequestFinished": true,
+        "observer": "Network"
+      },
+      {
+        "line": 1852,
+        "timestamp": "2026-11-28T19:10:59.8151586Z",
+        "operation": "bi-data-original-acquisition",
+        "view": "BI06",
+        "locale": "pt-BR",
+        "http": 200,
+        "acquisition": "native-response-cdp"
+      },
+      {
+        "line": 1854,
+        "timestamp": "2026-11-28T19:10:59.8214624Z",
+        "operation": "bi-source-binding-readback",
+        "view": "BI06",
+        "valueBindingCount": 17,
+        "distinctReferenceDigests": 1
+      },
+      {
+        "line": 1856,
+        "timestamp": "2026-11-28T19:10:59.8924242Z",
+        "operation": "bi-original-scalar-dom",
+        "locale": "pt-BR"
+      },
+      {
+        "line": 1858,
+        "timestamp": "2026-11-28T19:10:59.8962623Z",
+        "operation": "bi-data-readback",
+        "view": "BI06",
+        "http": 200,
+        "rows": 3,
+        "numericValues": 3,
+        "missing": 1
+      }
+    ],
+    "contexts": [
+      {
+        "line": 1156,
+        "stage": "UI42-list",
+        "http": 200,
+        "status": "ok",
+        "acquisition": "authenticated-original-readback",
+        "ownerBinding": "exact",
+        "resources": [
+          {
+            "family": "decisions",
+            "resource": "case-intent",
+            "state": "partial",
+            "operationCount": 1,
+            "operational": [
+              "decisions.controls.read"
+            ],
+            "unavailable": []
+          },
+          {
+            "family": "decisions",
+            "resource": "assumptions",
+            "state": "partial",
+            "operationCount": 1,
+            "operational": [
+              "decisions.controls.read"
+            ],
+            "unavailable": []
+          },
+          {
+            "family": "portfolio",
+            "resource": "campaign",
+            "state": "partial",
+            "operationCount": 7,
+            "operational": [
+              "portfolio.decision-portfolio-evaluate",
+              "portfolio.decision-portfolio-preview",
+              "portfolio.decision-portfolio-read",
+              "portfolio.decision-portfolio-results"
+            ],
+            "unavailable": [
+              {
+                "operationId": "portfolio.decision-portfolio-reconcile",
+                "reason": "operational-source-unavailable"
+              },
+              {
+                "operationId": "portfolio.decision-prepare-portfolio",
+                "reason": "operational-source-unavailable"
+              },
+              {
+                "operationId": "portfolio.decision-promote-portfolio",
+                "reason": "operational-source-unavailable"
+              }
+            ]
+          },
+          {
+            "family": "portfolio",
+            "resource": "results",
+            "state": "partial",
+            "operationCount": 7,
+            "operational": [
+              "portfolio.decision-portfolio-evaluate",
+              "portfolio.decision-portfolio-preview",
+              "portfolio.decision-portfolio-read",
+              "portfolio.decision-portfolio-results"
+            ],
+            "unavailable": [
+              {
+                "operationId": "portfolio.decision-portfolio-reconcile",
+                "reason": "operational-source-unavailable"
+              },
+              {
+                "operationId": "portfolio.decision-prepare-portfolio",
+                "reason": "operational-source-unavailable"
+              },
+              {
+                "operationId": "portfolio.decision-promote-portfolio",
+                "reason": "operational-source-unavailable"
+              }
+            ]
+          },
+          {
+            "family": "portfolio",
+            "resource": "sensitivity",
+            "state": "ready",
+            "operationCount": 3,
+            "operational": [
+              "portfolio.decision-sensitivity-evaluate",
+              "portfolio.decision-sensitivity-read",
+              "portfolio.decision-sensitivity-units"
+            ],
+            "unavailable": []
+          }
+        ]
+      },
+      {
+        "line": 1200,
+        "stage": "UI42-empty-case",
+        "http": 200,
+        "status": "ok",
+        "acquisition": "authenticated-original-readback",
+        "ownerBinding": "exact",
+        "resources": [
+          {
+            "family": "decisions",
+            "resource": "case-intent",
+            "state": "partial",
+            "operationCount": 1,
+            "operational": [
+              "decisions.controls.read"
+            ],
+            "unavailable": []
+          },
+          {
+            "family": "decisions",
+            "resource": "assumptions",
+            "state": "partial",
+            "operationCount": 1,
+            "operational": [
+              "decisions.controls.read"
+            ],
+            "unavailable": []
+          },
+          {
+            "family": "portfolio",
+            "resource": "campaign",
+            "state": "partial",
+            "operationCount": 7,
+            "operational": [
+              "portfolio.decision-portfolio-evaluate",
+              "portfolio.decision-portfolio-preview",
+              "portfolio.decision-portfolio-read",
+              "portfolio.decision-portfolio-results"
+            ],
+            "unavailable": [
+              {
+                "operationId": "portfolio.decision-portfolio-reconcile",
+                "reason": "operational-source-unavailable"
+              },
+              {
+                "operationId": "portfolio.decision-prepare-portfolio",
+                "reason": "operational-source-unavailable"
+              },
+              {
+                "operationId": "portfolio.decision-promote-portfolio",
+                "reason": "operational-source-unavailable"
+              }
+            ]
+          },
+          {
+            "family": "portfolio",
+            "resource": "results",
+            "state": "partial",
+            "operationCount": 7,
+            "operational": [
+              "portfolio.decision-portfolio-evaluate",
+              "portfolio.decision-portfolio-preview",
+              "portfolio.decision-portfolio-read",
+              "portfolio.decision-portfolio-results"
+            ],
+            "unavailable": [
+              {
+                "operationId": "portfolio.decision-portfolio-reconcile",
+                "reason": "operational-source-unavailable"
+              },
+              {
+                "operationId": "portfolio.decision-prepare-portfolio",
+                "reason": "operational-source-unavailable"
+              },
+              {
+                "operationId": "portfolio.decision-promote-portfolio",
+                "reason": "operational-source-unavailable"
+              }
+            ]
+          },
+          {
+            "family": "portfolio",
+            "resource": "sensitivity",
+            "state": "ready",
+            "operationCount": 3,
+            "operational": [
+              "portfolio.decision-sensitivity-evaluate",
+              "portfolio.decision-sensitivity-read",
+              "portfolio.decision-sensitivity-units"
+            ],
+            "unavailable": []
+          }
+        ]
+      }
+    ],
+    "ownerAdmissionRecords": [
+      {
+        "line": 1154,
+        "prefix": "SF_OWNER_ADMISSION_READS",
+        "data": {
+          "contexts": [
+            {
+              "status": 200,
+              "elapsedMs": 4152.374040999974
+            },
+            {
+              "status": 200,
+              "elapsedMs": 5969.605335999979
+            }
+          ]
+        },
+        "timestamp": "2026-11-28T19:07:22.2334318Z"
+      },
+      {
+        "line": 1402,
+        "prefix": "SF_OWNER_ADMISSION_READS",
+        "data": {
+          "contexts": [
+            {
+              "status": 200,
+              "elapsedMs": 4102.801569999996
+            },
+            {
+              "status": 200,
+              "elapsedMs": 5797.773985000007
+            }
+          ]
+        },
+        "timestamp": "2026-11-28T19:10:14.3610992Z"
+      },
+      {
+        "line": 1470,
+        "prefix": "SF_OWNER_ADMISSION_READS",
+        "data": {
+          "contexts": [
+            {
+              "status": 200,
+              "elapsedMs": 2056.4893879999872
+            },
+            {
+              "status": 200,
+              "elapsedMs": 3724.5390740000003
+            }
+          ]
+        },
+        "timestamp": "2026-11-28T19:10:21.9657981Z"
+      },
+      {
+        "line": 1644,
+        "prefix": "SF_OWNER_ADMISSION_READS",
+        "data": {
+          "contexts": [
+            {
+              "status": 200,
+              "elapsedMs": 2195.2563119999977
+            },
+            {
+              "status": 200,
+              "elapsedMs": 3800.404687999995
+            }
+          ]
+        },
+        "timestamp": "2026-11-28T19:10:34.9814557Z"
+      },
+      {
+        "line": 1792,
+        "prefix": "SF_OWNER_ADMISSION_READS",
+        "data": {
+          "contexts": [
+            {
+              "status": 200,
+              "elapsedMs": 2133.1244089999964
+            },
+            {
+              "status": 200,
+              "elapsedMs": 3755.463824999999
+            }
+          ]
+        },
+        "timestamp": "2026-11-28T19:10:43.9410229Z"
+      },
+      {
+        "line": 1808,
+        "prefix": "SF_OWNER_ADMISSION_READS",
+        "data": {
+          "contexts": [
+            {
+              "status": 200,
+              "elapsedMs": 2322.316665999999
+            },
+            {
+              "status": 200,
+              "elapsedMs": 4040.3498589999945
+            }
+          ]
+        },
+        "timestamp": "2026-11-28T19:10:49.0412795Z"
+      },
+      {
+        "line": 1824,
+        "prefix": "SF_OWNER_ADMISSION_READS",
+        "data": {
+          "contexts": [
+            {
+              "status": 200,
+              "elapsedMs": 2128.0641310000065
+            },
+            {
+              "status": 200,
+              "elapsedMs": 3787.7896579999942
+            }
+          ]
+        },
+        "timestamp": "2026-11-28T19:10:53.2472340Z"
+      },
+      {
+        "line": 1848,
+        "prefix": "SF_OWNER_ADMISSION_READS",
+        "data": {
+          "contexts": [
+            {
+              "status": 200,
+              "elapsedMs": 2219.1022800000064
+            },
+            {
+              "status": 200,
+              "elapsedMs": 3904.2352960000135
+            }
+          ]
+        },
+        "timestamp": "2026-11-28T19:10:59.2462977Z"
+      }
+    ],
+    "discovery": [
+      {
+        "line": 1114,
+        "prefix": "SF_DESIGN_DISCOVERY",
+        "data": {
+          "selector": "native-workspace",
+          "count": 1,
+          "installations": [
+            {
+              "installationId": "836659f8-1f0a-497d-a15e-0d5bd1a98db0",
+              "projectId": "global",
+              "hostId": "c31124b4-25d3-45f1-924a-55f0fa24d376"
+            }
+          ]
+        },
+        "timestamp": "2026-11-28T19:05:04.7458134Z"
+      },
+      {
+        "line": 1400,
+        "prefix": "SF_DESIGN_DISCOVERY",
+        "data": {
+          "selector": "native-workspace",
+          "count": 1,
+          "installations": [
+            {
+              "installationId": "4f4c2db5-8eb1-43a7-ada5-a921331b9fa0",
+              "projectId": "global",
+              "hostId": "274df955-9f71-41ac-8afd-f2d00b75c428"
+            }
+          ]
+        },
+        "timestamp": "2026-11-28T19:10:05.2525962Z"
+      }
+    ],
+    "browserDiagnostics": [
+      {
+        "line": 1238,
+        "prefix": "SF_DESIGN_DIAGNOSTICS",
+        "data": {
+          "kind": "wave-three-failure",
+          "consoleErrors": [],
+          "pageErrors": []
+        },
+        "timestamp": "2026-11-28T19:08:45.0940267Z"
+      },
+      {
+        "line": 1256,
+        "prefix": "SF_DESIGN_DIAGNOSTICS",
+        "data": {
+          "kind": "wave-three-page-closed",
+          "consoleErrors": [],
+          "pageErrors": []
+        },
+        "timestamp": "2026-11-28T19:08:45.5922022Z"
+      },
+      {
+        "line": 1892,
+        "prefix": "SF_DESIGN_DIAGNOSTICS",
+        "data": {
+          "kind": "wave-three-page-closed",
+          "consoleErrors": [],
+          "pageErrors": []
+        },
+        "timestamp": "2026-11-28T19:11:00.5001390Z"
+      },
+      {
+        "line": 1896,
+        "prefix": "SF_DESIGN_DIAGNOSTICS",
+        "data": {
+          "kind": "wave-three-page-closed",
+          "consoleErrors": [],
+          "pageErrors": []
+        },
+        "timestamp": "2026-11-28T19:11:00.6795849Z"
+      }
+    ],
+    "omni": {
+      "strictEnvironmentObserved": true,
+      "nonce": "30b41a8e78f2669ffa32ab763d475355",
+      "standaloneRuntimeFooterCount": 0,
+      "totalSpawns": null,
+      "totalDelegations": null,
+      "note": "No standalone Omni runtime count in this preserved Playwright log; absence does not imply zero."
+    },
+    "instrumentedE13ToE16EventCount": 0,
+    "compositionProgressCount": 0
+  },
+  "captures": {
+    "captureMarkerCount": 46,
+    "bySurface": {
+      "UI42": 6,
+      "UI45": 7,
+      "UI46": 33
+    },
+    "allNamesAndWidthsCorrelateToPriorJpeg": true,
+    "diagnosticJpegCount": 47,
+    "diagnosticJpegFragmentCount": 212,
+    "diagnosticJpegTotalBytes": 3498815,
+    "inventory": [
+      {
+        "name": "UI42-list-dark-desktop-test-data",
+        "captureLine": 1168,
+        "surface": "UI42",
+        "stage": "list",
+        "jpegLines": [
+          1158,
+          1166
+        ],
+        "parts": 5,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 80960,
+        "jpegSha256": "1dee8f5a4270402db469827cce97cd981a1050a8062b7a1f3fda48ed463d1422"
+      },
+      {
+        "name": "UI42-list-light-desktop-test-data",
+        "captureLine": 1180,
+        "surface": "UI42",
+        "stage": "list",
+        "jpegLines": [
+          1170,
+          1178
+        ],
+        "parts": 5,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 86032,
+        "jpegSha256": "899b3e42983663b05f89e8395d72866b89f021f5957a676cdabc374fdb54b666"
+      },
+      {
+        "name": "UI42-list-dark-390-test-data",
+        "captureLine": 1186,
+        "surface": "UI42",
+        "stage": "list",
+        "jpegLines": [
+          1182,
+          1184
+        ],
+        "parts": 2,
+        "dimensions": [
+          390,
+          844
+        ],
+        "jpegBytes": 28652,
+        "jpegSha256": "cc0e5dd0c5bb34caae566338e8083b96a633aa7c88171d291573b955415aefcc"
+      },
+      {
+        "name": "UI42-list-light-320-test-data",
+        "captureLine": 1192,
+        "surface": "UI42",
+        "stage": "list",
+        "jpegLines": [
+          1188,
+          1190
+        ],
+        "parts": 2,
+        "dimensions": [
+          320,
+          800
+        ],
+        "jpegBytes": 28077,
+        "jpegSha256": "9a1b24d5bbb048ec78f39fe3bf8fa4c8876882d83be237ac38ed170c6cff8281"
+      },
+      {
+        "name": "UI42-empty-authorized-case-test-data",
+        "captureLine": 1214,
+        "surface": "UI42",
+        "stage": "configure",
+        "jpegLines": [
+          1202,
+          1212
+        ],
+        "parts": 6,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 99690,
+        "jpegSha256": "830bf78ed56224609ca169a4f7f0b5aef7cf16df1b909796cee51989dac24413"
+      },
+      {
+        "name": "UI42-configure-focused-candidate-test-data",
+        "captureLine": 1234,
+        "surface": "UI42",
+        "stage": "configure",
+        "jpegLines": [
+          1220,
+          1232
+        ],
+        "parts": 7,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 109157,
+        "jpegSha256": "c90177ac0a5c2b462112b9f69f64edc7402adf566ddaf2a3e013102c6194364e"
+      },
+      {
+        "name": "FAILED-native-wave-three-test-data",
+        "captureLine": null,
+        "surface": "failure-diagnostic",
+        "stage": null,
+        "jpegLines": [
+          1242,
+          1254
+        ],
+        "parts": 7,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 110522,
+        "jpegSha256": "b90d4af3f7cfcc91f3423d7ba6f0c427c02672703f4413264b1fad74d55d4d99"
+      },
+      {
+        "name": "UI45-question-catalog-dark-desktop-test-data",
+        "captureLine": 1416,
+        "surface": "UI45",
+        "stage": "catalog",
+        "jpegLines": [
+          1404,
+          1414
+        ],
+        "parts": 6,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 99990,
+        "jpegSha256": "bcea51474915e979c6d94f4a1168f4977e84a31c8d45fc7df93e7b730bfac1d7"
+      },
+      {
+        "name": "UI45-question-catalog-light-desktop-test-data",
+        "captureLine": 1430,
+        "surface": "UI45",
+        "stage": "catalog",
+        "jpegLines": [
+          1418,
+          1428
+        ],
+        "parts": 6,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 105239,
+        "jpegSha256": "adf70c44c149df296688632c7643a46210b229c4674459784e136bbf7e6f440e"
+      },
+      {
+        "name": "UI45-question-catalog-dark-390-test-data",
+        "captureLine": 1436,
+        "surface": "UI45",
+        "stage": "catalog",
+        "jpegLines": [
+          1432,
+          1434
+        ],
+        "parts": 2,
+        "dimensions": [
+          390,
+          844
+        ],
+        "jpegBytes": 34219,
+        "jpegSha256": "5610a4815efac23aa3c659779934e555417110b871a36d7508c8ccf316df98c6"
+      },
+      {
+        "name": "UI45-question-catalog-light-320-test-data",
+        "captureLine": 1442,
+        "surface": "UI45",
+        "stage": "catalog",
+        "jpegLines": [
+          1438,
+          1440
+        ],
+        "parts": 2,
+        "dimensions": [
+          320,
+          800
+        ],
+        "jpegBytes": 28184,
+        "jpegSha256": "c4edcf0f8c874c5e025fa72263fe51ca979e1fe87b0e9f1da375763f26cbd5d4"
+      },
+      {
+        "name": "UI45-authorized-financial-context-test-data",
+        "captureLine": 1454,
+        "surface": "UI45",
+        "stage": "context",
+        "jpegLines": [
+          1444,
+          1452
+        ],
+        "parts": 5,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 88189,
+        "jpegSha256": "1b6d05223badff5b7c0705ea36a59a2f223921647bbd01cff2ae4b9285726877"
+      },
+      {
+        "name": "UI45-financial-source-values-test-data",
+        "captureLine": 1468,
+        "surface": "UI45",
+        "stage": "result",
+        "jpegLines": [
+          1456,
+          1466
+        ],
+        "parts": 6,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 104790,
+        "jpegSha256": "d59b310038a888835a6ef6f8e2204819476bdcbf8b9aee3d464905acae9751f4"
+      },
+      {
+        "name": "UI46-financial-selected-context-test-data",
+        "captureLine": 1490,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1478,
+          1488
+        ],
+        "parts": 6,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 105207,
+        "jpegSha256": "d8bd1be474fc0222901d65886edb5efa204bb959eb6c24a32918c32c9946c358"
+      },
+      {
+        "name": "UI46-financial-original-values-dark-desktop-test-data",
+        "captureLine": 1506,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1492,
+          1504
+        ],
+        "parts": 7,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 108672,
+        "jpegSha256": "b3084926b8f92438dec2b127a77dd0240f00763538e953652697adbb1f4fafea"
+      },
+      {
+        "name": "UI46-financial-original-values-light-desktop-test-data",
+        "captureLine": 1522,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1508,
+          1520
+        ],
+        "parts": 7,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 114107,
+        "jpegSha256": "f5959458ee4a78419af3d1cee8625b9840b2c7fdb700f2fe5b057ffeea937f73"
+      },
+      {
+        "name": "UI46-financial-original-values-dark-390-test-data",
+        "captureLine": 1530,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1524,
+          1528
+        ],
+        "parts": 3,
+        "dimensions": [
+          390,
+          844
+        ],
+        "jpegBytes": 37165,
+        "jpegSha256": "f76798a99a78fa0a7f29722a5cb1b90ab60535135a23eed471b7bea1fa81def9"
+      },
+      {
+        "name": "UI46-financial-original-values-dark-390-scrolled-values-test-data",
+        "captureLine": 1536,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1532,
+          1534
+        ],
+        "parts": 2,
+        "dimensions": [
+          390,
+          844
+        ],
+        "jpegBytes": 34982,
+        "jpegSha256": "56b23f90001f5ab2c22f1071cdb910de8293b5b5557c01558f07767b9833f326"
+      },
+      {
+        "name": "UI46-financial-original-values-light-320-test-data",
+        "captureLine": 1542,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1538,
+          1540
+        ],
+        "parts": 2,
+        "dimensions": [
+          320,
+          800
+        ],
+        "jpegBytes": 31062,
+        "jpegSha256": "33503aab1fab5f190f3d2ee1c97edeed337ff6517e7fdde0e5711aea3dd24c2d"
+      },
+      {
+        "name": "UI46-financial-original-values-light-320-scrolled-values-test-data",
+        "captureLine": 1548,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1544,
+          1546
+        ],
+        "parts": 2,
+        "dimensions": [
+          320,
+          800
+        ],
+        "jpegBytes": 30371,
+        "jpegSha256": "78639ab4444e0d9c68ab737d096e9e5046307a8edbb2c2bc2a30f5e31bf95bce"
+      },
+      {
+        "name": "UI46-financial-source-table-dark-desktop-test-data",
+        "captureLine": 1566,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1550,
+          1564
+        ],
+        "parts": 8,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 131421,
+        "jpegSha256": "934bfb09f0518a4f82212458672489427f664ba366e11272e2f3f4b7de199966"
+      },
+      {
+        "name": "UI46-financial-source-table-light-desktop-test-data",
+        "captureLine": 1584,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1568,
+          1582
+        ],
+        "parts": 8,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 135297,
+        "jpegSha256": "121f988cd2bda953f78c77f78e5de46f2518585ce90c9a1175a12c90e8e633b5"
+      },
+      {
+        "name": "UI46-financial-source-table-dark-390-test-data",
+        "captureLine": 1590,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1586,
+          1588
+        ],
+        "parts": 2,
+        "dimensions": [
+          390,
+          844
+        ],
+        "jpegBytes": 34469,
+        "jpegSha256": "da96ee663ee1ee0deda697900b699ba00a50f58e7b9c4d6b0ff9a515ef42bee2"
+      },
+      {
+        "name": "UI46-financial-source-table-light-320-test-data",
+        "captureLine": 1596,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1592,
+          1594
+        ],
+        "parts": 2,
+        "dimensions": [
+          320,
+          800
+        ],
+        "jpegBytes": 28337,
+        "jpegSha256": "6e9b345ea5189ea2dc1abc1f798afed6d70c6091cf39ced798f4c9884c499773"
+      },
+      {
+        "name": "UI46-resolved-original-source-1-test-data",
+        "captureLine": 1618,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1602,
+          1616
+        ],
+        "parts": 8,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 137189,
+        "jpegSha256": "8f0c0364c77e0d43a69c080d8f72953978568540f5a95e395dd8f72b8900da79"
+      },
+      {
+        "name": "UI46-resolved-original-source-2-test-data",
+        "captureLine": 1640,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1624,
+          1638
+        ],
+        "parts": 8,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 137189,
+        "jpegSha256": "8f0c0364c77e0d43a69c080d8f72953978568540f5a95e395dd8f72b8900da79"
+      },
+      {
+        "name": "UI46-operations-original-coverage-test-data",
+        "captureLine": 1670,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1658,
+          1668
+        ],
+        "parts": 6,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 101175,
+        "jpegSha256": "56939adcab9b50e310d065e59d6cfef8fe66a661b3b6e1e43ec668d769fbdc5e"
+      },
+      {
+        "name": "UI46-operations-original-values-dark-desktop-test-data",
+        "captureLine": 1684,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1672,
+          1682
+        ],
+        "parts": 6,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 101175,
+        "jpegSha256": "56939adcab9b50e310d065e59d6cfef8fe66a661b3b6e1e43ec668d769fbdc5e"
+      },
+      {
+        "name": "UI46-operations-original-values-light-desktop-test-data",
+        "captureLine": 1698,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1686,
+          1696
+        ],
+        "parts": 6,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 104943,
+        "jpegSha256": "04c273848138e242e1d91e314c4a15f0d691b73f026f5c4a5d472fc1167db908"
+      },
+      {
+        "name": "UI46-operations-original-values-dark-390-test-data",
+        "captureLine": 1704,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1700,
+          1702
+        ],
+        "parts": 2,
+        "dimensions": [
+          390,
+          844
+        ],
+        "jpegBytes": 34688,
+        "jpegSha256": "324d2589864b96e2df5183c5fefeadd6160703fd21ebb891384a11b4d984aac6"
+      },
+      {
+        "name": "UI46-operations-original-values-dark-390-scrolled-values-test-data",
+        "captureLine": 1710,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1706,
+          1708
+        ],
+        "parts": 2,
+        "dimensions": [
+          390,
+          844
+        ],
+        "jpegBytes": 33124,
+        "jpegSha256": "86501ac645124a29a455df5521dce12c135588ec8a787ea7aa0cd518cca01c59"
+      },
+      {
+        "name": "UI46-operations-original-values-light-320-test-data",
+        "captureLine": 1716,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1712,
+          1714
+        ],
+        "parts": 2,
+        "dimensions": [
+          320,
+          800
+        ],
+        "jpegBytes": 31516,
+        "jpegSha256": "e993c2bfdfd019363ca796b051f82c37ceef3e084e2a8f88e4ce5db6ca07d487"
+      },
+      {
+        "name": "UI46-operations-original-values-light-320-scrolled-values-test-data",
+        "captureLine": 1722,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1718,
+          1720
+        ],
+        "parts": 2,
+        "dimensions": [
+          320,
+          800
+        ],
+        "jpegBytes": 29962,
+        "jpegSha256": "93d92edea7256235a7c7bf17ea91fa957c200e1bc122cd6e0d180325da5a6bd1"
+      },
+      {
+        "name": "UI46-operations-original-table-dark-desktop-test-data",
+        "captureLine": 1738,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1724,
+          1736
+        ],
+        "parts": 7,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 118002,
+        "jpegSha256": "d06b351a21fc927b1aa8fcfab2ec8226f76d2b248294326ad873da13ef42c47e"
+      },
+      {
+        "name": "UI46-operations-original-table-light-desktop-test-data",
+        "captureLine": 1754,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1740,
+          1752
+        ],
+        "parts": 7,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 122697,
+        "jpegSha256": "2655c960bf68e80d883d65ecabb8b45926882d58f154772127e88596a1ba6dca"
+      },
+      {
+        "name": "UI46-operations-original-table-dark-390-test-data",
+        "captureLine": 1760,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1756,
+          1758
+        ],
+        "parts": 2,
+        "dimensions": [
+          390,
+          844
+        ],
+        "jpegBytes": 32910,
+        "jpegSha256": "ffc6a70628384f15132b392a1e4f72200ae8250ccc86f113cdb8518f1e064c93"
+      },
+      {
+        "name": "UI46-operations-original-table-light-320-test-data",
+        "captureLine": 1766,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1762,
+          1764
+        ],
+        "parts": 2,
+        "dimensions": [
+          320,
+          800
+        ],
+        "jpegBytes": 28965,
+        "jpegSha256": "5e8720e78a532e65b03df21fa48a199ff3e624f71917483fd847b84f46fc2174"
+      },
+      {
+        "name": "UI46-operations-dark-320-test-data",
+        "captureLine": 1772,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1768,
+          1770
+        ],
+        "parts": 2,
+        "dimensions": [
+          320,
+          800
+        ],
+        "jpegBytes": 28486,
+        "jpegSha256": "eb656677d3e859cedf0b1c1aa51b0418c6b3879eda305e7b674258640bba706c"
+      },
+      {
+        "name": "UI46-operations-resolved-original-source-test-data",
+        "captureLine": 1788,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1774,
+          1786
+        ],
+        "parts": 7,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 123258,
+        "jpegSha256": "f417980807795c2b816de9dac91b3aff30eb4d558664c931dccb3b6f67dca5eb"
+      },
+      {
+        "name": "UI46-source-empty-sensitivity-catalog-test-data",
+        "captureLine": 1806,
+        "surface": "UI46",
+        "stage": "context",
+        "jpegLines": [
+          1794,
+          1804
+        ],
+        "parts": 6,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 91422,
+        "jpegSha256": "98f50561c91226b509c61a3e654c7b2fb45cfcc1f5e5a276c867d60fc54c5d6e"
+      },
+      {
+        "name": "UI45-pt-BR-dark-desktop-catalog-test-data",
+        "captureLine": 1822,
+        "surface": "UI45",
+        "stage": "catalog",
+        "jpegLines": [
+          1810,
+          1820
+        ],
+        "parts": 6,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 101508,
+        "jpegSha256": "4802f475e39910944c6636e9b7f3cdb6c85b5d08fabea50fc4ccaee4a2409fc0"
+      },
+      {
+        "name": "UI46-pt-BR-dark-desktop-values-test-data",
+        "captureLine": 1840,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1826,
+          1838
+        ],
+        "parts": 7,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 120743,
+        "jpegSha256": "57068ce699a3f2c1620e3e81336dc2826299e2680a270392cb082bfd38301412"
+      },
+      {
+        "name": "UI46-pt-BR-dark-320-values-test-data",
+        "captureLine": 1846,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1842,
+          1844
+        ],
+        "parts": 2,
+        "dimensions": [
+          320,
+          800
+        ],
+        "jpegBytes": 28878,
+        "jpegSha256": "e946397c4d29a5653c17ad3fcf3d3c81e7449d920e69ddd2baa2c588cfc6b952"
+      },
+      {
+        "name": "UI46-pt-BR-dark-desktop-operations-test-data",
+        "captureLine": 1872,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1860,
+          1870
+        ],
+        "parts": 6,
+        "dimensions": [
+          1440,
+          1100
+        ],
+        "jpegBytes": 107611,
+        "jpegSha256": "f1d3186e01b29c9a383295a27f0763b3b85f45f22563b1e20749b0c86fef6f44"
+      },
+      {
+        "name": "UI46-pt-BR-dark-320-operations-test-data",
+        "captureLine": 1878,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1874,
+          1876
+        ],
+        "parts": 2,
+        "dimensions": [
+          320,
+          800
+        ],
+        "jpegBytes": 29339,
+        "jpegSha256": "6b5bfabf06ea4b3806d07c9c58633a4181526e201b3e2347b9420d3c6ee39d0e"
+      },
+      {
+        "name": "UI46-pt-BR-dark-320-operations-scrolled-values-test-data",
+        "captureLine": 1884,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1880,
+          1882
+        ],
+        "parts": 2,
+        "dimensions": [
+          320,
+          800
+        ],
+        "jpegBytes": 29615,
+        "jpegSha256": "2e772ed696cfae726930df04e35cf737f98227afb2ad71dd331c9154ea2a364d"
+      },
+      {
+        "name": "UI46-pt-BR-dark-320-operations-scrolled-units-test-data",
+        "captureLine": 1890,
+        "surface": "UI46",
+        "stage": "result",
+        "jpegLines": [
+          1886,
+          1888
+        ],
+        "parts": 2,
+        "dimensions": [
+          320,
+          800
+        ],
+        "jpegBytes": 29629,
+        "jpegSha256": "07741945c2ad33762335c1a7cf4064138227dc83f49e4d6b65b6b9279a797033"
+      }
+    ],
+    "pngAttachmentReferences": [
+      {
+        "line": 1271,
+        "ordinal": 1,
+        "name": "UI42-list-dark-desktop-test-data",
+        "mime": "image/png",
+        "path": "e2e/test-results/sucafina-design-wave-five--fbb78-ded-results-and-sensitivity-chromium/attachments/UI42-list-dark-desktop-test-data-51120dc177a65b070c5140b68a940000db83ac2c.png",
+        "bytesAcquired": false
+      },
+      {
+        "line": 1275,
+        "ordinal": 2,
+        "name": "UI42-list-light-desktop-test-data",
+        "mime": "image/png",
+        "path": "e2e/test-results/sucafina-design-wave-five--fbb78-ded-results-and-sensitivity-chromium/attachments/UI42-list-light-desktop-test-data-32b8df69ad2b2ebb65965be886573f135e5696d0.png",
+        "bytesAcquired": false
+      },
+      {
+        "line": 1279,
+        "ordinal": 3,
+        "name": "UI42-list-dark-390-test-data",
+        "mime": "image/png",
+        "path": "e2e/test-results/sucafina-design-wave-five--fbb78-ded-results-and-sensitivity-chromium/attachments/UI42-list-dark-390-test-data-986333fd78239d48e49613cdccf4b112911e3657.png",
+        "bytesAcquired": false
+      },
+      {
+        "line": 1283,
+        "ordinal": 4,
+        "name": "UI42-list-light-320-test-data",
+        "mime": "image/png",
+        "path": "e2e/test-results/sucafina-design-wave-five--fbb78-ded-results-and-sensitivity-chromium/attachments/UI42-list-light-320-test-data-b5238feed8b9849ed120175840ec17ff344dc1a7.png",
+        "bytesAcquired": false
+      },
+      {
+        "line": 1287,
+        "ordinal": 5,
+        "name": "UI42-empty-authorized-case-test-data",
+        "mime": "image/png",
+        "path": "e2e/test-results/sucafina-design-wave-five--fbb78-ded-results-and-sensitivity-chromium/attachments/UI42-empty-authorized-case-test-data-84af5c446bd6658287ff2734d3452f8b2c383ed8.png",
+        "bytesAcquired": false
+      },
+      {
+        "line": 1291,
+        "ordinal": 6,
+        "name": "UI42-configure-focused-candidate-test-data",
+        "mime": "image/png",
+        "path": "e2e/test-results/sucafina-design-wave-five--fbb78-ded-results-and-sensitivity-chromium/attachments/UI42-configure-focused-candidate-test-data-1c9f4d355a4677cb07df0260b3c049bf303a79d7.png",
+        "bytesAcquired": false
+      },
+      {
+        "line": 1295,
+        "ordinal": 7,
+        "name": "screenshot",
+        "mime": "image/png",
+        "path": "e2e/test-results/sucafina-design-wave-five--fbb78-ded-results-and-sensitivity-chromium/test-failed-1.png",
+        "bytesAcquired": false
+      },
+      {
+        "line": 1299,
+        "ordinal": 8,
+        "name": "FAILED-native-wave-three-test-data",
+        "mime": "image/png",
+        "path": "e2e/test-results/sucafina-design-wave-five--fbb78-ded-results-and-sensitivity-chromium/attachments/FAILED-native-wave-three-test-data-f57e87cdcdc1dabce37faf5f9bf3df8f45877743.png",
+        "bytesAcquired": false
+      }
+    ],
+    "pngBytesFetched": 0,
+    "artifactImageReview": false,
+    "limit": "JPEG diagnostic bytes in logs are distinct from PNG attachment bytes. Logged PNG names/MIME and artifact-upload success are metadata, not acquired/verified PNGs or visual acceptance."
+  },
+  "artifact": {
+    "id": 15276804100,
+    "name": "playwright-ubuntu-24.04-1",
+    "bytes": 45817200,
+    "sha256": "sha256:1048f8803b9fdef98b040f85f13929f7d30057ea9f78f7ed2e76f62601bd0220",
+    "expiresAt": "2026-12-05T19:11:01Z",
+    "uploadedFileCountReported": 147,
+    "logUploadLines": [
+      1927,
+      1937,
+      1939,
+      1941,
+      1942
+    ],
+    "acquired": false,
+    "zipGets": 0
+  },
+  "cleanup": {
+    "jobSuccess": true,
+    "expectedBranch": "ci-run-sf613c24a",
+    "logDeleteCommandPresent": true,
+    "exactRefAbsentAtRootMetadataCut": true,
+    "note": "The cleanup shell permits || true; exact absence is corroborated by the preserved terminal metadata, not inferred only from shell exit."
+  },
+  "findings": {
+    "integrityDivergences": [],
+    "receptionFindings": [],
+    "runtimeNegative": [
+      "The first installed preview did not produce the required response within its original 60-second waiter; the first journey failed before repeat/evaluate/UI43/UI44.",
+      "An earlier results sequence 1 logged request failure/body-unavailable despite HTTP200; it is a different operation and does not establish the preview cause."
+    ],
+    "positiveLimited": [
+      "The complete second BI journey passed with exact original BI06 acquisitions and expected source refusal."
+    ],
+    "noCausalAttribution": [
+      "No deadlock, exclusive CPU cost, specific internal stage or C24 branch hit/miss is inferred.",
+      "The BI PASS does not prove the cause of previous ERR_ABORTED runs was fixed."
+    ]
+  },
+  "checks": {
+    "count": 67,
+    "passed": 67,
+    "failed": 0,
+    "items": [
+      {
+        "id": "metadata-source-snapshot",
+        "pass": true
+      },
+      {
+        "id": "metadata-run-attempt-head",
+        "pass": true
+      },
+      {
+        "id": "metadata-jobs-terminal",
+        "pass": true
+      },
+      {
+        "id": "metadata-closure-identity",
+        "pass": true
+      },
+      {
+        "id": "originals-one-each-closed",
+        "pass": true
+      },
+      {
+        "id": "closure-after-terminal",
+        "pass": true
+      },
+      {
+        "id": "input-auth-mainManifest",
+        "pass": true
+      },
+      {
+        "id": "input-auth-cleanupManifest",
+        "pass": true
+      },
+      {
+        "id": "input-auth-terminal",
+        "pass": true
+      },
+      {
+        "id": "input-auth-closure",
+        "pass": true
+      },
+      {
+        "id": "input-auth-cleanup",
+        "pass": true
+      },
+      {
+        "id": "seventeen-real-parts",
+        "pass": true
+      },
+      {
+        "id": "part-1",
+        "pass": true
+      },
+      {
+        "id": "part-2",
+        "pass": true
+      },
+      {
+        "id": "part-3",
+        "pass": true
+      },
+      {
+        "id": "part-4",
+        "pass": true
+      },
+      {
+        "id": "part-5",
+        "pass": true
+      },
+      {
+        "id": "part-6",
+        "pass": true
+      },
+      {
+        "id": "part-7",
+        "pass": true
+      },
+      {
+        "id": "part-8",
+        "pass": true
+      },
+      {
+        "id": "part-9",
+        "pass": true
+      },
+      {
+        "id": "part-10",
+        "pass": true
+      },
+      {
+        "id": "part-11",
+        "pass": true
+      },
+      {
+        "id": "part-12",
+        "pass": true
+      },
+      {
+        "id": "part-13",
+        "pass": true
+      },
+      {
+        "id": "part-14",
+        "pass": true
+      },
+      {
+        "id": "part-15",
+        "pass": true
+      },
+      {
+        "id": "part-16",
+        "pass": true
+      },
+      {
+        "id": "part-17",
+        "pass": true
+      },
+      {
+        "id": "whole-exact",
+        "pass": true
+      },
+      {
+        "id": "whole-not-created-not-fetched",
+        "pass": true
+      },
+      {
+        "id": "boms",
+        "pass": true
+      },
+      {
+        "id": "cleanup-whole-exact",
+        "pass": true
+      },
+      {
+        "id": "cleanup-branch-and-absence",
+        "pass": true
+      },
+      {
+        "id": "artifact-metadata-only",
+        "pass": true
+      },
+      {
+        "id": "artifact-digest-log-metadata",
+        "pass": true
+      },
+      {
+        "id": "command-single-playwright",
+        "pass": true
+      },
+      {
+        "id": "command-effective-selection",
+        "pass": true
+      },
+      {
+        "id": "two-journeys-one-worker",
+        "pass": true
+      },
+      {
+        "id": "runtime-footers-negative",
+        "pass": true
+      },
+      {
+        "id": "first-journey-failure-site",
+        "pass": true
+      },
+      {
+        "id": "preview-only-entry",
+        "pass": true
+      },
+      {
+        "id": "no-preview-evaluate-or-sensitivity-response",
+        "pass": true
+      },
+      {
+        "id": "ui42-six-captures",
+        "pass": true
+      },
+      {
+        "id": "ui43-ui44-not-reached",
+        "pass": true
+      },
+      {
+        "id": "preview-failure-view",
+        "pass": true
+      },
+      {
+        "id": "context-owner-reads",
+        "pass": true
+      },
+      {
+        "id": "eight-owner-read-records",
+        "pass": true
+      },
+      {
+        "id": "two-distinct-installations",
+        "pass": true
+      },
+      {
+        "id": "bi-completed-same-original",
+        "pass": true
+      },
+      {
+        "id": "bi-acquired-body-markers",
+        "pass": true
+      },
+      {
+        "id": "bi06-no-failed-marker",
+        "pass": true
+      },
+      {
+        "id": "bi01-readback",
+        "pass": true
+      },
+      {
+        "id": "bi06-two-readbacks",
+        "pass": true
+      },
+      {
+        "id": "financial-source-exact-values",
+        "pass": true
+      },
+      {
+        "id": "operational-source-negative",
+        "pass": true
+      },
+      {
+        "id": "bi-scope-complete",
+        "pass": true
+      },
+      {
+        "id": "bi-catalog-empty-sensitivity",
+        "pass": true
+      },
+      {
+        "id": "diagnostic-errors-empty",
+        "pass": true
+      },
+      {
+        "id": "earlier-results-acquisition-preserved",
+        "pass": true
+      },
+      {
+        "id": "all-json-markers-parsed",
+        "pass": true
+      },
+      {
+        "id": "captures-count-surface",
+        "pass": true
+      },
+      {
+        "id": "jpeg-recomposition-complete",
+        "pass": true
+      },
+      {
+        "id": "capture-jpeg-join",
+        "pass": true
+      },
+      {
+        "id": "extra-failure-jpeg-only",
+        "pass": true
+      },
+      {
+        "id": "png-metadata-not-bytes",
+        "pass": true
+      },
+      {
+        "id": "no-diagnostic-overlay-markers",
+        "pass": true
+      }
+    ],
+    "reproducibility": "Detailed check values are represented in the associated sections and original main line locators. Each of the 17 part checks covered Git SHA1, UTF8 bytes, SHA256, LF, finalLF, UTF16/byte span and consecutive offsets."
+  },
+  "authority": {
+    "newCode": false,
+    "newTests": false,
+    "newRun": false,
+    "newRef": false,
+    "newTree": false,
+    "newCommit": false,
+    "correctionAuthorizedByReceipt": false,
+    "goLive": false,
+    "finalTechnicalCarrierQualification": false
+  }
+}

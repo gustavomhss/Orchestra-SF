@@ -1,0 +1,39 @@
+﻿2026-11-28T17:23:35.3457011Z Current runner version: '2.338.2'
+2026-11-28T17:23:35.3482494Z ##[group]Runner Image Provisioner
+2026-11-28T17:23:35.3483470Z Hosted Compute Agent
+2026-11-28T17:23:35.3484118Z Version: 20261111.635
+2026-11-28T17:23:35.3484898Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-11-28T17:23:35.3485751Z Build Date: 2026-11-11T01:49:01Z
+2026-11-28T17:23:35.3486492Z Worker ID: {63fce5fc-4c68-4ae8-906b-dfe92b028daa}
+2026-11-28T17:23:35.3487680Z Region: westcentralus
+2026-11-28T17:23:35.3488319Z Cloud: Azure
+2026-11-28T17:23:35.3488885Z ##[endgroup]
+2026-11-28T17:23:35.3490375Z ##[group]Operating System
+2026-11-28T17:23:35.3491092Z Ubuntu
+2026-11-28T17:23:35.3491713Z 24.04.5
+2026-11-28T17:23:35.3492304Z LTS
+2026-11-28T17:23:35.3492905Z ##[endgroup]
+2026-11-28T17:23:35.3493602Z ##[group]Runner Image
+2026-11-28T17:23:35.3494257Z Image: ubuntu-24.04
+2026-11-28T17:23:35.3494897Z Version: 20261122.23.1
+2026-11-28T17:23:35.3496247Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261122.23/images/ubuntu/Ubuntu2404-Readme.md
+2026-11-28T17:23:35.3498222Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261122.23
+2026-11-28T17:23:35.3499251Z ##[endgroup]
+2026-11-28T17:23:35.3500441Z ##[group]GITHUB_TOKEN Permissions
+2026-11-28T17:23:35.3502472Z Contents: write
+2026-11-28T17:23:35.3503565Z Metadata: read
+2026-11-28T17:23:35.3504236Z ##[endgroup]
+2026-11-28T17:23:35.3506749Z Secret source: Actions
+2026-11-28T17:23:35.3508046Z Cache mode: write
+2026-11-28T17:23:35.3508964Z Prepare workflow directory
+2026-11-28T17:23:35.3858531Z Prepare all required actions
+2026-11-28T17:23:35.3960824Z Complete job name: cleanup
+2026-11-28T17:23:35.5229354Z ##[group]Run gh api --method DELETE "repos/$REPO/git/refs/heads/$BRANCH" || true
+2026-11-28T17:23:35.5230668Z [36;1mgh api --method DELETE "repos/$REPO/git/refs/heads/$BRANCH" || true[0m
+2026-11-28T17:23:35.5893343Z shell: /usr/bin/bash -e {0}
+2026-11-28T17:23:35.5894901Z env:
+2026-11-28T17:23:35.5899233Z   GH_TOKEN: ***
+2026-11-28T17:23:35.5899949Z   REPO: gustavomhss/Orchestra-SF
+2026-11-28T17:23:35.5900703Z   BRANCH: ci-run-sf613c23
+2026-11-28T17:23:35.5901410Z ##[endgroup]
+2026-11-28T17:23:38.8332911Z Cleaning up orphan processes

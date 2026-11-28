@@ -1,0 +1,155 @@
+{
+  "schema": "sf613-clean-comparison-invocation-control-draft-v1",
+  "status": "DRAFT_STATIC_ONLY_NO_PRODUCT_CHANGE_NO_RUNTIME_ACCEPTANCE",
+  "purpose": "Adapt the existing native single-criterion case to the HTTP Portfolio logical invocation crossing, without an extra comparison or new deadline.",
+  "repository": "gustavomhss/Orchestra-SF",
+  "base": {
+    "commit": "ad3a4a7527baf1e092e87b5478626b2f0a3be57c",
+    "tree": "11bf210f469be26630c39db586bcfcce87e0de1b",
+    "diagnosticOverlay": false
+  },
+  "candidate": {
+    "commit": null,
+    "tree": null,
+    "run": null
+  },
+  "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/criterion-comparison-preferences-read.test.ts",
+  "preimage": {
+    "bytes": 44338,
+    "sha256": "8abbc98505500c8f2f4e1400da27af1183b48ce4c811082bc5d8200c708ef3f5",
+    "gitBlob": "b8f59389f0de1be542e36f375f1674c3bc75bd75",
+    "lineFeeds": 766
+  },
+  "postimage": {
+    "bytes": 45786,
+    "sha256": "97b4a03da56bef8229b291f8311de73ca5ff9cd744bc4ee6a6e1879c42c73960",
+    "gitBlob": "1f4aeea29d8b730698c64f538b6015f5ef4b874b",
+    "lf": 785
+  },
+  "patch": {
+    "bytes": 3718,
+    "sha256": "c498ce680ae44646f24c708c2f64de9dad6e8d1c82d1664fe2e61b9d2539b088",
+    "gitBlob": "f685f1803f2bb5c3d43e50bf24c0e2b017c9d363",
+    "lf": 53,
+    "hunks": 1,
+    "addedLines": 30,
+    "removedLines": 11
+  },
+  "operations": [
+    {
+      "id": "scope-existing-native-positive-case",
+      "before": "    const { native, portfolio, measurement, prepare, bindNative, readNative, begin, outside, owned } =\n      await nativeComparisonObservationFixture(deadline)\n    const single = await deadline.phase(\"single-criterion-data\", () => prepare(native.caseRef, [...native.references], [\"cost\"]))\n    begin()\n    const bound = ok(await deadline.phase(\"native-bind\", () => bindNative(single)))\n    expect(bound.resultRef).toBe(single.stored.resultRef)\n    owned(3)\n    // A real durable bind cannot commit inside a readonly owner. Its subsequent\n    // two readbacks still run, each with a fresh, closed criterion-batch scope.\n    begin()\n    expect(await deadline.phase(\"native-read\", () => readNative(single))).toEqual({ status: \"ok\", value: bound })\n    owned(2)\n    outcomes.push(\"native-single-criterion-post-proof-and-durable-bind\")",
+      "after": "    const { native, portfolio, measurement, admitComparison, readNative, begin, outside, owned } =\n      await nativeComparisonObservationFixture(deadline)\n    const pair: ScenarioCompareRequest = { scenarioRefs: [...native.references], criteria: [\"cost\"] }\n    const admitted = await admitComparison(pair)\n    // Exercise the outer Portfolio scope with one validated call and this same portfolio.\n    // The original preparation comparison runs once inside this invocation.\n    const single = ok(await native.business.withCase(admitted, native.caseRef, {}, () =>\n      portfolio.withComparisonObservation(admitted, async () => {\n        const prepared = await deadline.phase(\"single-criterion-data\", async () => {\n          const comparison = ok(await portfolio.planner.compareScenarios(pair, admitted))\n          const stored = ok(await native.business.results.write({ kind: \"comparison\", result: comparison, caseRef: native.caseRef,\n            requestDigest: digestSfValue(pair), sourceRefs: native.sources, idempotencyKey: randomUUID() }, admitted))\n          if (stored.kind !== \"comparison\") throw new Error(\"The real comparison was not stored\")\n          const proofs = ok(await portfolio.comparisonBindings.proofs(native.caseRef, pair.criteria, admitted))\n          return { selected: native.caseRef, pair, admitted, stored, proofs }\n        })\n        begin()\n        const bound = ok(await deadline.phase(\"native-bind\", () =>\n          portfolio.comparisonBindings.bind({ caseRef: prepared.selected, resultRef: prepared.stored.resultRef,\n            request: prepared.pair, expectedRules: prepared.proofs }, admitted)))\n        expect(bound.resultRef).toBe(prepared.stored.resultRef)\n        owned(3)\n        // The durable bind writes outside a physical readonly owner; its two\n        // readbacks and this explicit read keep their real post-proof batches.\n        begin()\n        expect(await deadline.phase(\"native-read\", () =>\n          portfolio.comparisonBindings.read({ caseRef: prepared.selected, resultRef: prepared.stored.resultRef }, admitted)))\n          .toEqual({ status: \"ok\", value: bound })\n        owned(2)\n        return { status: \"ok\" as const, value: prepared }\n      })))\n    outcomes.push(\"native-single-criterion-post-proof-and-durable-bind\")",
+      "input": {
+        "bytes": 44338,
+        "sha256": "8abbc98505500c8f2f4e1400da27af1183b48ce4c811082bc5d8200c708ef3f5",
+        "gitBlob": "b8f59389f0de1be542e36f375f1674c3bc75bd75"
+      },
+      "output": {
+        "bytes": 45786,
+        "sha256": "97b4a03da56bef8229b291f8311de73ca5ff9cd744bc4ee6a6e1879c42c73960",
+        "gitBlob": "1f4aeea29d8b730698c64f538b6015f5ef4b874b"
+      }
+    }
+  ],
+  "validation": {
+    "kind": "pure-text-data-only",
+    "checks": {
+      "singleOperation": true,
+      "uniqueForward": true,
+      "uniqueReverse": true,
+      "forwardLiteral": true,
+      "inverseLiteral": true,
+      "patchForwardLiteral": true,
+      "patchInverseLiteral": true,
+      "beforeHashMatches": true,
+      "afterHashMatches": true,
+      "prefixLiteral": true,
+      "suffixLiteral": true,
+      "declarations": true,
+      "expectSites": true,
+      "reports": true,
+      "helperLiteral": true,
+      "negativeTailLiteral": true,
+      "sourceBytesDelta": true,
+      "sourceLfDelta": true,
+      "patchStats": true
+    },
+    "checkCount": 19,
+    "executedRepositoryCode": false
+  },
+  "intendedComposition": {
+    "context": "One ui.admit + ui.validate through the unchanged admitComparison helper for the exact ScenarioCompareRequest.",
+    "ownership": "The returned admitted is used for compare, results.write, proofs, bind and read in the same recomposed portfolio, inside one business.withCase then portfolio.withComparisonObservation.",
+    "preparation": "The existing preparation compare occurs once; its results.write and proofs remain real. No extra warmup comparison is added.",
+    "intendedObservedPositive": "Existing owned(3) after bind and owned(2) after explicit read are unchanged. They assert physical readonly/Planner identity within each batch, not merely a hook count.",
+    "negativeControls": "Method drift and authority revocation remain after the positive outer invocation closes; the entire suffix is literal.",
+    "deliberateTestChange": "The four separately bracketed positive withCase calls in prepare/bindNative/readNative become one umbrella withCase. Raw await tokens increase from73 to78 because preparation is inline and the new outer invocation is awaited; no claim of textual await identity.",
+    "productCalls": "One preparation comparison, one result write, one proofs resolution, one bind and one explicit read are retained in the positive path."
+  },
+  "preserved": {
+    "existingFixtureHelper": true,
+    "oldTwoDeclarations": true,
+    "otherTwoNativeScenarios": true,
+    "testDeclarations": 5,
+    "expectSites": 125,
+    "expectedReportEmissions": 3,
+    "outcomeMap": [
+      15,
+      1,
+      1
+    ],
+    "reportSchema": "sf-c22-comparison-criteria-observation-v2",
+    "productPins": {
+      "criterionComparison": "0b03c45e7288985b99914c186522bf062f9e3595",
+      "portfolioAuthority": "05f6f4fd963dd2746220a44ec8115ea4c0a40e1a",
+      "comparisonScope": "b29b78a9d5d4159d1eec763e773ff34464e34821",
+      "portfolioServices": "ee6a5c7a9476ce1786d3532985571f7097becc35"
+    },
+    "deadlinesMs": {
+      "existingCooperative": [
+        12000,
+        12000
+      ],
+      "existingBun": [
+        15000,
+        15000
+      ],
+      "single": [
+        50000,
+        60000
+      ],
+      "multiple": [
+        50000,
+        60000
+      ],
+      "unsupported": [
+        240000,
+        270000
+      ],
+      "wholeCooperativeNominal": 364000,
+      "wholeBunNominal": 420000,
+      "process": 450000,
+      "parent": 510000
+    },
+    "analyticsWaitersMs": [
+      60000,
+      120000
+    ],
+    "productionProofFenceMs": 30000
+  },
+  "limits": [
+    "This is a proposed test composition only; no product file, diagnostic overlay, snapshot, ref or run was created.",
+    "No promise of completing within the unchanged single-case50s cooperative/60s Bun budget is made.",
+    "The initial comparison is inside the same logical invocation, but real result writes may invalidate state-based proofs; no warm-cache hit or saved work is claimed.",
+    "Five validations and the existing3+2 batch assertions are expected semantics, not a new observed result.",
+    "The retained fixture uses real Source/Finance/Planner composition and its established factory/proof seams; it does not establish installed HTTP/UI qualification or equivalence of all contexts.",
+    "E16 Analytics remains CLOSED_NEGATIVE with two failed journeys. The trace supplies intervals, not exclusive CPU, cache-hit, or physical Finance-admission evidence for all validations.",
+    "No existing guard, freshness check, replay, readback or30s fence is removed; no authorization result is cached.",
+    "Future composition must rederive against the actual clean final source; this draft is tied only to the clean R7 source listed above."
+  ],
+  "readback": {
+    "postimage": true,
+    "patch": true
+  }
+}

@@ -1,0 +1,1154 @@
+﻿2026-11-28T18:26:53.7055010Z Current runner version: '2.338.2'
+2026-11-28T18:26:53.7103658Z ##[group]Runner Image Provisioner
+2026-11-28T18:26:53.7104724Z Hosted Compute Agent
+2026-11-28T18:26:53.7105449Z Version: 20261111.635
+2026-11-28T18:26:53.7106105Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-11-28T18:26:53.7106886Z Build Date: 2026-11-11T01:49:01Z
+2026-11-28T18:26:53.7107608Z Worker ID: {67b2d2c5-175f-4a42-afa9-e077f08fe9b1}
+2026-11-28T18:26:53.7108368Z Region: westus
+2026-11-28T18:26:53.7108977Z Cloud: Azure
+2026-11-28T18:26:53.7109561Z ##[endgroup]
+2026-11-28T18:26:53.7111171Z ##[group]Operating System
+2026-11-28T18:26:53.7111841Z Ubuntu
+2026-11-28T18:26:53.7112410Z 24.04.5
+2026-11-28T18:26:53.7112986Z LTS
+2026-11-28T18:26:53.7113514Z ##[endgroup]
+2026-11-28T18:26:53.7114058Z ##[group]Runner Image
+2026-11-28T18:26:53.7115132Z Image: ubuntu-24.04
+2026-11-28T18:26:53.7115831Z Version: 20261122.23.1
+2026-11-28T18:26:53.7117189Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261122.23/images/ubuntu/Ubuntu2404-Readme.md
+2026-11-28T18:26:53.7118694Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261122.23
+2026-11-28T18:26:53.7119733Z ##[endgroup]
+2026-11-28T18:26:53.7120884Z ##[group]GITHUB_TOKEN Permissions
+2026-11-28T18:26:53.7123089Z Contents: read
+2026-11-28T18:26:53.7123714Z Metadata: read
+2026-11-28T18:26:53.7124677Z ##[endgroup]
+2026-11-28T18:26:53.7126921Z Secret source: Actions
+2026-11-28T18:26:53.7127932Z Cache mode: write
+2026-11-28T18:26:53.7129024Z Prepare workflow directory
+2026-11-28T18:26:53.7600761Z Prepare all required actions
+2026-11-28T18:26:53.7650047Z Getting action download info
+2026-11-28T18:26:54.1241479Z Download action repository 'actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5' (SHA:34e114876b0b11c390a56381ad16ebd13914f8d5)
+2026-11-28T18:26:54.3008531Z Download action repository 'actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+2026-11-28T18:26:54.3911345Z Download action repository 'actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1' (SHA:ece7cb06caefa5fff74198d8649806c4678c61a1)
+2026-11-28T18:26:54.5100624Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-11-28T18:26:54.7318196Z Complete job name: test (ubuntu-24.04)
+2026-11-28T18:26:54.8370174Z ##[group]Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+2026-11-28T18:26:54.8371272Z with:
+2026-11-28T18:26:54.8371730Z   repository: gustavomhss/Orchestra-SF
+2026-11-28T18:26:54.8375768Z   token: ***
+2026-11-28T18:26:54.8376218Z   ssh-strict: true
+2026-11-28T18:26:54.8376656Z   ssh-user: git
+2026-11-28T18:26:54.8377100Z   persist-credentials: true
+2026-11-28T18:26:54.8377585Z   clean: true
+2026-11-28T18:26:54.8378029Z   sparse-checkout-cone-mode: true
+2026-11-28T18:26:54.8378549Z   fetch-depth: 1
+2026-11-28T18:26:54.8378970Z   fetch-tags: false
+2026-11-28T18:26:54.8379404Z   show-progress: true
+2026-11-28T18:26:54.8379874Z   lfs: false
+2026-11-28T18:26:54.8380273Z   submodules: false
+2026-11-28T18:26:54.8380717Z   set-safe-directory: true
+2026-11-28T18:26:54.8381470Z ##[endgroup]
+2026-11-28T18:26:55.1816384Z Syncing repository: gustavomhss/Orchestra-SF
+2026-11-28T18:26:55.1819758Z ##[group]Getting Git version info
+2026-11-28T18:26:55.1821483Z Working directory is '/home/runner/work/Orchestra-SF/Orchestra-SF'
+2026-11-28T18:26:55.1823833Z [command]/usr/bin/git version
+2026-11-28T18:26:55.1927998Z git version 2.56.1
+2026-11-28T18:26:55.1952166Z ##[endgroup]
+2026-11-28T18:26:55.1970653Z Temporarily overriding HOME='/home/runner/work/_temp/3513c7e1-2e86-4dbb-9ef0-cc6070719605' before making global git config changes
+2026-11-28T18:26:55.1973473Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-28T18:26:55.1976930Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Orchestra-SF/Orchestra-SF
+2026-11-28T18:26:55.2040343Z Deleting the contents of '/home/runner/work/Orchestra-SF/Orchestra-SF'
+2026-11-28T18:26:55.2045974Z ##[group]Initializing the repository
+2026-11-28T18:26:55.2053387Z [command]/usr/bin/git init /home/runner/work/Orchestra-SF/Orchestra-SF
+2026-11-28T18:26:55.2208438Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-28T18:26:55.2209928Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-28T18:26:55.2210992Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-28T18:26:55.2211840Z hint: call:
+2026-11-28T18:26:55.2212391Z hint:
+2026-11-28T18:26:55.2212973Z hint: 	git config --global init.defaultBranch <name>
+2026-11-28T18:26:55.2213641Z hint:
+2026-11-28T18:26:55.2214274Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-28T18:26:55.2216295Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-28T18:26:55.2217518Z hint:
+2026-11-28T18:26:55.2218422Z hint: 	git branch -m <name>
+2026-11-28T18:26:55.2219466Z hint:
+2026-11-28T18:26:55.2220774Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-28T18:26:55.2223078Z Initialized empty Git repository in /home/runner/work/Orchestra-SF/Orchestra-SF/.git/
+2026-11-28T18:26:55.2236687Z [command]/usr/bin/git remote add origin https://github.com/gustavomhss/Orchestra-SF
+2026-11-28T18:26:55.2340138Z ##[endgroup]
+2026-11-28T18:26:55.2341107Z ##[group]Disabling automatic garbage collection
+2026-11-28T18:26:55.2345835Z [command]/usr/bin/git config --local gc.auto 0
+2026-11-28T18:26:55.2389987Z ##[endgroup]
+2026-11-28T18:26:55.2391835Z ##[group]Setting up auth
+2026-11-28T18:26:55.2399089Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-28T18:26:55.2443560Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-28T18:26:55.2951743Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-28T18:26:55.2998278Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-28T18:26:55.3238421Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-28T18:26:55.3282209Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-28T18:26:55.3524872Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-28T18:26:55.3574160Z ##[endgroup]
+2026-11-28T18:26:55.3576004Z ##[group]Fetching the repository
+2026-11-28T18:26:55.3589398Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +d31ede7e5f5be540f1d59342462f0abec1a76c15:refs/remotes/origin/ci-run-sf613c24
+2026-11-28T18:27:01.8052317Z From https://github.com/gustavomhss/Orchestra-SF
+2026-11-28T18:27:01.8053803Z  * [new ref]           d31ede7e5f5be540f1d59342462f0abec1a76c15 -> origin/ci-run-sf613c24
+2026-11-28T18:27:01.8059601Z ##[endgroup]
+2026-11-28T18:27:01.8060193Z ##[group]Determining the checkout info
+2026-11-28T18:27:01.8061268Z ##[endgroup]
+2026-11-28T18:27:01.8067169Z [command]/usr/bin/git sparse-checkout disable
+2026-11-28T18:27:01.8145913Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-11-28T18:27:01.8185068Z ##[group]Checking out the ref
+2026-11-28T18:27:01.8197346Z [command]/usr/bin/git checkout --progress --force -B ci-run-sf613c24 refs/remotes/origin/ci-run-sf613c24
+2026-11-28T18:27:02.8440256Z Updating files:  52% (9446/17891)
+2026-11-28T18:27:02.8614134Z Updating files:  53% (9483/17891)
+2026-11-28T18:27:02.8785267Z Updating files:  54% (9662/17891)
+2026-11-28T18:27:02.8917257Z Updating files:  55% (9841/17891)
+2026-11-28T18:27:02.9069390Z Updating files:  56% (10019/17891)
+2026-11-28T18:27:02.9188695Z Updating files:  57% (10198/17891)
+2026-11-28T18:27:02.9858532Z Updating files:  58% (10377/17891)
+2026-11-28T18:27:03.0239725Z Updating files:  59% (10556/17891)
+2026-11-28T18:27:03.0346839Z Updating files:  60% (10735/17891)
+2026-11-28T18:27:03.0555798Z Updating files:  61% (10914/17891)
+2026-11-28T18:27:03.0725079Z Updating files:  62% (11093/17891)
+2026-11-28T18:27:03.0830338Z Updating files:  63% (11272/17891)
+2026-11-28T18:27:03.0957319Z Updating files:  64% (11451/17891)
+2026-11-28T18:27:03.1098906Z Updating files:  65% (11630/17891)
+2026-11-28T18:27:03.1258868Z Updating files:  66% (11809/17891)
+2026-11-28T18:27:03.1395033Z Updating files:  67% (11987/17891)
+2026-11-28T18:27:03.1491184Z Updating files:  68% (12166/17891)
+2026-11-28T18:27:03.1636220Z Updating files:  69% (12345/17891)
+2026-11-28T18:27:03.1769432Z Updating files:  70% (12524/17891)
+2026-11-28T18:27:03.1894837Z Updating files:  71% (12703/17891)
+2026-11-28T18:27:03.2016818Z Updating files:  72% (12882/17891)
+2026-11-28T18:27:03.2134210Z Updating files:  73% (13061/17891)
+2026-11-28T18:27:03.2247979Z Updating files:  74% (13240/17891)
+2026-11-28T18:27:03.2414599Z Updating files:  75% (13419/17891)
+2026-11-28T18:27:03.2533335Z Updating files:  76% (13598/17891)
+2026-11-28T18:27:03.2671161Z Updating files:  77% (13777/17891)
+2026-11-28T18:27:03.2783995Z Updating files:  78% (13955/17891)
+2026-11-28T18:27:03.2900091Z Updating files:  79% (14134/17891)
+2026-11-28T18:27:03.3038770Z Updating files:  80% (14313/17891)
+2026-11-28T18:27:03.3177362Z Updating files:  81% (14492/17891)
+2026-11-28T18:27:03.3297427Z Updating files:  82% (14671/17891)
+2026-11-28T18:27:03.3386507Z Updating files:  83% (14850/17891)
+2026-11-28T18:27:03.3542305Z Updating files:  84% (15029/17891)
+2026-11-28T18:27:03.3642973Z Updating files:  85% (15208/17891)
+2026-11-28T18:27:03.3759863Z Updating files:  86% (15387/17891)
+2026-11-28T18:27:03.3858212Z Updating files:  87% (15566/17891)
+2026-11-28T18:27:03.4002618Z Updating files:  88% (15745/17891)
+2026-11-28T18:27:03.4083169Z Updating files:  89% (15923/17891)
+2026-11-28T18:27:03.4164069Z Updating files:  90% (16102/17891)
+2026-11-28T18:27:03.4242086Z Updating files:  91% (16281/17891)
+2026-11-28T18:27:03.4320948Z Updating files:  92% (16460/17891)
+2026-11-28T18:27:03.4401278Z Updating files:  93% (16639/17891)
+2026-11-28T18:27:03.4484601Z Updating files:  94% (16818/17891)
+2026-11-28T18:27:03.4614857Z Updating files:  95% (16997/17891)
+2026-11-28T18:27:03.4731864Z Updating files:  96% (17176/17891)
+2026-11-28T18:27:03.4869785Z Updating files:  97% (17355/17891)
+2026-11-28T18:27:03.5003154Z Updating files:  98% (17534/17891)
+2026-11-28T18:27:03.5253919Z Updating files:  99% (17713/17891)
+2026-11-28T18:27:03.5254964Z Updating files: 100% (17891/17891)
+2026-11-28T18:27:03.5255679Z Updating files: 100% (17891/17891), done.
+2026-11-28T18:27:03.5453703Z Switched to a new branch 'ci-run-sf613c24'
+2026-11-28T18:27:03.5460632Z branch 'ci-run-sf613c24' set up to track 'origin/ci-run-sf613c24'.
+2026-11-28T18:27:03.5504741Z ##[endgroup]
+2026-11-28T18:27:03.5563584Z [command]/usr/bin/git log -1 --format=%H
+2026-11-28T18:27:03.5609578Z d31ede7e5f5be540f1d59342462f0abec1a76c15
+2026-11-28T18:27:03.5913780Z ##[group]Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+2026-11-28T18:27:03.5914194Z with:
+2026-11-28T18:27:03.5914710Z   node-version: 24.15
+2026-11-28T18:27:03.5914961Z   always-auth: false
+2026-11-28T18:27:03.5915180Z   check-latest: false
+2026-11-28T18:27:03.5917626Z   token: ***
+2026-11-28T18:27:03.5917827Z ##[endgroup]
+2026-11-28T18:27:03.7449337Z Attempting to download 24.15...
+2026-11-28T18:27:03.7616818Z (node:2355) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-28T18:27:03.7618092Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-28T18:27:04.3902371Z Acquiring 24.15.0 - x64 from https://github.com/actions/node-versions/releases/download/24.15.0-24511264946/node-24.15.0-linux-x64.tar.gz
+2026-11-28T18:27:04.8484194Z Extracting ...
+2026-11-28T18:27:04.8622014Z [command]/usr/bin/tar xz --strip 1 --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/1be9f1f1-6e15-4931-8440-79432478b76c -f /home/runner/work/_temp/286f48a9-c475-4347-bac3-c9c49a66eb0e
+2026-11-28T18:27:06.0385477Z Adding to the cache ...
+2026-11-28T18:27:07.6546975Z ##[group]Environment details
+2026-11-28T18:27:07.9022741Z node: v24.15.0
+2026-11-28T18:27:07.9023222Z npm: 11.12.1
+2026-11-28T18:27:07.9023595Z yarn: 1.22.22
+2026-11-28T18:27:07.9024278Z ##[endgroup]
+2026-11-28T18:27:07.9254228Z ##[group]Run node --input-type=module <<'NODE'
+2026-11-28T18:27:07.9254955Z [36;1mnode --input-type=module <<'NODE'[0m
+2026-11-28T18:27:07.9255524Z [36;1mimport { appendFileSync, mkdirSync, readFileSync, realpathSync, statSync, writeFileSync } from 'node:fs'[0m
+2026-11-28T18:27:07.9256082Z [36;1mimport path from 'node:path'[0m
+2026-11-28T18:27:07.9256524Z [36;1mimport { omniControlScope, validateRequest } from './script/test-ci-request.ts'[0m
+2026-11-28T18:27:07.9257086Z [36;1mimport { locateTestPackage } from './script/test-ci-location.ts'[0m
+2026-11-28T18:27:07.9257628Z [36;1mconst request = validateRequest(JSON.parse(readFileSync('.ci-run.json', 'utf8')),[0m
+2026-11-28T18:27:07.9258189Z [36;1m  (file) => (statSync(file, { throwIfNoEntry: false })?.isFile() ?? false) &&[0m
+2026-11-28T18:27:07.9258676Z [36;1m    realpathSync(file).startsWith(realpathSync('.') + path.sep),[0m
+2026-11-28T18:27:07.9259102Z [36;1m  (selector) => locateTestPackage('.', selector))[0m
+2026-11-28T18:27:07.9259535Z [36;1mwriteFileSync('.ci-run.json', JSON.stringify(request))[0m
+2026-11-28T18:27:07.9259941Z [36;1mmkdirSync('test-ci-evidence', { recursive: true })[0m
+2026-11-28T18:27:07.9260414Z [36;1mwriteFileSync('test-ci-evidence/request.json', JSON.stringify({ request,[0m
+2026-11-28T18:27:07.9260990Z [36;1m  platform: process.platform, arch: process.arch, sha: process.env.GITHUB_SHA }))[0m
+2026-11-28T18:27:07.9261483Z [36;1mappendFileSync(process.env.GITHUB_OUTPUT,[0m
+2026-11-28T18:27:07.9262136Z [36;1m  `package=${request.package}\ndirectory=${request.directory}\nrunner=${request.runner}\nomni_control=${omniControlScope(request)}\n`)[0m
+2026-11-28T18:27:07.9262931Z [36;1mconst filesPair = request.package === 'app' && request.directory === 'packages/app-shell' &&[0m
+2026-11-28T18:27:07.9263594Z [36;1m  request.runner === 'playwright' && request.config === 'e2e/playwright.production.config.ts' &&[0m
+2026-11-28T18:27:07.9264227Z [36;1m  request.args.length === 1 && request.args[0] === 'e2e/sucafina/operations.spec.ts'[0m
+2026-11-28T18:27:07.9265030Z [36;1mappendFileSync(process.env.GITHUB_OUTPUT, `sf_files_pair=${filesPair}\n`)[0m
+2026-11-28T18:27:07.9265439Z [36;1mNODE[0m
+2026-11-28T18:27:07.9315419Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-28T18:27:07.9315787Z ##[endgroup]
+2026-11-28T18:27:08.0345942Z (node:2392) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/runner/work/Orchestra-SF/Orchestra-SF/packages/script/src/module-catalog.ts is not specified and it doesn't parse as CommonJS.
+2026-11-28T18:27:08.0348674Z Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+2026-11-28T18:27:08.0350830Z To eliminate this warning, add "type": "module" to /home/runner/work/Orchestra-SF/Orchestra-SF/packages/script/package.json.
+2026-11-28T18:27:08.0352389Z (Use `node --trace-warnings ...` to show where the warning was created)
+2026-11-28T18:27:08.0970386Z Prepare all required actions
+2026-11-28T18:27:08.0970987Z Getting action download info
+2026-11-28T18:27:08.2311101Z Download action repository 'oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6' (SHA:0c5077e51419868618aeaa5fe8019c62421857d6)
+2026-11-28T18:27:08.5236698Z Download action repository 'actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830' (SHA:0057852bfaa89a56745cba8c7296529d2fc39830)
+2026-11-28T18:27:08.6655212Z ##[group]Run ./.github/actions/setup-bun
+2026-11-28T18:27:08.6655726Z with:
+2026-11-28T18:27:08.6655929Z   reuse-node: false
+2026-11-28T18:27:08.6656137Z   save: false
+2026-11-28T18:27:08.6656329Z ##[endgroup]
+2026-11-28T18:27:08.6728506Z ##[start-action display=Validate prepared Node;id=__self.__run]
+2026-11-28T18:27:08.6758016Z ##[group]Run case "$REUSE_NODE" in
+2026-11-28T18:27:08.6758339Z [36;1mcase "$REUSE_NODE" in[0m
+2026-11-28T18:27:08.6758878Z [36;1m  true) node -e 'if (process.versions.node.split(".")[0] !== "24") throw new Error("CACHE_NODE_24_REQUIRED")' ;;[0m
+2026-11-28T18:27:08.6759399Z [36;1m  false) ;;[0m
+2026-11-28T18:27:08.6759712Z [36;1m  *) echo "::error::reuse-node must be true or false"; exit 2 ;;[0m
+2026-11-28T18:27:08.6760063Z [36;1mesac[0m
+2026-11-28T18:27:08.6803169Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-28T18:27:08.6803514Z env:
+2026-11-28T18:27:08.6803704Z   REUSE_NODE: false
+2026-11-28T18:27:08.6803909Z ##[endgroup]
+2026-11-28T18:27:08.6883641Z ##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=15]
+2026-11-28T18:27:08.6886101Z ##[start-action display=Setup Node;id=__self.__actions_setup-node]
+2026-11-28T18:27:08.6951624Z ##[group]Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+2026-11-28T18:27:08.6952065Z with:
+2026-11-28T18:27:08.6952413Z   node-version: 24
+2026-11-28T18:27:08.6952770Z   always-auth: false
+2026-11-28T18:27:08.6953141Z   check-latest: false
+2026-11-28T18:27:08.6957266Z   token: ***
+2026-11-28T18:27:08.6957487Z ##[endgroup]
+2026-11-28T18:27:08.8476894Z Found in cache @ /opt/hostedtoolcache/node/24.22.3/x64
+2026-11-28T18:27:08.8481060Z (node:2404) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-28T18:27:08.8482057Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-28T18:27:08.8483892Z ##[group]Environment details
+2026-11-28T18:27:09.3231534Z node: v24.22.3
+2026-11-28T18:27:09.3232025Z npm: 11.19.1
+2026-11-28T18:27:09.3232493Z yarn: 1.22.22
+2026-11-28T18:27:09.3233157Z ##[endgroup]
+2026-11-28T18:27:09.3337179Z ##[end-action id=__self.__actions_setup-node;outcome=success;conclusion=success;duration_ms=645]
+2026-11-28T18:27:09.3339485Z ##[start-action display=Get baseline download URL;id=__self.bun-url]
+2026-11-28T18:27:09.3357941Z ##[group]Run if [ "$RUNNER_ARCH" = "X64" ]; then
+2026-11-28T18:27:09.3358294Z [36;1mif [ "$RUNNER_ARCH" = "X64" ]; then[0m
+2026-11-28T18:27:09.3358719Z [36;1m  V=$(node -p "require('./package.json').packageManager.split('@')[1]")[0m
+2026-11-28T18:27:09.3359133Z [36;1m  case "$RUNNER_OS" in[0m
+2026-11-28T18:27:09.3359387Z [36;1m    macOS)   OS=darwin ;;[0m
+2026-11-28T18:27:09.3359643Z [36;1m    Linux)   OS=linux ;;[0m
+2026-11-28T18:27:09.3359897Z [36;1m    Windows) OS=windows ;;[0m
+2026-11-28T18:27:09.3360146Z [36;1m  esac[0m
+2026-11-28T18:27:09.3360674Z [36;1m  echo "url=https://github.com/oven-sh/bun/releases/download/bun-v${V}/bun-${OS}-x64-baseline.zip" >> "$GITHUB_OUTPUT"[0m
+2026-11-28T18:27:09.3361346Z [36;1melif [ "$RUNNER_OS-$RUNNER_ARCH" = "Windows-ARM64" ]; then[0m
+2026-11-28T18:27:09.3361822Z [36;1m  V=$(node -p "require('./package.json').packageManager.split('@')[1]")[0m
+2026-11-28T18:27:09.3362509Z [36;1m  echo "url=https://github.com/oven-sh/bun/releases/download/bun-v${V}/bun-windows-aarch64.zip" >> "$GITHUB_OUTPUT"[0m
+2026-11-28T18:27:09.3363062Z [36;1mfi[0m
+2026-11-28T18:27:09.3415699Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-28T18:27:09.3416336Z ##[endgroup]
+2026-11-28T18:27:09.3790963Z ##[end-action id=__self.bun-url;outcome=success;conclusion=success;duration_ms=45]
+2026-11-28T18:27:09.3793545Z ##[start-action display=Setup Bun;id=__self.__oven-sh_setup-bun]
+2026-11-28T18:27:09.3843460Z ##[group]Run oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
+2026-11-28T18:27:09.3843848Z with:
+2026-11-28T18:27:09.3844298Z   bun-download-url: https://github.com/oven-sh/bun/releases/download/bun-v1.3.14/bun-linux-x64-baseline.zip
+2026-11-28T18:27:09.3845387Z   no-cache: false
+2026-11-28T18:27:09.3847814Z   token: ***
+2026-11-28T18:27:09.3848026Z ##[endgroup]
+2026-11-28T18:27:09.5581903Z Obtained version 1.3.14 from package.json
+2026-11-28T18:27:09.5593456Z Downloading a new version of Bun: https://github.com/oven-sh/bun/releases/download/bun-v1.3.14/bun-linux-x64-baseline.zip
+2026-11-28T18:27:09.9557639Z [command]/usr/bin/unzip -o -q /home/runner/work/_temp/f8c0b068-4745-4cff-b92b-6f4423c64a5f.zip
+2026-11-28T18:27:10.6273622Z [command]/home/runner/.bun/bin/bun --revision
+2026-11-28T18:27:10.6353404Z 1.3.14+0d9b296af
+2026-11-28T18:27:10.6475410Z ##[end-action id=__self.__oven-sh_setup-bun;outcome=success;conclusion=success;duration_ms=1268]
+2026-11-28T18:27:10.6478866Z ##[start-action display=Get cache directory;id=__self.cache]
+2026-11-28T18:27:10.6497611Z ##[group]Run echo "dir=$(bun pm cache)" >> "$GITHUB_OUTPUT"
+2026-11-28T18:27:10.6498028Z [36;1mecho "dir=$(bun pm cache)" >> "$GITHUB_OUTPUT"[0m
+2026-11-28T18:27:10.6541602Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-28T18:27:10.6541973Z ##[endgroup]
+2026-11-28T18:27:10.6662118Z ##[end-action id=__self.cache;outcome=success;conclusion=success;duration_ms=18]
+2026-11-28T18:27:10.6665795Z ##[start-action display=Fingerprint installed dependency inputs;id=__self.fingerprint]
+2026-11-28T18:27:10.6695194Z ##[group]Run ORCHESTRA_CACHE_NODE_ABI="$(node -p 'process.versions.modules')" bun script/ci-cache-inputs.ts >> "$GITHUB_OUTPUT"
+2026-11-28T18:27:10.6696874Z [36;1mORCHESTRA_CACHE_NODE_ABI="$(node -p 'process.versions.modules')" bun script/ci-cache-inputs.ts >> "$GITHUB_OUTPUT"[0m
+2026-11-28T18:27:10.6745554Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-28T18:27:10.6746011Z ##[endgroup]
+2026-11-28T18:27:10.7554214Z ##[end-action id=__self.fingerprint;outcome=success;conclusion=success;duration_ms=88]
+2026-11-28T18:27:10.7557794Z ##[start-action display=Compute dependency cache keys;id=__self.keys]
+2026-11-28T18:27:10.8204286Z ##[group]Run echo "bun=Linux-X64-bun-v3-0dd96d80905a8063eb8e0620cf65bee3ebe8dbc83f252b9a2fad742f6856ea84" >> "$GITHUB_OUTPUT"
+2026-11-28T18:27:10.8205903Z [36;1mecho "bun=Linux-X64-bun-v3-0dd96d80905a8063eb8e0620cf65bee3ebe8dbc83f252b9a2fad742f6856ea84" >> "$GITHUB_OUTPUT"[0m
+2026-11-28T18:27:10.8206994Z [36;1mecho "modules=Linux-X64-modules-v5-aead27baa969c86956dee1a192cc57788dd4617d15e01cbd3a576ba8eba8122c" >> "$GITHUB_OUTPUT"[0m
+2026-11-28T18:27:10.8252040Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-28T18:27:10.8252513Z ##[endgroup]
+2026-11-28T18:27:10.8332961Z ##[end-action id=__self.keys;outcome=success;conclusion=success;duration_ms=77]
+2026-11-28T18:27:10.8336149Z ##[start-action display=Restore node_modules;id=__self.modules-cache]
+2026-11-28T18:27:10.8375183Z ##[group]Run actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830
+2026-11-28T18:27:10.8375568Z with:
+2026-11-28T18:27:10.8379790Z   path: apps/cli/node_modules
+apps/desktop/node_modules
+apps/storybook/node_modules
+apps/web/node_modules
+modules/app-dock/node_modules
+modules/atlas/boundary/node_modules
+modules/capability-assets/node_modules
+modules/continuity/node_modules
+modules/engine-adapters/claude-code/node_modules
+modules/janitor/node_modules
+modules/maestro/arsenal/node_modules
+modules/maestro/coordination/node_modules
+modules/rag-studio/node_modules
+modules/relay/node_modules
+modules/sucafina/node_modules
+native/omni/bindings/node/node_modules
+native/omni/campaign/node_modules
+node_modules
+packages/app-shell/node_modules
+packages/client/node_modules
+packages/codemode/node_modules
+packages/core/node_modules
+packages/effect-drizzle-sqlite/node_modules
+packages/effect-sqlite-node/node_modules
+packages/llm/node_modules
+packages/plugin/node_modules
+packages/protocol/node_modules
+packages/schema/node_modules
+packages/script/node_modules
+packages/sdk-next/node_modules
+packages/server/node_modules
+packages/session-ui/node_modules
+packages/tui/node_modules
+packages/ui/node_modules
+tooling/http-recorder/node_modules
+tooling/httpapi-codegen/node_modules
+2026-11-28T18:27:10.8384640Z   key: Linux-X64-modules-v5-aead27baa969c86956dee1a192cc57788dd4617d15e01cbd3a576ba8eba8122c
+2026-11-28T18:27:10.8385144Z   enableCrossOsArchive: false
+2026-11-28T18:27:10.8385402Z   fail-on-cache-miss: false
+2026-11-28T18:27:10.8385637Z   lookup-only: false
+2026-11-28T18:27:10.8385858Z ##[endgroup]
+2026-11-28T18:27:10.9495050Z (node:2490) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-28T18:27:10.9496587Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-28T18:27:11.2080369Z Cache hit for: Linux-X64-modules-v5-aead27baa969c86956dee1a192cc57788dd4617d15e01cbd3a576ba8eba8122c
+2026-11-28T18:27:11.2189187Z (node:2490) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-11-28T18:27:12.4978557Z Received 20971520 of 540670661 (3.9%), 20.0 MBs/sec
+2026-11-28T18:27:13.4999546Z Received 163577856 of 540670661 (30.3%), 77.9 MBs/sec
+2026-11-28T18:27:14.5003908Z Received 268435456 of 540670661 (49.6%), 85.2 MBs/sec
+2026-11-28T18:27:15.5003598Z Received 398458880 of 540670661 (73.7%), 94.9 MBs/sec
+2026-11-28T18:27:16.5000438Z Received 528482304 of 540670661 (97.7%), 100.8 MBs/sec
+2026-11-28T18:27:16.9412574Z Received 540670661 of 540670661 (100.0%), 94.7 MBs/sec
+2026-11-28T18:27:16.9415917Z Cache Size: ~516 MB (540670661 B)
+2026-11-28T18:27:16.9461989Z [command]/usr/bin/tar -xf /home/runner/work/_temp/be5901f5-670a-4095-ae9e-c14fb72637e0/cache.tzst -P -C /home/runner/work/Orchestra-SF/Orchestra-SF --use-compress-program unzstd
+2026-11-28T18:27:23.7394778Z Cache restored successfully
+2026-11-28T18:27:23.7829284Z Cache restored from key: Linux-X64-modules-v5-aead27baa969c86956dee1a192cc57788dd4617d15e01cbd3a576ba8eba8122c
+2026-11-28T18:27:23.8062835Z ##[end-action id=__self.modules-cache;outcome=success;conclusion=success;duration_ms=12972]
+2026-11-28T18:27:23.8065960Z ##[start-action display=Restore Bun dependencies;id=__self.bun-cache]
+2026-11-28T18:27:23.8074925Z ##[end-action id=__self.bun-cache;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-11-28T18:27:23.8077059Z ##[start-action display=Install setuptools for distutils compatibility;id=__self.__run_2]
+2026-11-28T18:27:23.8081477Z ##[end-action id=__self.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-11-28T18:27:23.8083272Z ##[start-action display=Install dependencies;id=__self.install]
+2026-11-28T18:27:23.8107763Z ##[end-action id=__self.install;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-11-28T18:27:23.8110779Z ##[start-action display=Save Bun dependencies;id=__self.bun-save]
+2026-11-28T18:27:23.8119948Z ##[end-action id=__self.bun-save;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-11-28T18:27:23.8121754Z ##[start-action display=Save node_modules;id=__self.modules-save]
+2026-11-28T18:27:23.8129463Z ##[end-action id=__self.modules-save;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-11-28T18:27:23.8135162Z ##[start-action display=Report dependency cache reuse;id=__self.__run_3]
+2026-11-28T18:27:23.8181461Z ##[group]Run {
+2026-11-28T18:27:23.8181703Z [36;1m{[0m
+2026-11-28T18:27:23.8181925Z [36;1m  printf '### Dependency cache\n\n'[0m
+2026-11-28T18:27:23.8182426Z [36;1m  printf 'Save requested: %s. Install step: %s.\n\n' "$CACHE_SAVE_REQUESTED" "$INSTALL_OUTCOME"[0m
+2026-11-28T18:27:23.8183242Z [36;1m  printf '| Cache | Exact hit | Save step | Key |\n| --- | --- | --- | --- |\n'[0m
+2026-11-28T18:27:23.8183833Z [36;1m  printf '| node_modules | %s | %s | %s |\n' "$MODULES_HIT" "$MODULES_SAVE_OUTCOME" "$MODULES_KEY"[0m
+2026-11-28T18:27:23.8184662Z [36;1m  printf '| Bun packages | %s | %s | %s |\n' "$BUN_HIT" "$BUN_SAVE_OUTCOME" "$BUN_KEY"[0m
+2026-11-28T18:27:23.8185102Z [36;1m} >> "$GITHUB_STEP_SUMMARY"[0m
+2026-11-28T18:27:23.8227356Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-28T18:27:23.8227897Z env:
+2026-11-28T18:27:23.8228097Z   MODULES_HIT: true
+2026-11-28T18:27:23.8228321Z   BUN_HIT: not-restored
+2026-11-28T18:27:23.8228561Z   CACHE_SAVE_REQUESTED: false
+2026-11-28T18:27:23.8229061Z   MODULES_KEY: Linux-X64-modules-v5-aead27baa969c86956dee1a192cc57788dd4617d15e01cbd3a576ba8eba8122c
+2026-11-28T18:27:23.8229770Z   BUN_KEY: Linux-X64-bun-v3-0dd96d80905a8063eb8e0620cf65bee3ebe8dbc83f252b9a2fad742f6856ea84
+2026-11-28T18:27:23.8230256Z   INSTALL_OUTCOME: skipped
+2026-11-28T18:27:23.8230512Z   MODULES_SAVE_OUTCOME: skipped
+2026-11-28T18:27:23.8230772Z   BUN_SAVE_OUTCOME: skipped
+2026-11-28T18:27:23.8231002Z ##[endgroup]
+2026-11-28T18:27:23.8314172Z ##[end-action id=__self.__run_3;outcome=success;conclusion=success;duration_ms=17]
+2026-11-28T18:27:23.8483377Z Prepare all required actions
+2026-11-28T18:27:23.8483881Z Getting action download info
+2026-11-28T18:27:23.9857515Z ##[group]Run ./.github/actions/ripgrep
+2026-11-28T18:27:23.9857804Z with:
+2026-11-28T18:27:23.9858003Z   save: false
+2026-11-28T18:27:23.9858231Z ##[endgroup]
+2026-11-28T18:27:23.9864043Z ##[start-action display=Select ripgrep release;id=__self_2.release]
+2026-11-28T18:27:23.9881923Z ##[group]Run version=15.2.0
+2026-11-28T18:27:23.9882235Z [36;1mversion=15.2.0[0m
+2026-11-28T18:27:23.9882507Z [36;1mcase "$RUNNER_OS-$RUNNER_ARCH" in[0m
+2026-11-28T18:27:23.9883163Z [36;1m  Linux-X64) platform=x86_64-unknown-linux-musl; ext=tar.gz; sha=33e15bcf1624b25cdd2a55813a47a2f95dbe126268203e76aa6a585d1e7b149c ;;[0m
+2026-11-28T18:27:23.9884147Z [36;1m  Linux-ARM64) platform=aarch64-unknown-linux-gnu; ext=tar.gz; sha=a740b91c82eaf9914cfedd353572f2791cbe0162c84101ee0951058f4dcbc90d ;;[0m
+2026-11-28T18:27:23.9885394Z [36;1m  macOS-ARM64) platform=aarch64-apple-darwin; ext=tar.gz; sha=3750b2e93f37e0c692657da574d7019a101c0084da05a790c83fd335bad973e4 ;;[0m
+2026-11-28T18:27:23.9886308Z [36;1m  macOS-X64) platform=x86_64-apple-darwin; ext=tar.gz; sha=af7825fcc69a2afc7a7aea55fc9af90e26421d8f20fe59df32e233c0b8a231c1 ;;[0m
+2026-11-28T18:27:23.9887221Z [36;1m  Windows-X64) platform=x86_64-pc-windows-msvc; ext=zip; sha=71b2fef860abe467217a538ff31de02f5258807c0129f771846f87bd029aafc5 ;;[0m
+2026-11-28T18:27:23.9888147Z [36;1m  Windows-ARM64) platform=aarch64-pc-windows-msvc; ext=zip; sha=e4abca10c3a64ebea742667dd7009449d49403db5460dd6873e389fa2945360f ;;[0m
+2026-11-28T18:27:23.9888881Z [36;1m  *) echo "::error::no pinned ripgrep for $RUNNER_OS-$RUNNER_ARCH"; exit 1 ;;[0m
+2026-11-28T18:27:23.9889280Z [36;1mesac[0m
+2026-11-28T18:27:23.9889484Z [36;1m{[0m
+2026-11-28T18:27:23.9889694Z [36;1m  echo "version=$version"[0m
+2026-11-28T18:27:23.9890000Z [36;1m  echo "root=ripgrep-$version-$platform"[0m
+2026-11-28T18:27:23.9890313Z [36;1m  echo "ext=$ext"[0m
+2026-11-28T18:27:23.9890563Z [36;1m  echo "sha=$sha"[0m
+2026-11-28T18:27:23.9890854Z [36;1m  echo "archives=$RUNNER_TEMP/ripgrep-archives"[0m
+2026-11-28T18:27:23.9891220Z [36;1m  echo "bin=$RUNNER_TEMP/ripgrep-$version"[0m
+2026-11-28T18:27:23.9891530Z [36;1m} >> "$GITHUB_OUTPUT"[0m
+2026-11-28T18:27:23.9933338Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-28T18:27:23.9933693Z ##[endgroup]
+2026-11-28T18:27:24.0008146Z ##[end-action id=__self_2.release;outcome=success;conclusion=success;duration_ms=14]
+2026-11-28T18:27:24.0010257Z ##[start-action display=Restore ripgrep archive;id=__self_2.restore]
+2026-11-28T18:27:24.0045715Z ##[group]Run actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830
+2026-11-28T18:27:24.0046103Z with:
+2026-11-28T18:27:24.0046340Z   path: /home/runner/work/_temp/ripgrep-archives
+2026-11-28T18:27:24.0046998Z   key: ripgrep-archive-ripgrep-15.2.0-x86_64-unknown-linux-musl-33e15bcf1624b25cdd2a55813a47a2f95dbe126268203e76aa6a585d1e7b149c
+2026-11-28T18:27:24.0047657Z   enableCrossOsArchive: false
+2026-11-28T18:27:24.0047928Z   fail-on-cache-miss: false
+2026-11-28T18:27:24.0048172Z   lookup-only: false
+2026-11-28T18:27:24.0048389Z ##[endgroup]
+2026-11-28T18:27:24.1152482Z (node:2512) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-28T18:27:24.1153733Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-28T18:27:24.3660175Z Cache hit for: ripgrep-archive-ripgrep-15.2.0-x86_64-unknown-linux-musl-33e15bcf1624b25cdd2a55813a47a2f95dbe126268203e76aa6a585d1e7b149c
+2026-11-28T18:27:24.3764586Z (node:2512) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-11-28T18:27:25.3332344Z Received 2259919 of 2259919 (100.0%), 3.1 MBs/sec
+2026-11-28T18:27:25.3333153Z Cache Size: ~2 MB (2259919 B)
+2026-11-28T18:27:25.3362283Z [command]/usr/bin/tar -xf /home/runner/work/_temp/927325f4-3134-40fb-ac92-c920d1c08d86/cache.tzst -P -C /home/runner/work/Orchestra-SF/Orchestra-SF --use-compress-program unzstd
+2026-11-28T18:27:25.3450731Z Cache restored successfully
+2026-11-28T18:27:25.3526980Z Cache restored from key: ripgrep-archive-ripgrep-15.2.0-x86_64-unknown-linux-musl-33e15bcf1624b25cdd2a55813a47a2f95dbe126268203e76aa6a585d1e7b149c
+2026-11-28T18:27:25.3603396Z ##[end-action id=__self_2.restore;outcome=success;conclusion=success;duration_ms=1359]
+2026-11-28T18:27:25.3607838Z ##[start-action display=Download ripgrep archive (cache miss);id=__self_2.__run]
+2026-11-28T18:27:25.3612582Z ##[end-action id=__self_2.__run;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-11-28T18:27:25.3616284Z ##[start-action display=Verify and extract ripgrep;id=__self_2.__run_2]
+2026-11-28T18:27:25.3653195Z ##[group]Run set -euo pipefail
+2026-11-28T18:27:25.3653525Z [36;1mset -euo pipefail[0m
+2026-11-28T18:27:25.3653800Z [36;1marchive="$ARCHIVES/$ROOT.$EXT"[0m
+2026-11-28T18:27:25.3654331Z [36;1m# Hashed from stdin: given a Windows path, sha256sum escapes its output with a leading backslash.[0m
+2026-11-28T18:27:25.3655312Z [36;1mactual=$( (sha256sum 2>/dev/null || shasum -a 256) < "$archive" | cut -d' ' -f1)[0m
+2026-11-28T18:27:25.3655767Z [36;1mif [ "$actual" != "$SHA" ]; then[0m
+2026-11-28T18:27:25.3656193Z [36;1m  echo "::error::ripgrep archive sha256 $actual does not match the pinned $SHA"[0m
+2026-11-28T18:27:25.3656616Z [36;1m  exit 1[0m
+2026-11-28T18:27:25.3656826Z [36;1mfi[0m
+2026-11-28T18:27:25.3657030Z [36;1mwork=$(mktemp -d)[0m
+2026-11-28T18:27:25.3657288Z [36;1mcp "$archive" "$work/"[0m
+2026-11-28T18:27:25.3657613Z [36;1mif [ "$EXT" = zip ] && command -v unzip >/dev/null; then[0m
+2026-11-28T18:27:25.3657998Z [36;1m  (cd "$work" && unzip -q "$ROOT.$EXT")[0m
+2026-11-28T18:27:25.3658316Z [36;1melif [ "$EXT" = zip ]; then[0m
+2026-11-28T18:27:25.3658631Z [36;1m  (cd "$work" && 7z x -y "$ROOT.$EXT" >/dev/null)[0m
+2026-11-28T18:27:25.3658943Z [36;1melse[0m
+2026-11-28T18:27:25.3659173Z [36;1m  (cd "$work" && tar -xzf "$ROOT.$EXT")[0m
+2026-11-28T18:27:25.3659453Z [36;1mfi[0m
+2026-11-28T18:27:25.3659657Z [36;1mrm -rf "$BIN"[0m
+2026-11-28T18:27:25.3659893Z [36;1mmkdir -p "$BIN"[0m
+2026-11-28T18:27:25.3660143Z [36;1mcp "$work/$ROOT/rg"* "$BIN/"[0m
+2026-11-28T18:27:25.3660413Z [36;1mrm -rf "$work"[0m
+2026-11-28T18:27:25.3702948Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-28T18:27:25.3703304Z env:
+2026-11-28T18:27:25.3703543Z   ROOT: ripgrep-15.2.0-x86_64-unknown-linux-musl
+2026-11-28T18:27:25.3703849Z   EXT: tar.gz
+2026-11-28T18:27:25.3704171Z   SHA: 33e15bcf1624b25cdd2a55813a47a2f95dbe126268203e76aa6a585d1e7b149c
+2026-11-28T18:27:25.3704890Z   ARCHIVES: /home/runner/work/_temp/ripgrep-archives
+2026-11-28T18:27:25.3705266Z   BIN: /home/runner/work/_temp/ripgrep-15.2.0
+2026-11-28T18:27:25.3705568Z ##[endgroup]
+2026-11-28T18:27:25.4357339Z ##[end-action id=__self_2.__run_2;outcome=success;conclusion=success;duration_ms=72]
+2026-11-28T18:27:25.4360036Z ##[start-action display=Save ripgrep archive;id=__self_2.__actions_cache]
+2026-11-28T18:27:25.4365789Z ##[end-action id=__self_2.__actions_cache;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-11-28T18:27:25.4368539Z ##[start-action display=Put ripgrep on PATH;id=__self_2.__run_3]
+2026-11-28T18:27:25.4385696Z ##[group]Run set -euo pipefail
+2026-11-28T18:27:25.4386005Z [36;1mset -euo pipefail[0m
+2026-11-28T18:27:25.4386311Z [36;1m[ "$RUNNER_OS" = Windows ] || chmod +x "$BIN/rg"[0m
+2026-11-28T18:27:25.4386684Z [36;1mreported=$("$BIN/rg" --version | head -1)[0m
+2026-11-28T18:27:25.4387013Z [36;1mcase "$reported" in[0m
+2026-11-28T18:27:25.4387306Z [36;1m  "ripgrep $VERSION"*) echo "$reported" ;;[0m
+2026-11-28T18:27:25.4387734Z [36;1m  *) echo "::error::expected ripgrep $VERSION, got: $reported"; exit 1 ;;[0m
+2026-11-28T18:27:25.4388131Z [36;1mesac[0m
+2026-11-28T18:27:25.4388355Z [36;1mecho "$BIN" >> "$GITHUB_PATH"[0m
+2026-11-28T18:27:25.4388918Z [36;1mecho "ORCHESTRA_DISABLE_RIPGREP_DOWNLOAD=1" >> "$GITHUB_ENV"[0m
+2026-11-28T18:27:25.4431163Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-28T18:27:25.4431525Z env:
+2026-11-28T18:27:25.4431723Z   VERSION: 15.2.0
+2026-11-28T18:27:25.4431986Z   BIN: /home/runner/work/_temp/ripgrep-15.2.0
+2026-11-28T18:27:25.4432292Z ##[endgroup]
+2026-11-28T18:27:25.4519747Z ripgrep 15.2.0 (rev e89fff89ac)
+2026-11-28T18:27:25.4531413Z ##[end-action id=__self_2.__run_3;outcome=success;conclusion=success;duration_ms=16]
+2026-11-28T18:27:25.4572745Z ##[group]Run # Hosted ubuntu-24.04 sometimes cannot resolve azure.archive.ubuntu.com. apt reads that
+2026-11-28T18:27:25.4573476Z [36;1m# Hosted ubuntu-24.04 sometimes cannot resolve azure.archive.ubuntu.com. apt reads that[0m
+2026-11-28T18:27:25.4574144Z [36;1m# name from apt-mirrors.txt. Fall back to archive.ubuntu.com only after the fetch fails.[0m
+2026-11-28T18:27:25.4574952Z [36;1minstall_sandbox() {[0m
+2026-11-28T18:27:25.4575231Z [36;1m  sudo apt-get update -qq[0m
+2026-11-28T18:27:25.4575567Z [36;1m  sudo apt-get install -y -qq bubblewrap socat[0m
+2026-11-28T18:27:25.4575884Z [36;1m}[0m
+2026-11-28T18:27:25.4576108Z [36;1mif ! install_sandbox; then[0m
+2026-11-28T18:27:25.4576692Z [36;1m  for file in /etc/apt/apt-mirrors.txt /etc/apt/sources.list /etc/apt/sources.list.d/*.sources /etc/apt/sources.list.d/*.list; do[0m
+2026-11-28T18:27:25.4577294Z [36;1m    [ -f "$file" ] || continue[0m
+2026-11-28T18:27:25.4577734Z [36;1m    sudo sed -i 's|azure.archive.ubuntu.com|archive.ubuntu.com|g' "$file"[0m
+2026-11-28T18:27:25.4578136Z [36;1m  done[0m
+2026-11-28T18:27:25.4578348Z [36;1m  install_sandbox[0m
+2026-11-28T18:27:25.4578667Z [36;1mfi[0m
+2026-11-28T18:27:25.4579099Z [36;1m# Ubuntu 24.04 blocks unprivileged user namespaces through AppArmor; bubblewrap needs them.[0m
+2026-11-28T18:27:25.4579681Z [36;1msudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0[0m
+2026-11-28T18:27:25.4617855Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-28T18:27:25.4618206Z env:
+2026-11-28T18:27:25.4618428Z   ORCHESTRA_DISABLE_RIPGREP_DOWNLOAD: 1
+2026-11-28T18:27:25.4618713Z ##[endgroup]
+2026-11-28T18:27:32.9257193Z Selecting previously unselected package bubblewrap.
+2026-11-28T18:27:32.9592073Z (Reading database ... 
+2026-11-28T18:27:32.9592900Z (Reading database ... 5%
+2026-11-28T18:27:32.9593600Z (Reading database ... 10%
+2026-11-28T18:27:32.9594272Z (Reading database ... 15%
+2026-11-28T18:27:32.9595426Z (Reading database ... 20%
+2026-11-28T18:27:32.9596254Z (Reading database ... 25%
+2026-11-28T18:27:32.9596898Z (Reading database ... 30%
+2026-11-28T18:27:32.9597289Z (Reading database ... 35%
+2026-11-28T18:27:32.9597591Z (Reading database ... 40%
+2026-11-28T18:27:32.9597883Z (Reading database ... 45%
+2026-11-28T18:27:32.9598173Z (Reading database ... 50%
+2026-11-28T18:27:32.9674756Z (Reading database ... 55%
+2026-11-28T18:27:33.1476760Z (Reading database ... 60%
+2026-11-28T18:27:33.2428188Z (Reading database ... 65%
+2026-11-28T18:27:33.4142424Z (Reading database ... 70%
+2026-11-28T18:27:33.5916395Z (Reading database ... 75%
+2026-11-28T18:27:33.7881834Z (Reading database ... 80%
+2026-11-28T18:27:33.9957073Z (Reading database ... 85%
+2026-11-28T18:27:34.1950208Z (Reading database ... 90%
+2026-11-28T18:27:34.4068626Z (Reading database ... 95%
+2026-11-28T18:27:34.4069231Z (Reading database ... 100%
+2026-11-28T18:27:34.4070056Z (Reading database ... 217196 files and directories currently installed.)
+2026-11-28T18:27:34.4115491Z Preparing to unpack .../bubblewrap_0.9.0-1ubuntu0.3_amd64.deb ...
+2026-11-28T18:27:34.4165512Z Unpacking bubblewrap (0.9.0-1ubuntu0.3) ...
+2026-11-28T18:27:34.4465969Z Selecting previously unselected package socat.
+2026-11-28T18:27:34.4609926Z Preparing to unpack .../socat_1.8.0.0-4ubuntu0.1_amd64.deb ...
+2026-11-28T18:27:34.4618157Z Unpacking socat (1.8.0.0-4ubuntu0.1) ...
+2026-11-28T18:27:34.5227869Z Setting up bubblewrap (0.9.0-1ubuntu0.3) ...
+2026-11-28T18:27:34.5271835Z Setting up socat (1.8.0.0-4ubuntu0.1) ...
+2026-11-28T18:27:34.5292116Z Processing triggers for man-db (2.12.0-4build2) ...
+2026-11-28T18:27:34.5315387Z Not building database; man-db/auto-update is not 'true'.
+2026-11-28T18:27:35.2599683Z 
+2026-11-28T18:27:35.2600444Z Running kernel seems to be up-to-date.
+2026-11-28T18:27:35.2600951Z 
+2026-11-28T18:27:35.2601192Z No services need to be restarted.
+2026-11-28T18:27:35.2601473Z 
+2026-11-28T18:27:35.2605575Z No containers need to be restarted.
+2026-11-28T18:27:35.2605898Z 
+2026-11-28T18:27:35.2606605Z No user sessions are running outdated binaries.
+2026-11-28T18:27:35.2606965Z 
+2026-11-28T18:27:35.2607428Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+2026-11-28T18:27:36.3415507Z kernel.apparmor_restrict_unprivileged_userns = 0
+2026-11-28T18:27:36.3478039Z ##[group]Run git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+2026-11-28T18:27:36.3478833Z [36;1mgit config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"[0m
+2026-11-28T18:27:36.3479378Z [36;1mgit config --global user.name "github-actions[bot]"[0m
+2026-11-28T18:27:36.3521723Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-28T18:27:36.3522080Z env:
+2026-11-28T18:27:36.3522302Z   ORCHESTRA_DISABLE_RIPGREP_DOWNLOAD: 1
+2026-11-28T18:27:36.3522603Z ##[endgroup]
+2026-11-28T18:27:36.3646488Z ##[group]Run jq -r '(.env // {}) | to_entries[] | "\(.key)=\(.value)"' .ci-run.json | tr -d '\r' | while IFS= read -r line; do
+2026-11-28T18:27:36.3647274Z [36;1mjq -r '(.env // {}) | to_entries[] | "\(.key)=\(.value)"' .ci-run.json | tr -d '\r' | while IFS= read -r line; do[0m
+2026-11-28T18:27:36.3647768Z [36;1m  key=${line%%=*}[0m
+2026-11-28T18:27:36.3648023Z [36;1m  value=${line#*=}[0m
+2026-11-28T18:27:36.3648267Z [36;1m  case "$key" in[0m
+2026-11-28T18:27:36.3648691Z [36;1m    ORCHESTRA_EXPERIMENTAL_OMNI_SPAWNER) pattern='^(1|strict)$' ;;[0m
+2026-11-28T18:27:36.3649146Z [36;1m    ORCHESTRA_CHANNEL) pattern='^prod$' ;;[0m
+2026-11-28T18:27:36.3649595Z [36;1m    *) echo "::error::.ci-run.json env key $key is not allow-listed"; exit 2 ;;[0m
+2026-11-28T18:27:36.3649999Z [36;1m  esac[0m
+2026-11-28T18:27:36.3650390Z [36;1m  # Omni permits only its two on states; channel checks permit only the production value.[0m
+2026-11-28T18:27:36.3650962Z [36;1m  if ! printf '%s' "$value" | grep -Eq "$pattern"; then[0m
+2026-11-28T18:27:36.3651397Z [36;1m    echo "::error::.ci-run.json env value for $key is not allowed"[0m
+2026-11-28T18:27:36.3651765Z [36;1m    exit 2[0m
+2026-11-28T18:27:36.3651979Z [36;1m  fi[0m
+2026-11-28T18:27:36.3652209Z [36;1m  echo "$key=$value" >> "$GITHUB_ENV"[0m
+2026-11-28T18:27:36.3652503Z [36;1mdone[0m
+2026-11-28T18:27:36.3695835Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-28T18:27:36.3696207Z env:
+2026-11-28T18:27:36.3696433Z   ORCHESTRA_DISABLE_RIPGREP_DOWNLOAD: 1
+2026-11-28T18:27:36.3696734Z ##[endgroup]
+2026-11-28T18:27:36.3913524Z Prepare all required actions
+2026-11-28T18:27:36.3914120Z Getting action download info
+2026-11-28T18:27:36.5277352Z Download action repository 'actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093' (SHA:d3f86a106a0bac45b974a628896c90dbdf5c8093)
+2026-11-28T18:27:36.8626701Z ##[group]Run ./.github/actions/omni-binaries
+2026-11-28T18:27:36.8627181Z with:
+2026-11-28T18:27:36.8627380Z   save: false
+2026-11-28T18:27:36.8627576Z env:
+2026-11-28T18:27:36.8627795Z   ORCHESTRA_DISABLE_RIPGREP_DOWNLOAD: 1
+2026-11-28T18:27:36.8628111Z   ORCHESTRA_EXPERIMENTAL_OMNI_SPAWNER: strict
+2026-11-28T18:27:36.8628423Z   ORCHESTRA_CHANNEL: prod
+2026-11-28T18:27:36.8628665Z ##[endgroup]
+2026-11-28T18:27:36.8633946Z ##[start-action display=Download same-run omni binaries;id=__self_3.__actions_download-artifact]
+2026-11-28T18:27:36.8637845Z ##[end-action id=__self_3.__actions_download-artifact;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-11-28T18:27:36.8639680Z ##[start-action display=Restore omni binaries;id=__self_3.restore]
+2026-11-28T18:27:37.0480269Z ##[group]Run actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830
+2026-11-28T18:27:37.0480788Z with:
+2026-11-28T18:27:37.0481326Z   path: native/omni/target/release/*hugr_omni_node.*
+native/omni/target/release/hugr-omni-supervisor*
+
+2026-11-28T18:27:37.0482251Z   key: omni-bin-v2-Linux-X64-97518c5742e25a49884d3106c8ac013f1765c5fc5eee51b24c8c175f8f5f5189
+2026-11-28T18:27:37.0482923Z   enableCrossOsArchive: false
+2026-11-28T18:27:37.0483264Z   fail-on-cache-miss: false
+2026-11-28T18:27:37.0483589Z   lookup-only: false
+2026-11-28T18:27:37.0483864Z env:
+2026-11-28T18:27:37.0484127Z   ORCHESTRA_DISABLE_RIPGREP_DOWNLOAD: 1
+2026-11-28T18:27:37.0484726Z   ORCHESTRA_EXPERIMENTAL_OMNI_SPAWNER: strict
+2026-11-28T18:27:37.0485043Z   ORCHESTRA_CHANNEL: prod
+2026-11-28T18:27:37.0485289Z ##[endgroup]
+2026-11-28T18:27:37.1632684Z (node:3021) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-28T18:27:37.1633541Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-28T18:27:37.4145915Z Cache hit for: omni-bin-v2-Linux-X64-97518c5742e25a49884d3106c8ac013f1765c5fc5eee51b24c8c175f8f5f5189
+2026-11-28T18:27:37.4236764Z (node:3021) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-11-28T18:27:38.1836915Z Received 1107569 of 1107569 (100.0%), 2.2 MBs/sec
+2026-11-28T18:27:38.1837540Z Cache Size: ~1 MB (1107569 B)
+2026-11-28T18:27:38.1875982Z [command]/usr/bin/tar -xf /home/runner/work/_temp/78c32f8b-9ffd-4e90-94e4-4b418ad21dde/cache.tzst -P -C /home/runner/work/Orchestra-SF/Orchestra-SF --use-compress-program unzstd
+2026-11-28T18:27:38.1996873Z Cache restored successfully
+2026-11-28T18:27:38.2072474Z Cache restored from key: omni-bin-v2-Linux-X64-97518c5742e25a49884d3106c8ac013f1765c5fc5eee51b24c8c175f8f5f5189
+2026-11-28T18:27:38.2152251Z ##[end-action id=__self_3.restore;outcome=success;conclusion=success;duration_ms=1351]
+2026-11-28T18:27:38.2155665Z ##[start-action display=Build omni binaries (cache miss);id=__self_3.__run]
+2026-11-28T18:27:38.2164313Z ##[end-action id=__self_3.__run;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-11-28T18:27:38.2167825Z ##[start-action display=Save omni binaries;id=__self_3.__actions_cache]
+2026-11-28T18:27:38.2176707Z ##[end-action id=__self_3.__actions_cache;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-11-28T18:27:38.2179834Z ##[start-action display=Export omni paths;id=__self_3.__run_2]
+2026-11-28T18:27:38.2208506Z ##[group]Run dir="$GITHUB_WORKSPACE/native/omni/target/release"
+2026-11-28T18:27:38.2209345Z [36;1mdir="$GITHUB_WORKSPACE/native/omni/target/release"[0m
+2026-11-28T18:27:38.2210017Z [36;1mcase "$RUNNER_OS" in[0m
+2026-11-28T18:27:38.2210750Z [36;1m  Linux) addon=libhugr_omni_node.so; supervisor=hugr-omni-supervisor ;;[0m
+2026-11-28T18:27:38.2212083Z [36;1m  macOS) addon=libhugr_omni_node.dylib; supervisor=hugr-omni-supervisor ;;[0m
+2026-11-28T18:27:38.2213152Z [36;1m  Windows) addon=hugr_omni_node.dll; supervisor=hugr-omni-supervisor.exe ;;[0m
+2026-11-28T18:27:38.2214118Z [36;1m  *) echo "::error::unsupported omni runner: $RUNNER_OS"; exit 1 ;;[0m
+2026-11-28T18:27:38.2215276Z [36;1mesac[0m
+2026-11-28T18:27:38.2215761Z [36;1mfor file in "$dir/$addon" "$dir/$supervisor"; do[0m
+2026-11-28T18:27:38.2216765Z [36;1m  if [ ! -f "$file" ] || [ ! -s "$file" ]; then echo "::error::omni binary missing or empty: $file"; exit 1; fi[0m
+2026-11-28T18:27:38.2217703Z [36;1mdone[0m
+2026-11-28T18:27:38.2218366Z [36;1m# upload/download-artifact transfers file bytes, not Unix execute bits.[0m
+2026-11-28T18:27:38.2219200Z [36;1mif [ "$RUNNER_OS" != Windows ]; then[0m
+2026-11-28T18:27:38.2219786Z [36;1m  chmod +x "$dir/$supervisor"[0m
+2026-11-28T18:27:38.2220624Z [36;1m  [ -x "$dir/$supervisor" ] || { echo "::error::omni supervisor is not executable"; exit 1; }[0m
+2026-11-28T18:27:38.2221462Z [36;1mfi[0m
+2026-11-28T18:27:38.2221948Z [36;1mecho "HUGR_OMNI_ADDON=$dir/$addon" >> "$GITHUB_ENV"[0m
+2026-11-28T18:27:38.2222774Z [36;1mecho "HUGR_OMNI_SUPERVISOR=$dir/$supervisor" >> "$GITHUB_ENV"[0m
+2026-11-28T18:27:38.2286222Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-28T18:27:38.2286860Z env:
+2026-11-28T18:27:38.2287242Z   ORCHESTRA_DISABLE_RIPGREP_DOWNLOAD: 1
+2026-11-28T18:27:38.2287834Z   ORCHESTRA_EXPERIMENTAL_OMNI_SPAWNER: strict
+2026-11-28T18:27:38.2288405Z   ORCHESTRA_CHANNEL: prod
+2026-11-28T18:27:38.2288853Z ##[endgroup]
+2026-11-28T18:27:38.2383603Z ##[end-action id=__self_3.__run_2;outcome=success;conclusion=success;duration_ms=20]
+2026-11-28T18:27:38.2421762Z ##[group]Run nonce=$(node -e "process.stdout.write(require('node:crypto').randomBytes(16).toString('hex'))")
+2026-11-28T18:27:38.2422701Z [36;1mnonce=$(node -e "process.stdout.write(require('node:crypto').randomBytes(16).toString('hex'))")[0m
+2026-11-28T18:27:38.2423325Z [36;1mecho "ORCHESTRA_OMNI_CONTROL_NONCE=$nonce" >> "$GITHUB_ENV"[0m
+2026-11-28T18:27:38.2423743Z [36;1mecho "omni control nonce: $nonce"[0m
+2026-11-28T18:27:38.2462439Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-28T18:27:38.2462794Z env:
+2026-11-28T18:27:38.2463026Z   ORCHESTRA_DISABLE_RIPGREP_DOWNLOAD: 1
+2026-11-28T18:27:38.2463372Z   ORCHESTRA_EXPERIMENTAL_OMNI_SPAWNER: strict
+2026-11-28T18:27:38.2463699Z   ORCHESTRA_CHANNEL: prod
+2026-11-28T18:27:38.2464202Z   HUGR_OMNI_ADDON: /home/runner/work/Orchestra-SF/Orchestra-SF/native/omni/target/release/libhugr_omni_node.so
+2026-11-28T18:27:38.2465347Z   HUGR_OMNI_SUPERVISOR: /home/runner/work/Orchestra-SF/Orchestra-SF/native/omni/target/release/hugr-omni-supervisor
+2026-11-28T18:27:38.2465917Z ##[endgroup]
+2026-11-28T18:27:38.2868902Z omni control nonce: 2d25d1cb048f3b3b652862376f7f3b05
+2026-11-28T18:27:38.2901883Z ##[group]Run if [ "$RUNNER" = playwright ]; then
+2026-11-28T18:27:38.2902359Z [36;1mif [ "$RUNNER" = playwright ]; then[0m
+2026-11-28T18:27:38.2902702Z [36;1m  node --input-type=module <<'NODE'[0m
+2026-11-28T18:27:38.2903173Z [36;1mimport { readFileSync, realpathSync, statSync, writeFileSync } from 'node:fs'[0m
+2026-11-28T18:27:38.2903641Z [36;1mimport path from 'node:path'[0m
+2026-11-28T18:27:38.2903996Z [36;1mimport { spawnSync } from 'node:child_process'[0m
+2026-11-28T18:27:38.2905017Z [36;1mimport { benchmarkEnvironment, playwrightArgs, validateRequest, validateSelection } from './script/test-ci-request.ts'[0m
+2026-11-28T18:27:38.2905741Z [36;1mimport { locateTestPackage } from './script/test-ci-location.ts'[0m
+2026-11-28T18:27:38.2906319Z [36;1mconst request = validateRequest(JSON.parse(readFileSync('.ci-run.json', 'utf8')),[0m
+2026-11-28T18:27:38.2906919Z [36;1m  (file) => (statSync(file, { throwIfNoEntry: false })?.isFile() ?? false) &&[0m
+2026-11-28T18:27:38.2907472Z [36;1m    realpathSync(file).startsWith(realpathSync('.') + path.sep),[0m
+2026-11-28T18:27:38.2907920Z [36;1m  (selector) => locateTestPackage('.', selector))[0m
+2026-11-28T18:27:38.2908306Z [36;1mconst cwd = path.resolve(request.directory)[0m
+2026-11-28T18:27:38.2909007Z [36;1mconst benchmark = benchmarkEnvironment(request.benchmarkRenderer, process.env.GITHUB_SHA)[0m
+2026-11-28T18:27:38.2909710Z [36;1mwriteFileSync('test-ci-evidence/benchmark-runtime.json', JSON.stringify(benchmark))[0m
+2026-11-28T18:27:38.2910427Z [36;1mconst env = { ...process.env, ...benchmark }[0m
+2026-11-28T18:27:38.2910903Z [36;1mconst filesPair = request.config === 'e2e/playwright.production.config.ts' &&[0m
+2026-11-28T18:27:38.2911519Z [36;1m  request.args.length === 1 && request.args[0] === 'e2e/sucafina/operations.spec.ts'[0m
+2026-11-28T18:27:38.2912378Z [36;1mconst args = ['run', 'test:e2e:local', ...playwrightArgs(request), '--trace', filesPair ? 'off' : 'retain-on-failure'][0m
+2026-11-28T18:27:38.2913169Z [36;1mconst listed = spawnSync('bun', [...args, '--list', '--reporter=json'], { cwd, env, encoding: 'utf8' })[0m
+2026-11-28T18:27:38.2913964Z [36;1mif (listed.error || listed.status !== 0) throw new Error(`playwright selection failed: ${listed.error ?? listed.stderr}`)[0m
+2026-11-28T18:27:38.2915025Z [36;1mwriteFileSync('test-ci-evidence/playwright-selection.json', listed.stdout)[0m
+2026-11-28T18:27:38.2915529Z [36;1mconst report = JSON.parse(listed.stdout)[0m
+2026-11-28T18:27:38.2916108Z [36;1mconst hasTests = (suite) => suite.specs?.some((spec) => spec.tests?.length > 0) || (suite.suites ?? []).some(hasTests)[0m
+2026-11-28T18:27:38.2916788Z [36;1mvalidateSelection(request.args.map((file) => path.resolve(cwd, file)),[0m
+2026-11-28T18:27:38.2917428Z [36;1m  report.suites.filter(hasTests).map((suite) => path.resolve(report.config.rootDir, suite.file)))[0m
+2026-11-28T18:27:38.2918128Z [36;1m// The flaky reporter lists tests that passed only on a retry in the log and the job summary.[0m
+2026-11-28T18:27:38.2918727Z [36;1mconst flaky = path.resolve(cwd, 'e2e/utils/flaky-reporter.ts')[0m
+2026-11-28T18:27:38.2919359Z [36;1mconst reporters = statSync(flaky, { throwIfNoEntry: false }) ? `html,line,json,${flaky}` : 'html,line,json'[0m
+2026-11-28T18:27:38.2920061Z [36;1mconst run = spawnSync('bun', [...args, `--reporter=${reporters}`], { cwd, stdio: 'inherit',[0m
+2026-11-28T18:27:38.2920693Z [36;1m  env: { ...env, PLAYWRIGHT_HTML_OUTPUT_DIR: path.resolve(cwd, 'e2e/playwright-report'),[0m
+2026-11-28T18:27:38.2921378Z [36;1m    PLAYWRIGHT_JSON_OUTPUT_NAME: path.resolve('test-ci-evidence/playwright-runtime.json') } })[0m
+2026-11-28T18:27:38.2922646Z [36;1mif (run.error || run.status === null) throw new Error(`playwright execution failed: ${run.error ?? run.signal}`)[0m
+2026-11-28T18:27:38.2923213Z [36;1mprocess.exit(run.status)[0m
+2026-11-28T18:27:38.2923490Z [36;1mNODE[0m
+2026-11-28T18:27:38.2923708Z [36;1m  exit $?[0m
+2026-11-28T18:27:38.2923942Z [36;1mfi[0m
+2026-11-28T18:27:38.2924551Z [36;1margs=()[0m
+2026-11-28T18:27:38.2925047Z [36;1mwhile IFS= read -r arg; do args+=("$arg"); done < <(jq -r '.args[]' .ci-run.json | tr -d '\r')[0m
+2026-11-28T18:27:38.2925511Z [36;1mcd "$DIRECTORY"[0m
+2026-11-28T18:27:38.2925770Z [36;1mcase "$RUNNER" in[0m
+2026-11-28T18:27:38.2926131Z [36;1m  pytest) python -m pytest -p no:cacheprovider "${args[@]}" ;;[0m
+2026-11-28T18:27:38.2926511Z [36;1m  bun)[0m
+2026-11-28T18:27:38.2926888Z [36;1m    # solid-sonner's compiled dist/index.js imports `use` from solid-js/web, a[0m
+2026-11-28T18:27:38.2927486Z [36;1m    # browser-only export that fails under bun's default (`node`) conditions.[0m
+2026-11-28T18:27:38.2928072Z [36;1m    # The `solid` condition routes solid-sonner to its untranspiled dist/index.jsx[0m
+2026-11-28T18:27:38.2928663Z [36;1m    # source, which does not make that import. test-ci bypasses the package's own[0m
+2026-11-28T18:27:38.2929274Z [36;1m    # `test:unit` script (which already passes `--conditions=solid`), so reproduce it.[0m
+2026-11-28T18:27:38.2929868Z [36;1m    # test-browser/ files follow `test:browser` instead: solid-js has no `solid`[0m
+2026-11-28T18:27:38.2930458Z [36;1m    # export, so under `solid` it falls through to `node` and loads its server build,[0m
+2026-11-28T18:27:38.2931052Z [36;1m    # where memos never recompute and onMount never runs. They also preload happydom.[0m
+2026-11-28T18:27:38.2931564Z [36;1m    if [ "$DIRECTORY" = "packages/app-shell" ]; then[0m
+2026-11-28T18:27:38.2932045Z [36;1m      unit=()[0m
+2026-11-28T18:27:38.2932289Z [36;1m      browser=()[0m
+2026-11-28T18:27:38.2932538Z [36;1m      common=()[0m
+2026-11-28T18:27:38.2932920Z [36;1m      # Only generated --timeout, -t and --test-name-pattern consume the next[0m
+2026-11-28T18:27:38.2933480Z [36;1m      # entry, including an empty name pattern. Other dash-prefixed tokens are[0m
+2026-11-28T18:27:38.2933975Z [36;1m      # one common token each; this is not a Bun CLI parser.[0m
+2026-11-28T18:27:38.2934595Z [36;1m      for ((index=0; index<${#args[@]}; index=index+1)); do[0m
+2026-11-28T18:27:38.2934960Z [36;1m        arg="${args[$index]}"[0m
+2026-11-28T18:27:38.2935247Z [36;1m        case "$arg" in[0m
+2026-11-28T18:27:38.2935547Z [36;1m          --timeout|-t|--test-name-pattern)[0m
+2026-11-28T18:27:38.2935872Z [36;1m            index=$((index+1))[0m
+2026-11-28T18:27:38.2936197Z [36;1m            if [ "$index" -ge "${#args[@]}" ]; then[0m
+2026-11-28T18:27:38.2936579Z [36;1m              echo "::error::$arg needs a following value"[0m
+2026-11-28T18:27:38.2936936Z [36;1m              exit 2[0m
+2026-11-28T18:27:38.2937187Z [36;1m            fi[0m
+2026-11-28T18:27:38.2937462Z [36;1m            common+=("$arg" "${args[$index]}")[0m
+2026-11-28T18:27:38.2937776Z [36;1m            ;;[0m
+2026-11-28T18:27:38.2938012Z [36;1m          -*)[0m
+2026-11-28T18:27:38.2938254Z [36;1m            common+=("$arg")[0m
+2026-11-28T18:27:38.2938528Z [36;1m            ;;[0m
+2026-11-28T18:27:38.2938887Z [36;1m          test-browser|test-browser/*|./test-browser/*) browser+=("$arg") ;;[0m
+2026-11-28T18:27:38.2939312Z [36;1m          *) unit+=("$arg") ;;[0m
+2026-11-28T18:27:38.2939585Z [36;1m        esac[0m
+2026-11-28T18:27:38.2939818Z [36;1m      done[0m
+2026-11-28T18:27:38.2940044Z [36;1m      status=0[0m
+2026-11-28T18:27:38.2940360Z [36;1m      if [ ${#unit[@]} -gt 0 ] || [ ${#browser[@]} -eq 0 ]; then[0m
+2026-11-28T18:27:38.2940906Z [36;1m        GITHUB_ACTIONS=false bun test --conditions=solid "${unit[@]}" "${common[@]}" || status=$?[0m
+2026-11-28T18:27:38.2941393Z [36;1m      fi[0m
+2026-11-28T18:27:38.2941667Z [36;1m      if [ ${#browser[@]} -gt 0 ]; then[0m
+2026-11-28T18:27:38.2942431Z [36;1m        GITHUB_ACTIONS=false bun test --conditions=browser --preload ../../script/test-omni-control.ts --preload ./happydom.ts "${browser[@]}" "${common[@]}" || status=$?[0m
+2026-11-28T18:27:38.2943152Z [36;1m      fi[0m
+2026-11-28T18:27:38.2943376Z [36;1m      exit $status[0m
+2026-11-28T18:27:38.2943754Z [36;1m    fi[0m
+2026-11-28T18:27:38.2944026Z [36;1m    GITHUB_ACTIONS=false bun test "${args[@]}"[0m
+2026-11-28T18:27:38.2944343Z [36;1m    ;;[0m
+2026-11-28T18:27:38.2944773Z [36;1m  node)[0m
+2026-11-28T18:27:38.2945090Z [36;1m    for file in "${args[@]}"; do[0m
+2026-11-28T18:27:38.2945386Z [36;1m      case "$file" in[0m
+2026-11-28T18:27:38.2945658Z [36;1m        *.node-smoke.mjs) ;;[0m
+2026-11-28T18:27:38.2946123Z [36;1m        *) echo "::error::the node runner runs only *.node-smoke.mjs files, not $file"; exit 2 ;;[0m
+2026-11-28T18:27:38.2946591Z [36;1m      esac[0m
+2026-11-28T18:27:38.2946809Z [36;1m    done[0m
+2026-11-28T18:27:38.2947118Z [36;1m    node --experimental-strip-types --test "${args[@]}"[0m
+2026-11-28T18:27:38.2947472Z [36;1m    ;;[0m
+2026-11-28T18:27:38.2947684Z [36;1mesac[0m
+2026-11-28T18:27:38.2990144Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-28T18:27:38.2990510Z env:
+2026-11-28T18:27:38.2990763Z   ORCHESTRA_DISABLE_RIPGREP_DOWNLOAD: 1
+2026-11-28T18:27:38.2991111Z   ORCHESTRA_EXPERIMENTAL_OMNI_SPAWNER: strict
+2026-11-28T18:27:38.2991435Z   ORCHESTRA_CHANNEL: prod
+2026-11-28T18:27:38.2991933Z   HUGR_OMNI_ADDON: /home/runner/work/Orchestra-SF/Orchestra-SF/native/omni/target/release/libhugr_omni_node.so
+2026-11-28T18:27:38.2992726Z   HUGR_OMNI_SUPERVISOR: /home/runner/work/Orchestra-SF/Orchestra-SF/native/omni/target/release/hugr-omni-supervisor
+2026-11-28T18:27:38.2993370Z   ORCHESTRA_OMNI_CONTROL_NONCE: 2d25d1cb048f3b3b652862376f7f3b05
+2026-11-28T18:27:38.2994049Z   ORCHESTRA_EXPERIMENTAL_DISABLE_FILEWATCHER: false
+2026-11-28T18:27:38.2994614Z   ORCHESTRA_OMNI_CONTROL: declared
+2026-11-28T18:27:38.2994960Z   PACKAGE: cli
+2026-11-28T18:27:38.2995180Z   DIRECTORY: apps/cli
+2026-11-28T18:27:38.2995401Z   RUNNER: bun
+2026-11-28T18:27:38.2995610Z ##[endgroup]
+2026-11-28T18:27:38.3110249Z bun test v1.3.14 (0d9b296a)
+2026-11-28T18:27:38.3225245Z 
+2026-11-28T18:27:38.3225790Z test/sucafina-proof-verification.test.ts:
+2026-11-28T18:27:38.6587156Z {"verification":"sf613-c24-planner-scenario-work-focal","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","historicalCompositionBase":"4b62fa9f8ef2e29d1b0e2470045c459487b9c0cc"}
+2026-11-28T18:27:38.6618678Z {"criterionChecksManifest":{"source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","qualification":false,"sourcePaths":38,"productDeltaPaths":4,"testDeltaPaths":2,"candidateDeltaPaths":6,"deltaBase":"cc387c4b707f3b110a787634293d9ee93825fb58","expectedGroups":13,"expectedCommands":19,"functionalProcessesLaunched":9,"staticDeclarationSites":{"casesContract":7,"projection":5,"portfolioSelection":3,"scenarioLookup":1,"nativeScenarioSelection":1,"criterionChecks":5,"portfolioCriteria":4,"plannerRecordProof":10,"scenarioWorkLease":1},"expectedControlReports":18,"preservedC16Outcomes":31,"identityProjectionOracles":9,"nameFilter":null,"mechanism":"criteria resolveMany selects the complete canonical batch only inside an exact private live Finance work lease; unchanged logical guards precede selection, absent retains full original fences, lost or invalid lease denies without replay; original C23 native crossing remains","callbackIdentity":"private checks require one completed callback, original rules.evaluate receiver, unchanged hook/registry/evaluate/binding and true observer egress; no observer can supply checks","assertions":"whole-file cases contract, C08 projection, Portfolio, scenario lookup, native scenario selection and comparison criterion observation controls; observed test and assertion totals require actual footers","casesControlsMs":{"cooperativePerTest":12000,"bunPerTest":15000,"declaredTests":7,"nominalSum":105000,"process":120000,"parent":180000},"projectionControlsMs":{"inheritedC14":{"cooperativePerTest":110000,"bunPerTest":120000,"selectedTests":2},"inheritedC15":{"cooperativePerTest":18000,"bunPerTest":20000,"selectedTests":2},"retainedC16":{"cooperativePerTest":8000,"bunPerTest":10000,"selectedTests":1},"selectedTests":5,"nominalSum":290000,"process":300000,"parent":360000},"portfolioControlsMs":{"inheritedCooperative":[12000,12000],"inheritedBun":[15000,15000],"addedCooperative":18000,"addedBun":20000,"declaredTests":3,"nominalSum":50000,"process":120000,"parent":180000},"scenarioControlsMs":{"cooperative":18000,"bun":20000,"declaredTests":1,"internalInvocations":14,"nominalSum":20000,"process":45000,"parent":60000},"nativeScenarioControlsMs":{"cooperative":18000,"bun":20000,"declaredTests":1,"nominalSum":20000,"process":45000,"parent":60000},"criterionChecksControlsMs":{"inheritedCooperative":[12000,12000],"inheritedBun":[15000,15000],"addedCooperative":[50000,50000,240000],"addedBun":[60000,60000,270000],"declaredTests":5,"nominalSum":420000,"process":450000,"parent":510000},"portfolioCriteriaControlsMs":{"cooperativePerTest":105000,"bunPerTest":120000,"declaredTests":4,"process":600000,"parent":660000},"plannerRecordProofControlsMs":{"declaredTests":10,"isolatedChildren":6,"process":600000,"parent":660000},"scenarioWorkLeaseControlsMs":{"declaredParentTests":1,"isolatedChildTests":1,"childCooperative":105000,"childBun":120000,"childProcess":135000,"childKill":1000,"childStreamBytes":1048576,"parentBun":150000,"process":180000,"parent":240000},"typecheckMs":{"process":240000,"parent":300000},"guardsMs":{"defaultProcess":180000,"parent":600000},"snapshotOverlays":[".ci-run.json","apps/cli/test/sucafina-proof-verification.test.ts"]}}
+2026-11-28T18:27:39.0641394Z {"gate":"fetch source parent","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","command":["git","fetch","--no-tags","--depth=2","origin","d31ede7e5f5be540f1d59342462f0abec1a76c15"],"cwd":".","exitCode":0,"durationMs":405,"stdoutTruncated":false,"stderrTruncated":false}
+2026-11-28T18:27:39.0643113Z From https://github.com/gustavomhss/Orchestra-SF
+2026-11-28T18:27:39.0643657Z  * branch              d31ede7e5f5be540f1d59342462f0abec1a76c15 -> FETCH_HEAD
+2026-11-28T18:27:39.0643966Z 
+2026-11-28T18:27:39.0683393Z {"gate":"snapshot identity","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","command":["git","rev-parse","HEAD"],"cwd":".","exitCode":0,"durationMs":4,"stdoutTruncated":false,"stderrTruncated":false}
+2026-11-28T18:27:39.0686172Z d31ede7e5f5be540f1d59342462f0abec1a76c15
+2026-11-28T18:27:39.0686558Z 
+2026-11-28T18:27:39.0903939Z {"gate":"source identity","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","command":["git","show","-s","--format=%H%n%T","HEAD^"],"cwd":".","exitCode":0,"durationMs":22,"stdoutTruncated":false,"stderrTruncated":false}
+2026-11-28T18:27:39.0905642Z ff1dc37ddd004ee35b53170c41c4d1fdc56866d3
+2026-11-28T18:27:39.0906030Z 05155baf56c3e9a6e52c88d9387855f72815cf14
+2026-11-28T18:27:39.0906232Z 
+2026-11-28T18:27:39.0992810Z {"gate":"reviewed source blobs","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","files":[{"path":"modules/sucafina/Sucafinav1/product/decisions/current-choice-preview.ts","sha":"1017609000bdbdb39fc0510b045dc6dfde371faf"},{"path":"modules/sucafina/Sucafinav1/product/integration/source-lifecycle.ts","sha":"b7de9404461591ce0162d496ec917a47fb72a479"},{"path":"modules/sucafina/Sucafinav1/runtime/local-store.ts","sha":"91413a24723c27cc5102368c3fe9a6090d9cdcea"},{"path":"apps/cli/src/sucafina-product/planner-calculation-root.ts","sha":"244d46ee41e9ce288a7260938174a57161137bab"},{"path":"modules/sucafina/Sucafinav1/product/integration/source-inventory.ts","sha":"eac8e0b28e591b7cc50ef5cb7fb1ebe768526509"},{"path":"modules/sucafina/Sucafinav1/product/integration/source-projections.ts","sha":"ccc5ea87046144843e1751b1288e907974d24ca5"},{"path":"modules/sucafina/Sucafinav1/product/host-binding/acl-state-authorize.ts","sha":"f183dd1049ef205c38395bda99c83efa8eddc80a"},{"path":"modules/sucafina/Sucafinav1/product/integration/product-authority.ts","sha":"dc483ab92936e410f529bf5c5d2bd52fbc6ffffb"},{"path":"modules/sucafina/Sucafinav1/product/host-binding/state-provider.ts","sha":"6287eedc5387f5e7495963a12364bc31157a7789"},{"path":"modules/sucafina/Sucafinav1/runtime/contract.ts","sha":"b3bcbd8e9842ce3e8f966eb7e988474e3ba3f149"},{"path":"modules/sucafina/Sucafinav1/test/product/wp10/integration/c08-snapshot-projection.test.ts","sha":"6bef21db9129db064b018f5f0bf632306e3a16ec"},{"path":"modules/sucafina/Sucafinav1/product/host-binding/captured-context-identity.ts","sha":"11661b32f4dc782558b39902c0f396145cbe8a4a"},{"path":"modules/sucafina/Sucafinav1/product/decisions/portfolio-selection.ts","sha":"44cff7d70fca11ca022f863d7811b9a2610186fd"},{"path":"modules/sucafina/Sucafinav1/test/product/wp10/integration/cases-read-contract.test.ts","sha":"b6938565cb8b468a454178688ea88a4ec88da9fa"},{"path":"modules/sucafina/Sucafinav1/test/product/wp10/integration/portfolio-selection-preferences-read.test.ts","sha":"68ae48f9a039180824f5471a1de27c0ca34be088"},{"path":"modules/sucafina/Sucafinav1/product/decisions/scenario-lookup.ts","sha":"c8dd1c26b46ea7c287db80d0ca5746205e45f1ef"},{"path":"modules/sucafina/Sucafinav1/test/product/wp10/integration/scenario-lookup-selection.test.ts","sha":"1c4b73e4d170a358c0065bd674817f98edd6e86f"},{"path":"modules/sucafina/Sucafinav1/test/product/wp10/integration/scenario-candidates-native-projection.test.ts","sha":"b62d93080073964d7adc993c3a5c02277abab38a"},{"path":"modules/sucafina/Sucafinav1/product/decisions/criterion-comparison.ts","sha":"0b03c45e7288985b99914c186522bf062f9e3595"},{"path":"apps/cli/src/sucafina-product/portfolio-authority.ts","sha":"05f6f4fd963dd2746220a44ec8115ea4c0a40e1a"},{"path":"modules/sucafina/Sucafinav1/test/product/wp10/integration/criterion-comparison-preferences-read.test.ts","sha":"1f4aeea29d8b730698c64f538b6015f5ef4b874b"},{"path":"apps/cli/src/sucafina-product/portfolio-comparison-observation.ts","sha":"6c34520bf11aa42c0d42244a830bf00433894757"},{"path":"modules/sucafina/Sucafinav1/test/product/wp10/integration/sensitivity-observation-fixture.ts","sha":"120f4169cec2e5e82a961399230476a83a5425b7"},{"path":"modules/sucafina/Sucafinav1/test/product/wp10/integration/composition-test-deadline.ts","sha":"3eb140557b597156baf52578d8981d332e52aef3"},{"path":"apps/cli/src/sucafina-product/portfolio-services.ts","sha":"ee6a5c7a9476ce1786d3532985571f7097becc35"},{"path":"packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts","sha":"8441167f6857c6517db863f353cc9a158a153b7f"},{"path":"apps/cli/src/sucafina-product/planner-record-proof-scope.ts","sha":"5d28257b3867825adee4fc09e10f996f6fcacbab"},{"path":"apps/cli/src/sucafina-product/finance-pair-observation.ts","sha":"ae9f30104fab5f16413c6409f4b85f5b9cb4872c"},{"path":"apps/cli/src/sucafina-product/business-services.ts","sha":"52b19af5ce623b92190df013351295e0a56305d7"},{"path":"apps/cli/src/sucafina-product/portfolio-comparison-scope.ts","sha":"a36e7efc3709dc03ef30be2c923efeb698ecde7d"},{"path":"modules/sucafina/Sucafinav1/test/product/wp10/integration/portfolio-criteria-invocation.test.ts","sha":"abcf80346b94fe2dd5fa727b3aba212b21dd4a1d"},{"path":"modules/sucafina/Sucafinav1/test/product/wp10/integration/planner-record-proof-scope.test.ts","sha":"3fa4b1344593e40d830f1abb1d92e43cf90a56a1"},{"path":"modules/sucafina/Sucafinav1/test/product/wp10/integration/planner-record-proof-wiring.test.ts","sha":"1ffa2d55d2fee0b1d02d0c4311b13e54030b3c77"},{"path":"modules/sucafina/Sucafinav1/test/product/wp10/integration/planner-record-proof-admission.test.ts","sha":"175c580509bf0363f709eeb272ab8cf2213482ba"},{"path":"apps/cli/test/fixture/sucafina-planner-record-admission.test.ts","sha":"c6f206095a855f9e2a967c66764cc750ac451f60"},{"path":"apps/cli/test/fixture/sucafina-planner-record-wiring.test.ts","sha":"699c7ca4793d46ed5a90d880a6d8412ab19cd79d"},{"path":"apps/cli/test/sucafina-planner-scenario-work.test.ts","sha":"0dd289777e88e2a344bff30989bbe78322db4c9e"},{"path":"apps/cli/test/fixture/sucafina-planner-scenario-work.test.ts","sha":"b1f9ffd23c41ae9857b6cd79f538bb717a3abf11"}],"expectedGroups":13,"expectedCommands":19,"functionalProcessesLaunched":9,"staticDeclarationSites":{"casesContract":7,"projection":5,"portfolioSelection":3,"scenarioLookup":1,"nativeScenarioSelection":1,"criterionChecks":5,"portfolioCriteria":4,"plannerRecordProof":10,"scenarioWorkLease":1},"expectedControlReports":18}
+2026-11-28T18:27:39.1016167Z (pass) snapshot identifies the exact reviewed product source and tree [453.27ms]
+2026-11-28T18:27:39.1018436Z {"verification":"sf613-c24-planner-scenario-work-focal","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","historicalCompositionBase":"4b62fa9f8ef2e29d1b0e2470045c459487b9c0cc"}
+2026-11-28T18:27:39.6301009Z {"gate":"complete cases read-set contract whole-file","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","command":["/home/runner/.bun/bin/bun","test","./test/product/wp10/integration/cases-read-contract.test.ts"],"cwd":"modules/sucafina/Sucafinav1","exitCode":0,"durationMs":531,"stdoutTruncated":false,"stderrTruncated":false}
+2026-11-28T18:27:39.6305521Z (pass) complete cases read-set preserves original guards and late case lookups [532.76ms]
+2026-11-28T18:27:39.6306475Z bun test v1.3.14 (0d9b296a)
+2026-11-28T18:27:39.6306801Z 
+2026-11-28T18:27:39.6307259Z test/product/wp10/integration/cases-read-contract.test.ts:
+2026-11-28T18:27:39.6308585Z (pass) Cases declaration preserves callback identity and both consumers' late opaque guards and IDs [12.33ms]
+2026-11-28T18:27:39.6310240Z (pass) C08 cases read-set clones the complete reachable graph and detaches every admission [35.75ms]
+2026-11-28T18:27:39.6311666Z (pass) C08 cases read-set keeps opaque context, callback, namespace and map fallback [24.02ms]
+2026-11-28T18:27:39.6313203Z (pass) C08 cases read-set preserves every reachable clone error and callback exception without replay [22.02ms]
+2026-11-28T18:27:39.6314985Z (pass) C08 cases read-set retains admission and egress authority around asynchronous callbacks [19.24ms]
+2026-11-28T18:27:39.6316594Z (pass) Baseline cases reads preserve late IDs, two fresh admissions, revocation and cancellation [82.34ms]
+2026-11-28T18:27:39.6318230Z (pass) Criterion cases reads preserve late IDs, two fresh admissions, revocation and cancellation [104.93ms]
+2026-11-28T18:27:39.6319009Z 
+2026-11-28T18:27:39.6319194Z  7 pass
+2026-11-28T18:27:39.6319549Z  0 fail
+2026-11-28T18:27:39.6319926Z  843 expect() calls
+2026-11-28T18:27:39.6320464Z Ran 7 tests across 1 file. [519.00ms]
+2026-11-28T18:27:39.6320825Z 
+2026-11-28T18:27:39.6323466Z {"verification":"sf613-c24-planner-scenario-work-focal","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","historicalCompositionBase":"4b62fa9f8ef2e29d1b0e2470045c459487b9c0cc"}
+2026-11-28T18:27:41.5818616Z {"gate":"C14/C15/C16/C17 snapshot projection and closed case selection","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","command":["/home/runner/.bun/bin/bun","test","./test/product/wp10/integration/c08-snapshot-projection.test.ts"],"cwd":"modules/sucafina/Sucafinav1","exitCode":0,"durationMs":1950,"stdoutTruncated":false,"stderrTruncated":false}
+2026-11-28T18:27:41.5821500Z bun test v1.3.14 (0d9b296a)
+2026-11-28T18:27:41.5827144Z SF_C14_SNAPSHOT_CONTROL {"scenario":"complete-product-and-fresh-authorization","qualification":false,"outcomes":[{"mode":"readonly","callbacks":3,"authentication":18,"opaqueAuthorizationSnapshots":2},{"mode":"preimage","callbacks":3,"authentication":18,"opaqueAuthorizationSnapshots":2},{"mode":"top-level","callbacks":3,"authentication":18,"opaqueAuthorizationSnapshots":2}],"subsequentPreferenceVersion":2,"createIdReceiver":"original mutable C08 input","projector":"installed original","limit":"top-level stays full; no parse count, domain-size ratio or performance qualification"}
+2026-11-28T18:27:41.5840062Z SF_C14_SNAPSHOT_CONTROL {"scenario":"opaque-equivalence-and-live-refusal","qualification":false,"outcomes":[{"scenario":"readonly-projected-drift","callbacks":0,"authentication":3,"replacementCalls":0},{"scenario":"readonly-opaque-drift","callbacks":1,"authentication":6,"replacementCalls":1},{"scenario":"preimage-projected-drift","callbacks":0,"authentication":3,"replacementCalls":0},{"scenario":"preimage-opaque-drift","callbacks":1,"authentication":6,"replacementCalls":1},{"scenario":"readonly-source-checks-projected-drift","callbacks":0,"authentication":3,"replacementCalls":0},{"scenario":"readonly-source-checks-opaque-drift","callbacks":1,"authentication":6,"replacementCalls":1},{"scenario":"source-accessor-full-fallback","callbacks":1},{"scenario":"driver-drift-before-body","callbacks":0,"authentication":0},{"scenario":"CurrentChoice-scoped-full-fallback","callbacks":2,"authentication":18},{"scenario":"real-authority-revoked-after-body","callbacks":1,"authentication":6},{"scenario":"callback-error-without-replay-or-poison","callbacks":1},{"scenario":"request-abort-after-body","callbacks":1,"authentication":3},{"scenario":"caught-nested-write-still-poisons-owner","callbacks":1},{"scenario":"early-prototype-full","callbacks":1,"authentication":6},{"scenario":"late-prototype-projected","callbacks":0,"authentication":3},{"scenario":"late-prototype-opaque","callbacks":1,"authentication":6},{"scenario":"opaque-native-driver-full-fallback","callbacks":2}],"limit":"functional route and refusal evidence only; no latency, parse-count or clean Analytics claim"}
+2026-11-28T18:27:41.5853450Z SF_C15_SELECTION_CONTROL {"scenario":"whole-graphs-and-shape","qualification":false,"outcomes":[{"mode":"readonly","namespace":"cases","callbacks":3,"authentication":18},{"mode":"readonly","namespace":"preferences","callbacks":3,"authentication":18},{"mode":"preimage","namespace":"cases","callbacks":3,"authentication":18},{"mode":"preimage","namespace":"preferences","callbacks":3,"authentication":18}],"aliases":"custom full path retained; each selected callback receives its own graph","limit":"native structural copy and functional composition; no latency or current Analytics result"}
+2026-11-28T18:27:41.5873618Z SF_C15_SELECTION_CONTROL {"scenario":"shape-precedence-and-drift","qualification":false,"outcomes":[{"scenario":"readonly-cases-narrow-drift","callbacks":0,"authentication":3,"outcome":"refused before callback"},{"scenario":"readonly-preferences-narrow-drift","callbacks":0,"authentication":3,"outcome":"refused before callback"},{"scenario":"preimage-cases-narrow-drift","callbacks":0,"authentication":3,"outcome":"refused before callback"},{"scenario":"preimage-preferences-narrow-drift","callbacks":0,"authentication":3,"outcome":"refused before callback"},{"scenario":"active-source-checks-narrow-drift","callbacks":0,"authentication":3,"outcome":"refused before callback"},{"scenario":"narrow-second-authorization-drift","callbacks":1,"authentication":6,"outcome":"returned body withheld"},{"scenario":"case-precedence","callbacks":null,"authentication":6,"outcome":"factory callback returned; not wrapped to count"},{"scenario":"namespace-mismatch","callbacks":1,"authentication":6,"outcome":"original full fallback and selection order"},{"scenario":"late-registration","callbacks":1,"authentication":6,"outcome":"original full fallback and selection order"},{"scenario":"invalid-map","callbacks":0,"authentication":3,"outcome":"original invalid-product-state"},{"scenario":"invalid-version","callbacks":0,"authentication":3,"outcome":"original invalid-product-state"},{"scenario":"invalid-additive","callbacks":0,"authentication":3,"outcome":"original invalid-product-state"},{"scenario":"legacy","callbacks":1,"authentication":6,"outcome":"original legacy normalization"},{"scenario":"throw-sentinel","callbacks":1,"authentication":9,"outcome":"original exception; next child remains usable"},{"scenario":"throw-undefined","callbacks":1,"authentication":9,"outcome":"original exception; next child remains usable"}],"limit":"narrow admission is proven by behavior; C14 preserves write poison, wrappers, abort and opaque stores"}
+2026-11-28T18:27:41.5915458Z SF_C16_SELECTION_CONTROL {"scenario":"closed-case-factories","qualification":false,"outcomes":[{"scenario":"case-readonly-fresh-values","authentication":18,"outcome":"same values and metadata; independent copies; both real authorizations"},{"scenario":"case-readonly-c16Missing","authentication":12,"outcome":"closed factory matches the original full fallback"},{"scenario":"case-readonly-c16Malformed","authentication":12,"outcome":"closed factory matches the original full fallback"},{"scenario":"case-preimage-fresh-values","authentication":18,"outcome":"same values and metadata; independent copies; both real authorizations"},{"scenario":"case-preimage-c16Missing","authentication":12,"outcome":"closed factory matches the original full fallback"},{"scenario":"case-preimage-c16Malformed","authentication":12,"outcome":"closed factory matches the original full fallback"},{"scenario":"identity-readonly-fresh-values","authentication":18,"outcome":"same values and metadata; independent copies; both real authorizations"},{"scenario":"identity-readonly-c16Missing","authentication":12,"outcome":"closed factory matches the original full fallback"},{"scenario":"identity-readonly-c16Malformed","authentication":12,"outcome":"closed factory matches the original full fallback"},{"scenario":"identity-preimage-fresh-values","authentication":18,"outcome":"same values and metadata; independent copies; both real authorizations"},{"scenario":"identity-preimage-c16Missing","authentication":12,"outcome":"closed factory matches the original full fallback"},{"scenario":"identity-preimage-c16Malformed","authentication":12,"outcome":"closed factory matches the original full fallback"},{"scenario":"case-first-prototype","authentication":3,"outcome":"projected result withheld without replay"},{"scenario":"case-first-concurrent-declaration","authentication":3,"outcome":"projected result withheld without replay"},{"scenario":"case-second-prototype","authentication":6,"outcome":"projected result withheld without replay"},{"scenario":"case-second-concurrent-declaration","authentication":6,"outcome":"projected result withheld without replay"},{"scenario":"identity-first-prototype","authentication":3,"outcome":"projected result withheld without replay"},{"scenario":"identity-first-concurrent-declaration","authentication":3,"outcome":"projected result withheld without replay"},{"scenario":"identity-second-prototype","authentication":6,"outcome":"projected result withheld without replay"},{"scenario":"identity-second-concurrent-declaration","authentication":6,"outcome":"projected result withheld without replay"},{"scenario":"case-concurrent","authentication":6,"outcome":"complete fallback preserved"},{"scenario":"case-opaque-context","authentication":6,"outcome":"complete fallback preserved"},{"scenario":"case-namespace","authentication":6,"outcome":"complete fallback preserved"},{"scenario":"identity-concurrent","authentication":6,"outcome":"complete fallback preserved"},{"scenario":"identity-opaque-context","authentication":6,"outcome":"complete fallback preserved"},{"scenario":"identity-namespace","authentication":6,"outcome":"complete fallback preserved"},{"scenario":"identity-key-observed-after-first-authorization","authentication":6,"outcome":"no key read at registration, native selection or reauthorization"},{"scenario":"identity-throw-sentinel","authentication":9,"outcome":"original throw preserved; next child remains usable"},{"scenario":"identity-throw-undefined","authentication":9,"outcome":"original throw preserved; next child remains usable"},{"scenario":"identity-request-abort","authentication":3,"outcome":"original abort refuses the root"},{"scenario":"poisoned-native-root","authentication":0,"outcome":"no child result or root accepted after caught commit:true"}],"identityProjection":{"cases":["mixed-map-and-detached-readonly","mixed-map-and-detached-preimage","composed-identity-first-authorization-drift","composed-identity-second-authorization-drift","restored-codec-birth-keeps-complete-case","restored-codec-exposure-keeps-complete-case","cold-plan-birth-survives-restore-and-memo","owner-weakmap-escape-latches-across-roots","owner-als-escape-latches-across-roots"],"limit":"readonly birth/plan/owner and mixed-map oracles; preimage keeps complete cases"},"limits":"composed functional and refusal oracles; no latency or current Analytics qualification"}
+2026-11-28T18:27:41.5933287Z 
+2026-11-28T18:27:41.5933591Z test/product/wp10/integration/c08-snapshot-projection.test.ts:
+2026-11-28T18:27:41.5934562Z (pass) C14 C08 child reads preserve the complete product graph, ACL, fresh copies and both real authorizations [709.12ms]
+2026-11-28T18:27:41.5935512Z (pass) C14 projection refuses live drift and preserves opaque, scoped, abort, error and poison semantics [489.48ms]
+2026-11-28T18:27:41.5936539Z (pass) C15 whole graph selections preserve complete shape, metadata, authorization and detached values [45.36ms]
+2026-11-28T18:27:41.5937408Z (pass) C15 selections refuse drift and preserve invalid, legacy, late and competing read decisions [58.28ms]
+2026-11-28T18:27:41.5938445Z (pass) C16 closed case factories preserve selection, fallback, late observations and readonly fences [121.97ms]
+2026-11-28T18:27:41.5938888Z 
+2026-11-28T18:27:41.5938988Z  5 pass
+2026-11-28T18:27:41.5939197Z  0 fail
+2026-11-28T18:27:41.5939406Z  757 expect() calls
+2026-11-28T18:27:41.5939742Z Ran 5 tests across 1 file. [1.93s]
+2026-11-28T18:27:41.5939937Z 
+2026-11-28T18:27:41.5940521Z (pass) C14/C15/C16/C17 C08 projection and closed case selection preserve authorization and full-path equivalence [1951.62ms]
+2026-11-28T18:27:41.5942344Z {"verification":"sf613-c24-planner-scenario-work-focal","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","historicalCompositionBase":"4b62fa9f8ef2e29d1b0e2470045c459487b9c0cc"}
+2026-11-28T18:28:28.2120998Z {"gate":"CLI package typecheck","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","command":["/home/runner/.bun/bin/bun","run","typecheck"],"cwd":"apps/cli","exitCode":0,"durationMs":46628,"stdoutTruncated":false,"stderrTruncated":false}
+2026-11-28T18:28:28.2124006Z (pass) the CLI package preserves its original types [46629.67ms]
+2026-11-28T18:28:28.2124956Z $ tsgo --noEmit
+2026-11-28T18:28:28.2125202Z 
+2026-11-28T18:28:28.2199004Z {"verification":"sf613-c24-planner-scenario-work-focal","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","historicalCompositionBase":"4b62fa9f8ef2e29d1b0e2470045c459487b9c0cc"}
+2026-11-28T18:29:09.6347588Z {"gate":"Sucafina package typecheck","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","command":["/home/runner/.bun/bin/bun","run","typecheck"],"cwd":"modules/sucafina/Sucafinav1","exitCode":0,"durationMs":41421,"stdoutTruncated":false,"stderrTruncated":false}
+2026-11-28T18:29:09.6351152Z (pass) the Sucafina package preserves its original types [41423.32ms]
+2026-11-28T18:29:09.6351891Z $ tsgo --noEmit
+2026-11-28T18:29:09.6352201Z 
+2026-11-28T18:29:09.6366512Z {"verification":"sf613-c24-planner-scenario-work-focal","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","historicalCompositionBase":"4b62fa9f8ef2e29d1b0e2470045c459487b9c0cc"}
+2026-11-28T18:29:09.6421536Z {"gate":"inspect history completeness","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","command":["git","rev-parse","--is-shallow-repository"],"cwd":".","exitCode":0,"durationMs":5,"stdoutTruncated":false,"stderrTruncated":false}
+2026-11-28T18:29:09.6424706Z true
+2026-11-28T18:29:09.6425194Z 
+2026-11-28T18:29:41.9618493Z {"gate":"fetch current dev and source ancestry","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","command":["git","fetch","--no-tags","--unshallow","origin","+refs/heads/dev:refs/remotes/origin/dev","d31ede7e5f5be540f1d59342462f0abec1a76c15"],"cwd":".","exitCode":0,"durationMs":32320,"stdoutTruncated":false,"stderrTruncated":false}
+2026-11-28T18:29:41.9622833Z From https://github.com/gustavomhss/Orchestra-SF
+2026-11-28T18:29:41.9623866Z  * [new branch]            dev        -> origin/dev
+2026-11-28T18:29:41.9624985Z  * branch                  d31ede7e5f5be540f1d59342462f0abec1a76c15 -> FETCH_HEAD
+2026-11-28T18:29:41.9625553Z 
+2026-11-28T18:29:41.9660196Z {"gate":"current dev identity","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","command":["git","rev-parse","--verify","refs/remotes/origin/dev^{commit}"],"cwd":".","exitCode":0,"durationMs":4,"stdoutTruncated":false,"stderrTruncated":false}
+2026-11-28T18:29:41.9662636Z c0bc0f22a4f2f5a2bdfa64407cd35769fd877886
+2026-11-28T18:29:41.9662867Z 
+2026-11-28T18:29:41.9752422Z {"gate":"actual guard merge base","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","command":["git","merge-base","HEAD","origin/dev"],"cwd":".","exitCode":0,"durationMs":9,"stdoutTruncated":false,"stderrTruncated":false}
+2026-11-28T18:29:41.9753896Z 490a1e1352081d28c0eb22afcd05fffea8b5323f
+2026-11-28T18:29:41.9754116Z 
+2026-11-28T18:29:41.9755945Z {"gate":"guard ancestry","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","dev":"c0bc0f22a4f2f5a2bdfa64407cd35769fd877886","mergeBase":"490a1e1352081d28c0eb22afcd05fffea8b5323f","historicalCompositionBase":"4b62fa9f8ef2e29d1b0e2470045c459487b9c0cc","command":"bun run check:guards --base origin/dev --json"}
+2026-11-28T18:29:45.2932306Z {"gate":"canonical guardrails","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","command":["/home/runner/.bun/bin/bun","run","check:guards","--base","origin/dev","--json"],"cwd":".","exitCode":0,"durationMs":3318,"stdoutTruncated":false,"stderrTruncated":false}
+2026-11-28T18:29:45.2935776Z (pass) canonical guards use current origin dev and its actual merge base [35658.46ms]
+2026-11-28T18:29:45.3030831Z {"base":"490a1e1352081d28c0eb22afcd05fffea8b5323f","bootstrap":false,"rules":78,"files":862,"findings":[{"rule":"test-globalthis","severity":"warn","path":"modules/sucafina/Sucafinav1/test/product/wp10/integration/coverage-case-selection.test.ts","line":89,"message":"Test assigns to globalThis. Exercise the real implementation or inject a dependency; patch the global only when nothing else works.","excerpt":"    globalThis.structuredClone = (value, options) => {","match":[4,33]},{"rule":"test-globalthis","severity":"warn","path":"modules/sucafina/Sucafinav1/test/product/wp10/integration/coverage-case-selection.test.ts","line":95,"message":"Test assigns to globalThis. Exercise the real implementation or inject a dependency; patch the global only when nothing else works.","excerpt":"    finally { globalThis.structuredClone = original }","match":[14,43]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-analytics-acquisition.spec.ts","line":110,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"      }, { timeout: 60_000 })","match":[9,28]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-analytics-acquisition.spec.ts","line":218,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"      }, { timeout: 60_000 })","match":[9,28]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts","line":13,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  analyticsTest.setTimeout(780_000)","match":[16,34]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts","line":14,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  page.setDefaultTimeout(20_000)","match":[7,31]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts","line":72,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  const previewResponse = page.waitForResponse((response) => isOperation(response.request(), \"decision-portfolio-preview\"), { timeout: 60_000 })","match":[124,143]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts","line":89,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  const repeatedPreview = page.waitForResponse((response) => isOperation(response.request(), \"decision-portfolio-preview\"), { timeout: 60_000 })","match":[124,143]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts","line":98,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  const recordedResponse = page.waitForResponse((response) => isOperation(response.request(), \"decision-portfolio-evaluate\"), { timeout: 60_000 })","match":[126,145]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts","line":156,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  }, { timeout: 60_000 }).then(async (response) => ({ response, body: object(await response.json()) }))","match":[5,24]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts","line":203,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  const evaluatedResponse = page.waitForResponse((response) => isOperation(response.request(), \"decision-sensitivity-evaluate\"), { timeout: 120_000 })","match":[129,149]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts","line":438,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  const response = page.waitForResponse((entry) => new URL(entry.url()).searchParams.get(\"sf\") === \"bi-options\", { timeout: 60_000 })","match":[113,132]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts","line":444,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  analyticsTest.setTimeout(660_000)","match":[16,34]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts","line":445,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  page.setDefaultTimeout(20_000)","match":[7,31]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts","line":471,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  const financialResponse = page.waitForResponse((response) => new URL(response.url()).searchParams.get(\"sf\") === \"bi-data\", { timeout: 60_000 })","match":[125,144]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts","line":486,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  const readData = page.waitForResponse((response) => new URL(response.url()).searchParams.get(\"sf\") === \"bi-data\", { timeout: 60_000 })","match":[116,135]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts","line":527,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"    const sourceResponse = page.waitForResponse((response) => new URL(response.url()).searchParams.get(\"sf\") === \"bi-source\", { timeout: 60_000 })","match":[126,145]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts","line":617,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"    }, { timeout: 60_000 })","match":[7,26]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts","line":662,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  }, { timeout: 60_000 }).then(async (response) => ({ response, body: await response.json().then(","match":[5,24]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-collab.spec.ts","line":20,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  collabTest.setTimeout(900_000)","match":[13,31]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-collab.spec.ts","line":21,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  page.setDefaultTimeout(20_000)","match":[7,31]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-collab.spec.ts","line":103,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"      \"/api/ui/pages/CAP18?\" + new URLSearchParams({ year: String(installation.year), version: versionId }), { timeout: 40_000 })","match":[109,128]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-collab.spec.ts","line":142,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"      expect(surface).toHaveAttribute(\"data-sf-phase\", \"reviewing\", { timeout: 90_000 }),","match":[68,87]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-collab.spec.ts","line":263,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  waveFourTest.setTimeout(600_000)","match":[15,33]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-collab.spec.ts","line":264,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  page.setDefaultTimeout(20_000)","match":[7,31]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-reviews.spec.ts","line":66,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  }, { timeout: 40_000 }).then(async (response) => {","match":[5,24]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-reviews.spec.ts","line":79,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"      const reread = await page.request.fetch(response.request(), { timeout: 40_000 })","match":[66,85]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-reviews.spec.ts","line":101,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  await expect(root.locator(\".sf-state-panel\").first()).toHaveAttribute(\"data-sf-state\", selected.state, { timeout: 40_000 })","match":[105,124]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-reviews.spec.ts","line":113,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"    await expect(root.locator(\".sf-state-panel\").first()).toHaveAttribute(\"data-sf-state\", \"ready\", { timeout: 40_000 })","match":[100,119]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-reviews.spec.ts","line":124,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  await expect(preview).toBeVisible({ timeout: 40_000 })","match":[36,55]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-reviews.spec.ts","line":128,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  await expect(confirmed).toBeVisible({ timeout: 40_000 })","match":[38,57]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-reviews.spec.ts","line":135,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  waveFourTest.setTimeout(420_000)","match":[15,33]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-reviews.spec.ts","line":136,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  page.setDefaultTimeout(15_000)","match":[7,31]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-reviews.spec.ts","line":153,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  await expect(initialSource).not.toHaveAttribute(\"data-sf-state\", \"loading\", { timeout: 40_000 })","match":[78,97]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-reviews.spec.ts","line":218,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  waveFourTest.setTimeout(720_000)","match":[15,33]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-reviews.spec.ts","line":219,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  page.setDefaultTimeout(15_000)","match":[7,31]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-reviews.spec.ts","line":237,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"  await expect(page.locator(\"[data-sf-agenda-preview]\")).toBeVisible({ timeout: 40_000 })","match":[69,88]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-reviews.spec.ts","line":326,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"        await expect(page.locator(\"[data-sf-comparison-compatibility]\")).toHaveAttribute(\"data-sf-comparison-compatibility\", \"compatible\", { timeout: 40_000 })","match":[139,158]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-reviews.spec.ts","line":405,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"      await expect(page.locator(\"[data-sf-comparison-compatibility]\")).toBeVisible({ timeout: 40_000 })","match":[83,102]},{"rule":"test-timeout-raised","severity":"warn","path":"packages/app-shell/e2e/sucafina/design-wave-five-reviews.spec.ts","line":437,"message":"Test timeout raised to 10s or more. Find out why it is slow instead of waiting longer.","excerpt":"        await expect(localized.locator(\"[data-sf-comparison-compatibility]\")).toBeVisible({ timeout: 40_000 })","match":[90,109]}],"errors":[],"approved":[],"touchesGuards":false}
+2026-11-28T18:29:45.3083714Z $ bun run script/guards/run.ts --base origin/dev --json
+2026-11-28T18:29:45.3083999Z 
+2026-11-28T18:29:45.3085610Z {"verification":"sf613-c24-planner-scenario-work-focal","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","historicalCompositionBase":"4b62fa9f8ef2e29d1b0e2470045c459487b9c0cc"}
+2026-11-28T18:29:45.6383559Z (pass) Portfolio selection preserves its cases and preferences read contracts [344.62ms]
+2026-11-28T18:29:45.6388580Z {"gate":"Portfolio selection cases and preferences whole-file","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","command":["/home/runner/.bun/bin/bun","test","./test/product/wp10/integration/portfolio-selection-preferences-read.test.ts"],"cwd":"modules/sucafina/Sucafinav1","exitCode":0,"durationMs":343,"stdoutTruncated":false,"stderrTruncated":false}
+2026-11-28T18:29:45.6390753Z bun test v1.3.14 (0d9b296a)
+2026-11-28T18:29:45.6391604Z SF_C19_PORTFOLIO_CASES {"schema":"sf-c19-portfolio-cases-v1","customCaptures":6,"nativeReads":9,"reachableFailures":6,"revocations":3,"mixedReads":1}
+2026-11-28T18:29:45.6392322Z 
+2026-11-28T18:29:45.6392946Z test/product/wp10/integration/portfolio-selection-preferences-read.test.ts:
+2026-11-28T18:29:45.6393894Z (pass) Portfolio selection callback preserves its authority gate, port lookup and late selection key on custom ports [9.73ms]
+2026-11-28T18:29:45.6395273Z (pass) Portfolio selection uses fresh whole-preferences C08 reads and detects changes and revocation between comparisons [79.47ms]
+2026-11-28T18:29:45.6396301Z (pass) Portfolio selection declares cases at read, inspect and register while preserving guards and mixed reads [62.97ms]
+2026-11-28T18:29:45.6396790Z 
+2026-11-28T18:29:45.6396897Z  3 pass
+2026-11-28T18:29:45.6397109Z  0 fail
+2026-11-28T18:29:45.6397321Z  503 expect() calls
+2026-11-28T18:29:45.6397621Z Ran 3 tests across 1 file. [329.00ms]
+2026-11-28T18:29:45.6397822Z 
+2026-11-28T18:29:45.6399167Z {"verification":"sf613-c24-planner-scenario-work-focal","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","historicalCompositionBase":"4b62fa9f8ef2e29d1b0e2470045c459487b9c0cc"}
+2026-11-28T18:29:45.8725952Z (pass) Scenario lookup preserves complete candidate reads, fallback and fresh authority [234.13ms]
+2026-11-28T18:29:45.8731021Z {"gate":"Scenario lookup complete candidates whole-file","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","command":["/home/runner/.bun/bin/bun","test","./test/product/wp10/integration/scenario-lookup-selection.test.ts"],"cwd":"modules/sucafina/Sucafinav1","exitCode":0,"durationMs":233,"stdoutTruncated":false,"stderrTruncated":false}
+2026-11-28T18:29:45.8733398Z bun test v1.3.14 (0d9b296a)
+2026-11-28T18:29:45.8737296Z SF_C20_SCENARIO_LOOKUP {"schema":"sf-c20-scenario-lookup-v1","checks":["consumer-selects-complete-detached-results","opaque-wrapper-keeps-full-state","mutable-context-uses-opaque-fallback","proxy-context-uses-opaque-fallback","map-prototype-uses-opaque-fallback","request-key-remains-late-after-admission","mutable-binding-is-observed-after-admission","admission-denied-does-not-disclose","egress-revoked-does-not-disclose","abort-does-not-disclose","unmatched-getter-selected","unmatched-getter-opaque","unmatched-function-selected","unmatched-function-opaque"]}
+2026-11-28T18:29:45.8740840Z 
+2026-11-28T18:29:45.8741161Z test/product/wp10/integration/scenario-lookup-selection.test.ts:
+2026-11-28T18:29:45.8742009Z (pass) Scenario lookup selects the complete candidate graph and retains late reads, fallback and fresh authority [44.91ms]
+2026-11-28T18:29:45.8742769Z 
+2026-11-28T18:29:45.8742942Z  1 pass
+2026-11-28T18:29:45.8743277Z  0 fail
+2026-11-28T18:29:45.8743632Z  147 expect() calls
+2026-11-28T18:29:45.8743999Z Ran 1 test across 1 file. [222.00ms]
+2026-11-28T18:29:45.8744210Z 
+2026-11-28T18:29:45.8745955Z {"verification":"sf613-c24-planner-scenario-work-focal","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","historicalCompositionBase":"4b62fa9f8ef2e29d1b0e2470045c459487b9c0cc"}
+2026-11-28T18:29:46.4947506Z {"gate":"Native scenario candidates selection whole-file","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","command":["/home/runner/.bun/bin/bun","test","./test/product/wp10/integration/scenario-candidates-native-projection.test.ts"],"cwd":"modules/sucafina/Sucafinav1","exitCode":0,"durationMs":621,"stdoutTruncated":false,"stderrTruncated":false}
+2026-11-28T18:29:46.4951656Z (pass) Native scenario candidates retain complete results and refuse changed authority [622.39ms]
+2026-11-28T18:29:46.4952633Z bun test v1.3.14 (0d9b296a)
+2026-11-28T18:29:46.4960592Z SF_C21_NATIVE_SCENARIO_SELECTION {"schema":"sf-c21-native-scenario-selection-v1","outcomes":["native-whole-collection-readonly","composed-fresh-candidates-readonly","native-whole-collection-preimage","composed-fresh-candidates-preimage","request-key-after-first-authorize","composed-prototype-first","composed-declaration-first","composed-prototype-second","composed-declaration-second","full-fallback-mutable-context","full-fallback-wrapped-callback","full-fallback-concurrent-declaration","full-fallback-namespace","full-fallback-top-level","full-fallback-CurrentChoice-scoped","full-shape-fallback-absent","full-shape-fallback-own-undefined","full-shape-fallback-array","empty-collection-is-a-real-selection"],"contexts":["readonly","preimage"],"originalProjectionControlsPreserved":5,"claim":"physical child selection and fallback only; no installed latency measurement"}
+2026-11-28T18:29:46.4966273Z 
+2026-11-28T18:29:46.4966672Z test/product/wp10/integration/scenario-candidates-native-projection.test.ts:
+2026-11-28T18:29:46.4967494Z (pass) C21 native scenario candidates retain the whole result graph and installed selection fences [135.19ms]
+2026-11-28T18:29:46.4968041Z 
+2026-11-28T18:29:46.4968216Z  1 pass
+2026-11-28T18:29:46.4968564Z  0 fail
+2026-11-28T18:29:46.4968797Z  157 expect() calls
+2026-11-28T18:29:46.4969326Z Ran 1 test across 1 file. [600.00ms]
+2026-11-28T18:29:46.4969614Z 
+2026-11-28T18:29:46.4971384Z {"verification":"sf613-c24-planner-scenario-work-focal","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","historicalCompositionBase":"4b62fa9f8ef2e29d1b0e2470045c459487b9c0cc"}
+2026-11-28T18:34:53.0193775Z {"gate":"Comparison criterion observation whole-file","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","command":["/home/runner/.bun/bin/bun","test","./test/product/wp10/integration/criterion-comparison-preferences-read.test.ts"],"cwd":"modules/sucafina/Sucafinav1","exitCode":0,"durationMs":306523,"stdoutTruncated":false,"stderrTruncated":false}
+2026-11-28T18:34:53.0196595Z bun test v1.3.14 (0d9b296a)
+2026-11-28T18:34:53.0197822Z (pass) Comparison criterion observation preserves native admission, original fallback and fresh authority [306524.97ms]
+2026-11-28T18:34:53.0199714Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-setup","state":"started","elapsedMs":0}
+2026-11-28T18:34:53.0202062Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-setup","state":"returned","phaseMs":19,"elapsedMs":19,"aborted":false}
+2026-11-28T18:34:53.0204667Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"started","elapsedMs":19}
+2026-11-28T18:34:53.0206483Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"returned","phaseMs":4,"elapsedMs":24,"aborted":false}
+2026-11-28T18:34:53.0207726Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"started","elapsedMs":24}
+2026-11-28T18:34:53.0209375Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"returned","phaseMs":4,"elapsedMs":28,"aborted":false}
+2026-11-28T18:34:53.0210596Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"started","elapsedMs":28}
+2026-11-28T18:34:53.0211855Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"returned","phaseMs":2,"elapsedMs":30,"aborted":false}
+2026-11-28T18:34:53.0213072Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"started","elapsedMs":30}
+2026-11-28T18:34:53.0214240Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"returned","phaseMs":2,"elapsedMs":32,"aborted":false}
+2026-11-28T18:34:53.0215725Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"started","elapsedMs":32}
+2026-11-28T18:34:53.0217119Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"returned","phaseMs":2,"elapsedMs":34,"aborted":false}
+2026-11-28T18:34:53.0218173Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"started","elapsedMs":34}
+2026-11-28T18:34:53.0220034Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"returned","phaseMs":1,"elapsedMs":35,"aborted":false}
+2026-11-28T18:34:53.0222006Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"started","elapsedMs":35}
+2026-11-28T18:34:53.0223121Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"returned","phaseMs":2,"elapsedMs":37,"aborted":false}
+2026-11-28T18:34:53.0225501Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"started","elapsedMs":37}
+2026-11-28T18:34:53.0227365Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"returned","phaseMs":2,"elapsedMs":39,"aborted":false}
+2026-11-28T18:34:53.0228498Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"started","elapsedMs":39}
+2026-11-28T18:34:53.0229591Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"returned","phaseMs":2,"elapsedMs":41,"aborted":false}
+2026-11-28T18:34:53.0230887Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"started","elapsedMs":41}
+2026-11-28T18:34:53.0231977Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"returned","phaseMs":2,"elapsedMs":43,"aborted":false}
+2026-11-28T18:34:53.0233009Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"started","elapsedMs":43}
+2026-11-28T18:34:53.0234085Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"returned","phaseMs":2,"elapsedMs":44,"aborted":false}
+2026-11-28T18:34:53.0236033Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"started","elapsedMs":44}
+2026-11-28T18:34:53.0237430Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"returned","phaseMs":2,"elapsedMs":46,"aborted":false}
+2026-11-28T18:34:53.0238540Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"started","elapsedMs":46}
+2026-11-28T18:34:53.0240420Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"controlled-read","state":"returned","phaseMs":1,"elapsedMs":47,"aborted":false}
+2026-11-28T18:34:53.0242309Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"native-setup","state":"started","elapsedMs":47}
+2026-11-28T18:34:53.0243911Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"native-setup","state":"returned","phaseMs":7078,"elapsedMs":7126,"aborted":false}
+2026-11-28T18:34:53.0246414Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"single-criterion-data","state":"started","elapsedMs":7228}
+2026-11-28T18:34:53.0248613Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"single-criterion-data","state":"returned","phaseMs":3370,"elapsedMs":10598,"aborted":false}
+2026-11-28T18:34:53.0250606Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"native-bind","state":"started","elapsedMs":10598}
+2026-11-28T18:34:53.0252535Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"native-bind","state":"returned","phaseMs":13410,"elapsedMs":24008,"aborted":false}
+2026-11-28T18:34:53.0254311Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"native-read","state":"started","elapsedMs":24009}
+2026-11-28T18:34:53.0256489Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"native-read","state":"returned","phaseMs":8654,"elapsedMs":32663,"aborted":false}
+2026-11-28T18:34:53.0258359Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"native-method-drift-read","state":"started","elapsedMs":32664}
+2026-11-28T18:34:53.0260326Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"native-method-drift-read","state":"returned","phaseMs":4294,"elapsedMs":36958,"aborted":false}
+2026-11-28T18:34:53.0262418Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"native-authority-revocation-read","state":"started","elapsedMs":36958}
+2026-11-28T18:34:53.0264919Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-single","phase":"native-authority-revocation-read","state":"returned","phaseMs":4279,"elapsedMs":41238,"aborted":false}
+2026-11-28T18:34:53.0270886Z SF_C22_COMPARISON_CRITERIA_OBSERVATION {"schema":"sf-c22-comparison-criteria-observation-v2","scenario":"single-criterion-and-protocol","qualification":false,"singleCriterion":{"bindingBatches":3,"readBatches":2,"nativeScope":true},"outcomes":["absent-opt-in-order-and-receiver","single-work-private-checks","no-work","refused-after-work","double-work","late-work","hook-drift","registry-drift","method-drift","binding-drift","throw-undefined-not-converted-or-replayed","original-check-status","native-single-criterion-post-proof-and-durable-bind","native-evaluator-identity-drift","native-authority-revoked-after-batch"]}
+2026-11-28T18:34:53.0274900Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-multiple","phase":"native-setup","state":"started","elapsedMs":0}
+2026-11-28T18:34:53.0277050Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-multiple","phase":"native-setup","state":"returned","phaseMs":6981,"elapsedMs":6981,"aborted":false}
+2026-11-28T18:34:53.0279144Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-multiple","phase":"multiple-rule-admission","state":"started","elapsedMs":6982}
+2026-11-28T18:34:53.0281362Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-multiple","phase":"multiple-rule-admission","state":"returned","phaseMs":2,"elapsedMs":6984,"aborted":false}
+2026-11-28T18:34:53.0283498Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-multiple","phase":"multiple-rule-read","state":"started","elapsedMs":6985}
+2026-11-28T18:34:53.0285628Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-multiple","phase":"multiple-rule-read","state":"returned","phaseMs":190,"elapsedMs":7174,"aborted":false}
+2026-11-28T18:34:53.0287649Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-multiple","phase":"multiple-case-append","state":"started","elapsedMs":7174}
+2026-11-28T18:34:53.0289749Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-multiple","phase":"multiple-case-append","state":"returned","phaseMs":6,"elapsedMs":7180,"aborted":false}
+2026-11-28T18:34:53.0291843Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-multiple","phase":"multiple-rule-registration","state":"started","elapsedMs":7180}
+2026-11-28T18:34:53.0293421Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-multiple","phase":"multiple-rule-registration","state":"returned","phaseMs":290,"elapsedMs":7471,"aborted":false}
+2026-11-28T18:34:53.0295089Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-multiple","phase":"multiple-criterion-data","state":"started","elapsedMs":7471}
+2026-11-28T18:34:53.0296296Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-multiple","phase":"multiple-criterion-data","state":"returned","phaseMs":4575,"elapsedMs":12046,"aborted":false}
+2026-11-28T18:34:53.0297459Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-multiple","phase":"multiple-native-bind","state":"started","elapsedMs":12046}
+2026-11-28T18:34:53.0298636Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-multiple","phase":"multiple-native-bind","state":"returned","phaseMs":19082,"elapsedMs":31128,"aborted":false}
+2026-11-28T18:34:53.0299798Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-multiple","phase":"multiple-native-read","state":"started","elapsedMs":31128}
+2026-11-28T18:34:53.0301004Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-multiple","phase":"multiple-native-read","state":"returned","phaseMs":12457,"elapsedMs":43585,"aborted":false}
+2026-11-28T18:34:53.0303018Z SF_C22_COMPARISON_CRITERIA_OBSERVATION {"schema":"sf-c22-comparison-criteria-observation-v2","scenario":"multiple-criteria-shared-source","qualification":false,"multipleCriteria":{"criteria":2,"sharedPlannerSources":true,"newBatchObservations":0},"outcomes":["multiple-planner-criteria-original-parallel-fallback"]}
+2026-11-28T18:34:53.0305219Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-unsupported","phase":"native-setup","state":"started","elapsedMs":0}
+2026-11-28T18:34:53.0306372Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-unsupported","phase":"native-setup","state":"returned","phaseMs":6985,"elapsedMs":6985,"aborted":false}
+2026-11-28T18:34:53.0307642Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-unsupported","phase":"unsupported-promotion","state":"started","elapsedMs":6986}
+2026-11-28T18:34:53.0309231Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-unsupported","phase":"unsupported-promotion","state":"returned","phaseMs":1689,"elapsedMs":8675,"aborted":false}
+2026-11-28T18:34:53.0310747Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-unsupported","phase":"unsupported-criterion-data","state":"started","elapsedMs":8675}
+2026-11-28T18:34:53.0312186Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-unsupported","phase":"unsupported-criterion-data","state":"returned","phaseMs":28716,"elapsedMs":37391,"aborted":false}
+2026-11-28T18:34:53.0313410Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-unsupported","phase":"unsupported-native-bind","state":"started","elapsedMs":37391}
+2026-11-28T18:34:53.0315060Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-unsupported","phase":"unsupported-native-bind","state":"returned","phaseMs":110076,"elapsedMs":147467,"aborted":false}
+2026-11-28T18:34:53.0317306Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-unsupported","phase":"unsupported-native-read","state":"started","elapsedMs":147467}
+2026-11-28T18:34:53.0319604Z SF_COMPOSITION_PHASE {"fixture":"comparison-criteria-unsupported","phase":"unsupported-native-read","state":"returned","phaseMs":73504,"elapsedMs":220971,"aborted":false}
+2026-11-28T18:34:53.0323215Z SF_C22_COMPARISON_CRITERIA_OBSERVATION {"schema":"sf-c22-comparison-criteria-observation-v2","scenario":"unsupported-planner-closure","qualification":false,"unsupportedClosure":{"bindingBatches":3,"readBatches":2,"nativeScope":false},"outcomes":["unsupported-planner-closure-complete-fallback"]}
+2026-11-28T18:34:53.0325504Z 
+2026-11-28T18:34:53.0326109Z test/product/wp10/integration/criterion-comparison-preferences-read.test.ts:
+2026-11-28T18:34:53.0327616Z (pass) Comparison binding callback preserves authority order, late result key and original return identity [4.46ms]
+2026-11-28T18:34:53.0329383Z (pass) Comparison binding read-set keeps both native observations, complete graph, fallback and fresh revocation [98.57ms]
+2026-11-28T18:34:53.0331623Z (pass) Comparison criteria observation owns the post-proof single-criterion batch and retains protocol, method and authority fences [41247.46ms]
+2026-11-28T18:34:53.0333711Z (pass) Comparison criteria observation retains original parallel evaluation for multiple Planner criteria with a shared source [43593.05ms]
+2026-11-28T18:34:53.0335867Z (pass) Comparison criteria observation preserves the complete fallback for unsupported Planner replacements [220977.57ms]
+2026-11-28T18:34:53.0336735Z 
+2026-11-28T18:34:53.0336901Z  5 pass
+2026-11-28T18:34:53.0337237Z  0 fail
+2026-11-28T18:34:53.0337614Z  287 expect() calls
+2026-11-28T18:34:53.0338107Z Ran 5 tests across 1 file. [306.48s]
+2026-11-28T18:34:53.0338439Z 
+2026-11-28T18:34:53.0341016Z {"verification":"sf613-c24-planner-scenario-work-focal","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","historicalCompositionBase":"4b62fa9f8ef2e29d1b0e2470045c459487b9c0cc"}
+2026-11-28T18:36:36.7314903Z {"gate":"4 original Portfolio criteria and sibling controls","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","command":["/home/runner/.bun/bin/bun","test","./test/product/wp10/integration/portfolio-criteria-invocation.test.ts"],"cwd":"modules/sucafina/Sucafinav1","exitCode":0,"durationMs":103709,"stdoutTruncated":false,"stderrTruncated":false}
+2026-11-28T18:36:36.7318276Z bun test v1.3.14 (0d9b296a)
+2026-11-28T18:36:36.7319535Z SF_COMPOSITION_PHASE {"fixture":"portfolio-criteria-invocation","phase":"native-fixture","state":"started","elapsedMs":0}
+2026-11-28T18:36:36.7321569Z SF_COMPOSITION_PHASE {"fixture":"portfolio-criteria-invocation","phase":"native-fixture","state":"returned","phaseMs":7277,"elapsedMs":7277,"aborted":false}
+2026-11-28T18:36:36.7323618Z SF_COMPOSITION_PHASE {"fixture":"portfolio-criteria-invocation","phase":"canonical-control","state":"started","elapsedMs":7279}
+2026-11-28T18:36:36.7325966Z SF_COMPOSITION_PHASE {"fixture":"portfolio-criteria-invocation","phase":"canonical-control","state":"returned","phaseMs":6846,"elapsedMs":14125,"aborted":false}
+2026-11-28T18:36:36.7328024Z SF_COMPOSITION_PHASE {"fixture":"portfolio-criteria-invocation","phase":"observed-invocation","state":"started","elapsedMs":14125}
+2026-11-28T18:36:36.7329584Z SF_COMPOSITION_PHASE {"fixture":"portfolio-criteria-invocation","phase":"cold-scenarios","state":"started","elapsedMs":14223}
+2026-11-28T18:36:36.7330775Z SF_COMPOSITION_PHASE {"fixture":"portfolio-criteria-invocation","phase":"cold-scenarios","state":"returned","phaseMs":6423,"elapsedMs":20646,"aborted":false}
+2026-11-28T18:36:36.7331910Z SF_COMPOSITION_PHASE {"fixture":"portfolio-criteria-invocation","phase":"warm-scenarios","state":"started","elapsedMs":20646}
+2026-11-28T18:36:36.7333051Z SF_COMPOSITION_PHASE {"fixture":"portfolio-criteria-invocation","phase":"warm-scenarios","state":"returned","phaseMs":5779,"elapsedMs":26425,"aborted":false}
+2026-11-28T18:36:36.7334332Z SF_COMPOSITION_PHASE {"fixture":"portfolio-criteria-invocation","phase":"observed-invocation","state":"returned","phaseMs":20024,"elapsedMs":34150,"aborted":false}
+2026-11-28T18:36:36.7336110Z SF_COMPOSITION_PHASE {"fixture":"portfolio-criteria-invocation","phase":"new-invocation","state":"started","elapsedMs":34150}
+2026-11-28T18:36:36.7337279Z SF_COMPOSITION_PHASE {"fixture":"portfolio-criteria-invocation","phase":"new-invocation","state":"returned","phaseMs":6494,"elapsedMs":40644,"aborted":false}
+2026-11-28T18:36:36.7337872Z 
+2026-11-28T18:36:36.7338182Z test/product/wp10/integration/portfolio-criteria-invocation.test.ts:
+2026-11-28T18:36:36.7339084Z (pass) Portfolio reuses completed Planner criteria only inside its invocation and reopens rule, source and access authority [40751.05ms]
+2026-11-28T18:36:36.7340044Z (pass) Portfolio scenario reuse checks current producers, both coverages and committed sources [37091.08ms]
+2026-11-28T18:36:36.7341747Z (pass) a warm Portfolio observation cannot survive real UI authority revocation [11904.78ms]
+2026-11-28T18:36:36.7342615Z (pass) sibling sensitivity reads independently reopen one baseline while recursive reads remain refused [13348.59ms]
+2026-11-28T18:36:36.7343073Z 
+2026-11-28T18:36:36.7343174Z  4 pass
+2026-11-28T18:36:36.7343477Z  0 fail
+2026-11-28T18:36:36.7343900Z  75 expect() calls
+2026-11-28T18:36:36.7344263Z Ran 4 tests across 1 file. [103.67s]
+2026-11-28T18:36:36.7344753Z 
+2026-11-28T18:36:36.7345163Z (pass) Portfolio criteria composition preserves its original controls [103711.81ms]
+2026-11-28T18:36:36.7346864Z {"verification":"sf613-c24-planner-scenario-work-focal","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","historicalCompositionBase":"4b62fa9f8ef2e29d1b0e2470045c459487b9c0cc"}
+2026-11-28T18:38:01.4774143Z {"gate":"10 Planner proof parent controls; six isolated children declared","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","command":["/home/runner/.bun/bin/bun","test","./test/product/wp10/integration/planner-record-proof-scope.test.ts","./test/product/wp10/integration/planner-record-proof-wiring.test.ts","./test/product/wp10/integration/planner-record-proof-admission.test.ts"],"cwd":"modules/sucafina/Sucafinav1","exitCode":0,"durationMs":84744,"stdoutTruncated":false,"stderrTruncated":false}
+2026-11-28T18:38:01.4779533Z (pass) Planner record proof preserves scope wiring and admission controls [84745.76ms]
+2026-11-28T18:38:01.4780461Z bun test v1.3.14 (0d9b296a)
+2026-11-28T18:38:01.4781659Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-values","phase":"native-fixture","state":"started","elapsedMs":0}
+2026-11-28T18:38:01.4783720Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-values","phase":"native-fixture","state":"returned","phaseMs":7185,"elapsedMs":7185,"aborted":false}
+2026-11-28T18:38:01.4785740Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-values","phase":"native-pins-do-not-evaluate-getters-or-proxies","state":"started","elapsedMs":7185}
+2026-11-28T18:38:01.4787310Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-values","phase":"native-pins-do-not-evaluate-getters-or-proxies","state":"returned","phaseMs":1,"elapsedMs":7186,"aborted":false}
+2026-11-28T18:38:01.4789028Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-values","phase":"complete-values-and-detached-hits","state":"started","elapsedMs":7186}
+2026-11-28T18:38:01.4790360Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-values","phase":"complete-values-and-detached-hits","state":"returned","phaseMs":92,"elapsedMs":7277,"aborted":false}
+2026-11-28T18:38:01.4792361Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-values","phase":"canonical-c08-children-keep-the-physical-owner","state":"started","elapsedMs":7277}
+2026-11-28T18:38:01.4793809Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-values","phase":"canonical-c08-children-keep-the-physical-owner","state":"returned","phaseMs":69,"elapsedMs":7347,"aborted":false}
+2026-11-28T18:38:01.4797144Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-values","phase":"unsupported-preserves-the-complete-producer","state":"started","elapsedMs":7347}
+2026-11-28T18:38:01.4799653Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-values","phase":"unsupported-preserves-the-complete-producer","state":"returned","phaseMs":108,"elapsedMs":7455,"aborted":false}
+2026-11-28T18:38:01.4800961Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"native-fixture","state":"started","elapsedMs":0}
+2026-11-28T18:38:01.4802151Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"native-fixture","state":"returned","phaseMs":6989,"elapsedMs":6989,"aborted":false}
+2026-11-28T18:38:01.4804001Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"provided-proof-is-never-an-unsupported-fallback","state":"started","elapsedMs":6989}
+2026-11-28T18:38:01.4806525Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"provided-proof-is-never-an-unsupported-fallback","state":"returned","phaseMs":19,"elapsedMs":7009,"aborted":false}
+2026-11-28T18:38:01.4809081Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"reader-and-projector-change-after-the-canonical-await","state":"started","elapsedMs":7009}
+2026-11-28T18:38:01.4812194Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"reader-and-projector-change-after-the-canonical-await","state":"returned","phaseMs":24,"elapsedMs":7033,"aborted":false}
+2026-11-28T18:38:01.4815064Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"prepared-source-port-change-invalidates-a-completed-proof","state":"started","elapsedMs":7033}
+2026-11-28T18:38:01.4817930Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"prepared-source-port-change-invalidates-a-completed-proof","state":"returned","phaseMs":24,"elapsedMs":7057,"aborted":false}
+2026-11-28T18:38:01.4820255Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"guards-close-the-authorization-await","state":"started","elapsedMs":7057}
+2026-11-28T18:38:01.4822742Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"guards-close-the-authorization-await","state":"returned","phaseMs":31,"elapsedMs":7088,"aborted":false}
+2026-11-28T18:38:01.4824293Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"busy-producer-is-not-shared","state":"started","elapsedMs":7088}
+2026-11-28T18:38:01.4826751Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"busy-producer-is-not-shared","state":"returned","phaseMs":15,"elapsedMs":7103,"aborted":false}
+2026-11-28T18:38:01.4828672Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"pending-producer-cannot-publish-after-return","state":"started","elapsedMs":7103}
+2026-11-28T18:38:01.4830392Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"pending-producer-cannot-publish-after-return","state":"returned","phaseMs":14,"elapsedMs":7117,"aborted":false}
+2026-11-28T18:38:01.4832019Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"inherited-closed-frames-retain-refusal","state":"started","elapsedMs":7117}
+2026-11-28T18:38:01.4833855Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"inherited-closed-frames-retain-refusal","state":"returned","phaseMs":27,"elapsedMs":7145,"aborted":false}
+2026-11-28T18:38:01.4835769Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"closed-c08-child-cannot-borrow-the-live-parent","state":"started","elapsedMs":7145}
+2026-11-28T18:38:01.4837812Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"closed-c08-child-cannot-borrow-the-live-parent","state":"returned","phaseMs":26,"elapsedMs":7171,"aborted":false}
+2026-11-28T18:38:01.4839849Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"a-hit-reauthorizes-the-live-principal","state":"started","elapsedMs":7171}
+2026-11-28T18:38:01.4841466Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"a-hit-reauthorizes-the-live-principal","state":"returned","phaseMs":23,"elapsedMs":7195,"aborted":false}
+2026-11-28T18:38:01.4843080Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"swallowed-nested-write-poisons-the-proof","state":"started","elapsedMs":7195}
+2026-11-28T18:38:01.4844899Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"swallowed-nested-write-poisons-the-proof","state":"returned","phaseMs":31,"elapsedMs":7226,"aborted":false}
+2026-11-28T18:38:01.4846890Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"source-change-between-owners-starts-a-new-canonical-read","state":"started","elapsedMs":7226}
+2026-11-28T18:38:01.4850040Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-boundaries","phase":"source-change-between-owners-starts-a-new-canonical-read","state":"returned","phaseMs":48,"elapsedMs":7274,"aborted":false}
+2026-11-28T18:38:01.4852430Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-outside-set","phase":"native-fixture","state":"started","elapsedMs":0}
+2026-11-28T18:38:01.4854866Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-outside-set","phase":"native-fixture","state":"returned","phaseMs":6954,"elapsedMs":6954,"aborted":false}
+2026-11-28T18:38:01.4857196Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-outside-set","phase":"outside-set-values-are-never-retained","state":"started","elapsedMs":6954}
+2026-11-28T18:38:01.4859701Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-outside-set","phase":"outside-set-values-are-never-retained","state":"returned","phaseMs":33,"elapsedMs":6987,"aborted":false}
+2026-11-28T18:38:01.4862272Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-outside-set","phase":"outside-set-sync-and-async-errors-keep-identity","state":"started","elapsedMs":6987}
+2026-11-28T18:38:01.4872185Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-outside-set","phase":"outside-set-sync-and-async-errors-keep-identity","state":"returned","phaseMs":28,"elapsedMs":7015,"aborted":false}
+2026-11-28T18:38:01.4875297Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-outside-set","phase":"rejected-outside-read-latches-drift-before-restoration","state":"started","elapsedMs":7015}
+2026-11-28T18:38:01.4878182Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-outside-set","phase":"rejected-outside-read-latches-drift-before-restoration","state":"returned","phaseMs":6,"elapsedMs":7021,"aborted":false}
+2026-11-28T18:38:01.4880906Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-outside-set","phase":"outside-set-concurrent-reads-keep-both-producers","state":"started","elapsedMs":7021}
+2026-11-28T18:38:01.4883631Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-outside-set","phase":"outside-set-concurrent-reads-keep-both-producers","state":"returned","phaseMs":24,"elapsedMs":7046,"aborted":false}
+2026-11-28T18:38:01.4887902Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-outside-set","phase":"outside-set-pending-cannot-publish-after-return","state":"started","elapsedMs":7046}
+2026-11-28T18:38:01.4890875Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-outside-set","phase":"outside-set-pending-cannot-publish-after-return","state":"returned","phaseMs":17,"elapsedMs":7063,"aborted":false}
+2026-11-28T18:38:01.4893496Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-outside-set","phase":"outside-set-keeps-a-real-non-fresh-resolution","state":"started","elapsedMs":7063}
+2026-11-28T18:38:01.4895825Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-outside-set","phase":"outside-set-keeps-a-real-non-fresh-resolution","state":"returned","phaseMs":38,"elapsedMs":7101,"aborted":false}
+2026-11-28T18:38:01.4897383Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-private-cleanup","phase":"native-fixture","state":"started","elapsedMs":0}
+2026-11-28T18:38:01.4898757Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-private-cleanup","phase":"native-fixture","state":"returned","phaseMs":6956,"elapsedMs":6956,"aborted":false}
+2026-11-28T18:38:01.4900437Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-private-cleanup","phase":"late-map-set-and-invocation-hooks-see-no-private-collections","state":"started","elapsedMs":6956}
+2026-11-28T18:38:01.4902526Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-private-cleanup","phase":"late-map-set-and-invocation-hooks-see-no-private-collections","state":"returned","phaseMs":32,"elapsedMs":6988,"aborted":false}
+2026-11-28T18:38:01.4905046Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-private-cleanup","phase":"late-weakmap-hooks-never-see-the-private-proof-token","state":"started","elapsedMs":6988}
+2026-11-28T18:38:01.4907351Z SF_COMPOSITION_PHASE {"fixture":"planner-record-proof-private-cleanup","phase":"late-weakmap-hooks-never-see-the-private-proof-token","state":"returned","phaseMs":26,"elapsedMs":7014,"aborted":false}
+2026-11-28T18:38:01.5080955Z SF_PLANNER_RECORD_WIRING_OUTPUT {"schema":"sf-child-output-v1","exitCode":0,"stdoutTruncated":false,"stderrTruncated":false,"stdoutBytes":2730,"stderrBytes":230,"stdoutBase64":"YnVuIHRlc3QgdjEuMy4xNCAoMGQ5YjI5NmEpClNGX0NPTVBPU0lUSU9OX1BIQVNFIHsiZml4dHVyZSI6InBsYW5uZXItcmVjb3JkLXByb29mLXdpcmluZyIsInBoYXNlIjoibmF0aXZlLWZpeHR1cmUtYW5kLWF0bGFzIiwic3RhdGUiOiJzdGFydGVkIiwiZWxhcHNlZE1zIjowfQpTRl9DT01QT1NJVElPTl9QSEFTRSB7ImZpeHR1cmUiOiJwbGFubmVyLXJlY29yZC1wcm9vZi13aXJpbmciLCJwaGFzZSI6Im5hdGl2ZS1maXh0dXJlLWFuZC1hdGxhcyIsInN0YXRlIjoicmV0dXJuZWQiLCJwaGFzZU1zIjo3MTU1LCJlbGFwc2VkTXMiOjcxNTUsImFib3J0ZWQiOmZhbHNlfQpTRl9DT01QT1NJVElPTl9QSEFTRSB7ImZpeHR1cmUiOiJwbGFubmVyLXJlY29yZC1wcm9vZi13aXJpbmciLCJwaGFzZSI6InNlY29uZC1zY2VuYXJpby13aXRoLXNhbWUtcmVhbC1wbGFubmVyLXJlZiIsInN0YXRlIjoic3RhcnRlZCIsImVsYXBzZWRNcyI6NzE1OX0KU0ZfQ09NUE9TSVRJT05fUEhBU0UgeyJmaXh0dXJlIjoicGxhbm5lci1yZWNvcmQtcHJvb2Ytd2lyaW5nIiwicGhhc2UiOiJzZWNvbmQtc2NlbmFyaW8td2l0aC1zYW1lLXJlYWwtcGxhbm5lci1yZWYiLCJzdGF0ZSI6InJldHVybmVkIiwicGhhc2VNcyI6MTI0OCwiZWxhcHNlZE1zIjo4NDA2LCJhYm9ydGVkIjpmYWxzZX0KU0ZfQ09NUE9TSVRJT05fUEhBU0UgeyJmaXh0dXJlIjoicGxhbm5lci1yZWNvcmQtcHJvb2Ytd2lyaW5nIiwicGhhc2UiOiJvdXRlci1jcml0ZXJpYS1idXNpbmVzcy1maW5hbmNlLWJjcyIsInN0YXRlIjoic3RhcnRlZCIsImVsYXBzZWRNcyI6ODQwOX0KU0ZfQ09NUE9TSVRJT05fUEhBU0UgeyJmaXh0dXJlIjoicGxhbm5lci1yZWNvcmQtcHJvb2Ytd2lyaW5nIiwicGhhc2UiOiJvdXRlci1jcml0ZXJpYS1idXNpbmVzcy1maW5hbmNlLWJjcyIsInN0YXRlIjoicmV0dXJuZWQiLCJwaGFzZU1zIjo1NjY1LCJlbGFwc2VkTXMiOjE0MDc0LCJhYm9ydGVkIjpmYWxzZX0KU0ZfQ09NUE9TSVRJT05fUEhBU0UgeyJmaXh0dXJlIjoicGxhbm5lci1yZWNvcmQtcHJvb2Ytd2lyaW5nIiwicGhhc2UiOiJ2YWxpZC1wZXJpb2Qtb3B0aW9uYWwtcmVmLWtlZXBzLW9yaWdpbmFsLWJjcy1hbmQtb3duZXIiLCJzdGF0ZSI6InN0YXJ0ZWQiLCJlbGFwc2VkTXMiOjE0MDc0fQpTRl9DT01QT1NJVElPTl9QSEFTRSB7ImZpeHR1cmUiOiJwbGFubmVyLXJlY29yZC1wcm9vZi13aXJpbmciLCJwaGFzZSI6InZhbGlkLXBlcmlvZC1vcHRpb25hbC1yZWYta2VlcHMtb3JpZ2luYWwtYmNzLWFuZC1vd25lciIsInN0YXRlIjoicmV0dXJuZWQiLCJwaGFzZU1zIjoyMDksImVsYXBzZWRNcyI6MTQyODQsImFib3J0ZWQiOmZhbHNlfQpTRl9DT01QT1NJVElPTl9QSEFTRSB7ImZpeHR1cmUiOiJwbGFubmVyLXJlY29yZC1wcm9vZi13aXJpbmciLCJwaGFzZSI6InNvdXJjZS1wb2xpY3ktYmVmb3JlLWZyYW1lLWtlZXBzLXR3by1vcmlnaW5hbC1wcm9kdWNlcnMiLCJzdGF0ZSI6InN0YXJ0ZWQiLCJlbGFwc2VkTXMiOjE0Mjg0fQpTRl9DT01QT1NJVElPTl9QSEFTRSB7ImZpeHR1cmUiOiJwbGFubmVyLXJlY29yZC1wcm9vZi13aXJpbmciLCJwaGFzZSI6InNvdXJjZS1wb2xpY3ktYmVmb3JlLWZyYW1lLWtlZXBzLXR3by1vcmlnaW5hbC1wcm9kdWNlcnMiLCJzdGF0ZSI6InJldHVybmVkIiwicGhhc2VNcyI6MTg4LCJlbGFwc2VkTXMiOjE0NDcyLCJhYm9ydGVkIjpmYWxzZX0KU0ZfQ09NUE9TSVRJT05fUEhBU0UgeyJmaXh0dXJlIjoicGxhbm5lci1yZWNvcmQtcHJvb2Ytd2lyaW5nIiwicGhhc2UiOiJzb3VyY2UtcG9saWN5LWFmdGVyLWFkbWlzc2lvbi1sYXRjaGVzLXdpdGhvdXQtcmVwbGF5Iiwic3RhdGUiOiJzdGFydGVkIiwiZWxhcHNlZE1zIjoxNDQ3Mn0KU0ZfQ09NUE9TSVRJT05fUEhBU0UgeyJmaXh0dXJlIjoicGxhbm5lci1yZWNvcmQtcHJvb2Ytd2lyaW5nIiwicGhhc2UiOiJzb3VyY2UtcG9saWN5LWFmdGVyLWFkbWlzc2lvbi1sYXRjaGVzLXdpdGhvdXQtcmVwbGF5Iiwic3RhdGUiOiJyZXR1cm5lZCIsInBoYXNlTXMiOjE5MCwiZWxhcHNlZE1zIjoxNDY2MiwiYWJvcnRlZCI6ZmFsc2V9ClNGX1BMQU5ORVJfUkVDT1JEX1dJUklORyB7InNjaGVtYSI6InNmLXBsYW5uZXItcmVjb3JkLXdpcmluZy12MiIsInBpZCI6NDI1Mywib3JkZXIiOlsib3JpZ2luYWwtZmFjdG9yaWVzLWxvYWRlZCIsInRyYW5zcGFyZW50LXdyYXBwZXJzLWluc3RhbGxlZC1iZWZvcmUtYnVzaW5lc3MiLCJuYXRpdmUtYnVzaW5lc3MtYW5kLWF0bGFzLXJlYWR5IiwiYWxsLW5hdGl2ZS13aXJpbmctcGVyaW9kLWFuZC1zb3VyY2UtcG9saWN5LWFzc2VydGlvbnMtY29tcGxldGVkIiwibmF0aXZlLXJlc291cmNlcy1jbG9zZWQiXSwic2NhbGFyUmVhZHMiOjAsImJhdGNoZXMiOjcsImJhdGNoUmVmZXJlbmNlcyI6MTQsInBoeXNpY2FsUm9vdHMiOjIsInJlY29yZEZyYW1lcyI6MSwiY29sZFJlYWRzIjoyLCJoaXRzIjo0MjIsImlubmVyUGFpcnMiOjIsIm5vUGVyaW9kUmVzb2x2ZUNhbGxzIjoxLCJub1BlcmlvZE9ic2VydmVyQ2FsbHMiOjAsIm5vUGVyaW9kT3duZXJDb250aW51ZWQiOnRydWUsInNvdXJjZVNjb3BlQmVmb3JlIjp7IndvcmsiOjEsImNhbm9uaWNhbFJlYWRzIjoyLCJhZG1pc3Npb25Qb2xpY3lDYWxscyI6MH0sInNvdXJjZVNjb3BlRHVyaW5nIjp7ImNhbm9uaWNhbFJlYWRzIjoxLCJyZWZ1c2VkUmVhZHMiOjIsImFkbWlzc2lvblBvbGljeUNhbGxzIjowLCJsYXRjaGVkQWZ0ZXJFeGl0Ijp0cnVlfX0K","stderrBase64":"CnN1Y2FmaW5hLXBsYW5uZXItcmVjb3JkLXdpcmluZy50ZXN0LnRzOgoocGFzcykgUmVhbCBQbGFubmVyIGNyaXRlcmlhIHByZXNlcnZlIG93bmVyLCB0ZXJtaW5hbCBwcm9vZiwgc2libGluZyByZWFkcyBhbmQgb3B0aW9uYWwtcGVyaW9kIGZhbGxiYWNrIFsxNTIxMC44M21zXQoKIDEgcGFzcwogMCBmYWlsCiA5MjkgZXhwZWN0KCkgY2FsbHMKUmFuIDEgdGVzdCBhY3Jvc3MgMSBmaWxlLiBbMTUuMjNzXQo="}
+2026-11-28T18:38:01.5275216Z SF_PLANNER_RECORD_WIRING_PARENT {"schema":"sf-planner-record-wiring-v2","pid":4253,"order":["original-factories-loaded","transparent-wrappers-installed-before-business","native-business-and-atlas-ready","all-native-wiring-period-and-source-policy-assertions-completed","native-resources-closed"],"scalarReads":0,"batches":7,"batchReferences":14,"physicalRoots":2,"recordFrames":1,"coldReads":2,"hits":422,"innerPairs":2,"noPeriodResolveCalls":1,"noPeriodObserverCalls":0,"noPeriodOwnerContinued":true,"sourceScopeBefore":{"work":1,"canonicalReads":2,"admissionPolicyCalls":0},"sourceScopeDuring":{"canonicalReads":1,"refusedReads":2,"admissionPolicyCalls":0,"latchedAfterExit":true},"omniSpawns":1,"omniDelegations":0}
+2026-11-28T18:38:01.6063129Z SF_PLANNER_RECORD_ADMISSION_OUTPUT {"schema":"sf-child-output-v1","mode":"canonical","exitCode":0,"stdoutTruncated":false,"stderrTruncated":false,"stdoutBytes":5347,"stderrBytes":200,"stdoutBase64":"YnVuIHRlc3QgdjEuMy4xNCAoMGQ5YjI5NmEpClNGX0NPTVBPU0lUSU9OX1BIQVNFIHsiZml4dHVyZSI6InBsYW5uZXItcmVjb3JkLXByb29mLWFkbWlzc2lvbi1jYW5vbmljYWwiLCJwaGFzZSI6Im5hdGl2ZS1maXh0dXJlIiwic3RhdGUiOiJzdGFydGVkIiwiZWxhcHNlZE1zIjowfQpTRl9DT01QT1NJVElPTl9QSEFTRSB7ImZpeHR1cmUiOiJwbGFubmVyLXJlY29yZC1wcm9vZi1hZG1pc3Npb24tY2Fub25pY2FsIiwicGhhc2UiOiJuYXRpdmUtZml4dHVyZSIsInN0YXRlIjoicmV0dXJuZWQiLCJwaGFzZU1zIjo3MDUyLCJlbGFwc2VkTXMiOjcwNTIsImFib3J0ZWQiOmZhbHNlfQpTRl9DT01QT1NJVElPTl9QSEFTRSB7ImZpeHR1cmUiOiJwbGFubmVyLXJlY29yZC1wcm9vZi1hZG1pc3Npb24tY2Fub25pY2FsIiwicGhhc2UiOiJuYXRpdmUtb3duZXItYW5kLW9yaWdpbmFsLXByb2R1Y2VyIiwic3RhdGUiOiJzdGFydGVkIiwiZWxhcHNlZE1zIjo3MDUzfQpTRl9DT01QT1NJVElPTl9QSEFTRSB7ImZpeHR1cmUiOiJwbGFubmVyLXJlY29yZC1wcm9vZi1hZG1pc3Npb24tY2Fub25pY2FsIiwicGhhc2UiOiJuYXRpdmUtb3duZXItYW5kLW9yaWdpbmFsLXByb2R1Y2VyIiwic3RhdGUiOiJyZXR1cm5lZCIsInBoYXNlTXMiOjEyNCwiZWxhcHNlZE1zIjo3MTc3LCJhYm9ydGVkIjpmYWxzZX0KU0ZfQ09NUE9TSVRJT05fUEhBU0UgeyJmaXh0dXJlIjoicGxhbm5lci1yZWNvcmQtcHJvb2YtYWRtaXNzaW9uLWNhbm9uaWNhbCIsInBoYXNlIjoic2FtZS1mYWN0b3J5LXBvcnQtcHJvdmVuYW5jZS13aXRob3V0LWFjY2Vzc29ycyIsInN0YXRlIjoic3RhcnRlZCIsImVsYXBzZWRNcyI6NzE3N30KU0ZfQ09NUE9TSVRJT05fUEhBU0UgeyJmaXh0dXJlIjoicGxhbm5lci1yZWNvcmQtcHJvb2YtYWRtaXNzaW9uLWNhbm9uaWNhbCIsInBoYXNlIjoic2FtZS1mYWN0b3J5LXBvcnQtcHJvdmVuYW5jZS13aXRob3V0LWFjY2Vzc29ycyIsInN0YXRlIjoicmV0dXJuZWQiLCJwaGFzZU1zIjoxLCJlbGFwc2VkTXMiOjcxNzksImFib3J0ZWQiOmZhbHNlfQpTRl9DT01QT1NJVElPTl9QSEFTRSB7ImZpeHR1cmUiOiJwbGFubmVyLXJlY29yZC1wcm9vZi1hZG1pc3Npb24tY2Fub25pY2FsIiwicGhhc2UiOiJsYXRlLWVudW1lcmF0ZS1pbnZhbGlkYXRlcy10b2tlbi1iZWZvcmUtZnJhbWUiLCJzdGF0ZSI6InN0YXJ0ZWQiLCJlbGFwc2VkTXMiOjcxNzl9ClNGX0NPTVBPU0lUSU9OX1BIQVNFIHsiZml4dHVyZSI6InBsYW5uZXItcmVjb3JkLXByb29mLWFkbWlzc2lvbi1jYW5vbmljYWwiLCJwaGFzZSI6ImxhdGUtZW51bWVyYXRlLWludmFsaWRhdGVzLXRva2VuLWJlZm9yZS1mcmFtZSIsInN0YXRlIjoicmV0dXJuZWQiLCJwaGFzZU1zIjoxMDUsImVsYXBzZWRNcyI6NzI4NCwiYWJvcnRlZCI6ZmFsc2V9ClNGX0NPTVBPU0lUSU9OX1BIQVNFIHsiZml4dHVyZSI6InBsYW5uZXItcmVjb3JkLXByb29mLWFkbWlzc2lvbi1jYW5vbmljYWwiLCJwaGFzZSI6ImxhdGUtZW51bWVyYXRlLWxhdGNoZXMtYWZ0ZXItY29sZCIsInN0YXRlIjoic3RhcnRlZCIsImVsYXBzZWRNcyI6NzI4NH0KU0ZfQ09NUE9TSVRJT05fUEhBU0UgeyJmaXh0dXJlIjoicGxhbm5lci1yZWNvcmQtcHJvb2YtYWRtaXNzaW9uLWNhbm9uaWNhbCIsInBoYXNlIjoibGF0ZS1lbnVtZXJhdGUtbGF0Y2hlcy1hZnRlci1jb2xkIiwic3RhdGUiOiJyZXR1cm5lZCIsInBoYXNlTXMiOjExOCwiZWxhcHNlZE1zIjo3NDAyLCJhYm9ydGVkIjpmYWxzZX0KU0ZfQ09NUE9TSVRJT05fUEhBU0UgeyJmaXh0dXJlIjoicGxhbm5lci1yZWNvcmQtcHJvb2YtYWRtaXNzaW9uLWNhbm9uaWNhbCIsInBoYXNlIjoibGF0ZS1wcm9qZWN0U2NvcGUtaW52YWxpZGF0ZXMtdG9rZW4tYmVmb3JlLWZyYW1lIiwic3RhdGUiOiJzdGFydGVkIiwiZWxhcHNlZE1zIjo3NDAyfQpTRl9DT01QT1NJVElPTl9QSEFTRSB7ImZpeHR1cmUiOiJwbGFubmVyLXJlY29yZC1wcm9vZi1hZG1pc3Npb24tY2Fub25pY2FsIiwicGhhc2UiOiJsYXRlLXByb2plY3RTY29wZS1pbnZhbGlkYXRlcy10b2tlbi1iZWZvcmUtZnJhbWUiLCJzdGF0ZSI6InJldHVybmVkIiwicGhhc2VNcyI6MTAwLCJlbGFwc2VkTXMiOjc1MDIsImFib3J0ZWQiOmZhbHNlfQpTRl9DT01QT1NJVElPTl9QSEFTRSB7ImZpeHR1cmUiOiJwbGFubmVyLXJlY29yZC1wcm9vZi1hZG1pc3Npb24tY2Fub25pY2FsIiwicGhhc2UiOiJsYXRlLXByb2plY3RTY29wZS1sYXRjaGVzLWFmdGVyLWNvbGQiLCJzdGF0ZSI6InN0YXJ0ZWQiLCJlbGFwc2VkTXMiOjc1MDJ9ClNGX0NPTVBPU0lUSU9OX1BIQVNFIHsiZml4dHVyZSI6InBsYW5uZXItcmVjb3JkLXByb29mLWFkbWlzc2lvbi1jYW5vbmljYWwiLCJwaGFzZSI6ImxhdGUtcHJvamVjdFNjb3BlLWxhdGNoZXMtYWZ0ZXItY29sZCIsInN0YXRlIjoicmV0dXJuZWQiLCJwaGFzZU1zIjoxMTQsImVsYXBzZWRNcyI6NzYxNiwiYWJvcnRlZCI6ZmFsc2V9ClNGX0NPTVBPU0lUSU9OX1BIQVNFIHsiZml4dHVyZSI6InBsYW5uZXItcmVjb3JkLXByb29mLWFkbWlzc2lvbi1jYW5vbmljYWwiLCJwaGFzZSI6ImZpbml0ZS1jdXJyZW50LWRlc2NyaXB0b3JzLW5ldmVyLWludm9rZS10aGUtc3Vic3RpdHV0ZSIsInN0YXRlIjoic3RhcnRlZCIsImVsYXBzZWRNcyI6NzYxNn0KU0ZfQ09NUE9TSVRJT05fUEhBU0UgeyJmaXh0dXJlIjoicGxhbm5lci1yZWNvcmQtcHJvb2YtYWRtaXNzaW9uLWNhbm9uaWNhbCIsInBoYXNlIjoiZmluaXRlLWN1cnJlbnQtZGVzY3JpcHRvcnMtbmV2ZXItaW52b2tlLXRoZS1zdWJzdGl0dXRlIiwic3RhdGUiOiJyZXR1cm5lZCIsInBoYXNlTXMiOjMsImVsYXBzZWRNcyI6NzYxOSwiYWJvcnRlZCI6ZmFsc2V9ClNGX0NPTVBPU0lUSU9OX1BIQVNFIHsiZml4dHVyZSI6InBsYW5uZXItcmVjb3JkLXByb29mLWFkbWlzc2lvbi1jYW5vbmljYWwiLCJwaGFzZSI6ImNhcHR1cmVkLWdsb2JhbC1iaW5kaW5nLXJlZnVzZXMtcHJveHktYW5kLWFjY2Vzc29yLXdpdGhvdXQtZWZmZWN0cyIsInN0YXRlIjoic3RhcnRlZCIsImVsYXBzZWRNcyI6NzYxOX0KU0ZfQ09NUE9TSVRJT05fUEhBU0UgeyJmaXh0dXJlIjoicGxhbm5lci1yZWNvcmQtcHJvb2YtYWRtaXNzaW9uLWNhbm9uaWNhbCIsInBoYXNlIjoiY2FwdHVyZWQtZ2xvYmFsLWJpbmRpbmctcmVmdXNlcy1wcm94eS1hbmQtYWNjZXNzb3Itd2l0aG91dC1lZmZlY3RzIiwic3RhdGUiOiJyZXR1cm5lZCIsInBoYXNlTXMiOjEsImVsYXBzZWRNcyI6NzYyMCwiYWJvcnRlZCI6ZmFsc2V9ClNGX0NPTVBPU0lUSU9OX1BIQVNFIHsiZml4dHVyZSI6InBsYW5uZXItcmVjb3JkLXByb29mLWFkbWlzc2lvbi1jYW5vbmljYWwiLCJwaGFzZSI6ImxhdGUtcHJvZHVjZXItdmlldy1jbG9zZXMtYWxyZWFkeS1hZG1pdHRlZC1mcmFtZSIsInN0YXRlIjoic3RhcnRlZCIsImVsYXBzZWRNcyI6NzYyMH0KU0ZfQ09NUE9TSVRJT05fUEhBU0UgeyJmaXh0dXJlIjoicGxhbm5lci1yZWNvcmQtcHJvb2YtYWRtaXNzaW9uLWNhbm9uaWNhbCIsInBoYXNlIjoibGF0ZS1wcm9kdWNlci12aWV3LWNsb3Nlcy1hbHJlYWR5LWFkbWl0dGVkLWZyYW1lIiwic3RhdGUiOiJyZXR1cm5lZCIsInBoYXNlTXMiOjEzMSwiZWxhcHNlZE1zIjo3NzUwLCJhYm9ydGVkIjpmYWxzZX0KU0ZfUExBTk5FUl9SRUNPUkRfQURNSVNTSU9OIHsic2NoZW1hIjoic2YtcGxhbm5lci1yZWNvcmQtYWRtaXNzaW9uLXYxIiwibW9kZSI6ImNhbm9uaWNhbCIsInBpZCI6NDI3MSwib3JkZXIiOlsicnVudGltZS1wcm9kdWNlci1sb2FkZWQiLCJmYWN0b3J5LWxvYWRlZC1hbmQtaW5wdXQtY2FwdHVyZS1pbnN0YWxsZWQiLCJuYXRpdmUtZml4dHVyZS1yZWFkeSIsImFsbC1hZG1pc3Npb24tYXNzZXJ0aW9ucy1jb21wbGV0ZWQiLCJuYXRpdmUtcmVzb3VyY2VzLWNsb3NlZCJdLCJib290c3RyYXBDdXJyZW50Ijp0cnVlLCJwcm9qZWN0b3JNYXJrZWQiOnRydWUsInByb29mSXNzdWVkIjp0cnVlLCJjYW5vbmljYWxSZWFkcyI6MSwiY29sZEFuZEhpdCI6dHJ1ZSwib3BhcXVlV29yayI6MSwib3BhcXVlT3JpZ2luYWxJZGVudGl0eSI6ZmFsc2UsInN0YXRlZnVsQ2FsbHNBZnRlckNoYW5nZSI6MCwic3RhdGVmdWxUaHJvd3NBZnRlckNoYW5nZSI6MCwicGhhc2VzIjp7ImVudGVyZWQiOnRydWUsImNvbGQiOnRydWUsImFzc2VydGlvbnMiOnRydWV9LCJyb290RWdyZXNzIjoib2siLCJkaXJlY3RSb290RWdyZXNzIjoibm90LWFwcGxpY2FibGUiLCJvcmlnaW5hbE91dGNvbWUiOnsicmVqZWN0ZWQiOmZhbHNlLCJzdGF0ZSI6Im5vdC1vYnNlcnZlZCIsInNhbWVTZW50aW5lbCI6ZmFsc2V9LCJkaXJlY3RSb290UGFyaXR5IjpmYWxzZSwibGF0ZVZpZXdDb21wbGV0ZWQiOnRydWUsImxhdGVJbnB1dHMiOlt7Im5hbWUiOiJlbnVtZXJhdGUiLCJwcm9vZkludmFsaWRCZWZvcmVGcmFtZSI6dHJ1ZSwibm9SZXBsYXlBZnRlckZyYW1lIjp0cnVlLCJyZXBsYWNlbWVudENhbGxzIjowfSx7Im5hbWUiOiJwcm9qZWN0U2NvcGUiLCJwcm9vZkludmFsaWRCZWZvcmVGcmFtZSI6dHJ1ZSwibm9SZXBsYXlBZnRlckZyYW1lIjp0cnVlLCJyZXBsYWNlbWVudENhbGxzIjowfV0sInBvcnRDYXNlcyI6WyJzYW1lLWZhY3Rvcnktc3ByZWFkIiwiZGlmZmVyZW50LWZhY3Rvcnktc2FtZS1zdG9yZSIsIm1peGVkLWZhY3RvcnktcmVhZGVycyIsIndyYXBwZXItbm90LWludm9rZWQiLCJhY2Nlc3Nvci1ub3QtaW52b2tlZCIsInByb3h5LW5vdC1pbnNwZWN0ZWQiLCJyYXctbG9jYWwtc3RvcmUtbm8tcGxhbm5lci1wcm9vZiJdLCJpbnRyaW5zaWNDYXNlcyI6WyJEYXRlLlVUQyIsIkRhdGUuZ2V0VVRDRGF0ZSIsIkRhdGUudG9JU09TdHJpbmciLCJOdW1iZXIuaXNTYWZlSW50ZWdlciIsIk9iamVjdC5lbnRyaWVzIiwiTWF0aC5yb3VuZCIsIlN0cmluZy5ub3JtYWxpemUiLCJSZWdFeHAucmVwbGFjZSIsIk1hcC5nZXQiLCJTZXQuaGFzIiwiQXJyYXkuaXRlcmF0b3IubmV4dCIsIlNldC5pdGVyYXRvci5uZXh0IiwiSlNPTi5wYXJzZSIsIlByb21pc2UuY2F0Y2giLCJzdHJ1Y3R1cmVkQ2xvbmUiLCJwcm9kdWNlci5kb21haW4udmlldyIsIlBMQU5ORVJfVEFCUy5saXRlcmFsIl0sImdsb2JhbEJpbmRpbmdDYXNlcyI6W3sibmFtZSI6Imdsb2JhbFRoaXMuZGF0YS1wcm94eSIsImN1cnJlbnQiOmZhbHNlLCJtYXJrZWQiOmZhbHNlLCJ0cmFwcyI6MCwiZ2V0dGVyQ2FsbHMiOjAsInJlc3RvcmVkQ3VycmVudCI6dHJ1ZSwicmVzdG9yZWRNYXJrZWQiOnRydWV9LHsibmFtZSI6Imdsb2JhbFRoaXMuYWNjZXNzb3IiLCJjdXJyZW50IjpmYWxzZSwibWFya2VkIjpmYWxzZSwidHJhcHMiOjAsImdldHRlckNhbGxzIjowLCJyZXN0b3JlZEN1cnJlbnQiOnRydWUsInJlc3RvcmVkTWFya2VkIjp0cnVlfV19Cg==","stderrBase64":"CnN1Y2FmaW5hLXBsYW5uZXItcmVjb3JkLWFkbWlzc2lvbi50ZXN0LnRzOgoocGFzcykgUGxhbm5lciByZWNvcmQgZmFjdG9yeSBhZG1pc3Npb24gYW5kIG9yaWdpbmFsIGZhbGxiYWNrOiBjYW5vbmljYWwgWzgyOTAuODBtc10KCiAxIHBhc3MKIDAgZmFpbAogMTc2IGV4cGVjdCgpIGNhbGxzClJhbiAxIHRlc3QgYWNyb3NzIDEgZmlsZS4gWzguMzFzXQo="}
+2026-11-28T18:38:01.6544536Z SF_PLANNER_RECORD_ADMISSION_PARENT {"schema":"sf-planner-record-admission-v1","mode":"canonical","pid":4271,"order":["runtime-producer-loaded","factory-loaded-and-input-capture-installed","native-fixture-ready","all-admission-assertions-completed","native-resources-closed"],"bootstrapCurrent":true,"projectorMarked":true,"proofIssued":true,"canonicalReads":1,"coldAndHit":true,"opaqueWork":1,"opaqueOriginalIdentity":false,"statefulCallsAfterChange":0,"statefulThrowsAfterChange":0,"phases":{"entered":true,"cold":true,"assertions":true},"rootEgress":"ok","directRootEgress":"not-applicable","originalOutcome":{"rejected":false,"state":"not-observed","sameSentinel":false},"directRootParity":false,"lateViewCompleted":true,"lateInputs":[{"name":"enumerate","proofInvalidBeforeFrame":true,"noReplayAfterFrame":true,"replacementCalls":0},{"name":"projectScope","proofInvalidBeforeFrame":true,"noReplayAfterFrame":true,"replacementCalls":0}],"portCases":["same-factory-spread","different-factory-same-store","mixed-factory-readers","wrapper-not-invoked","accessor-not-invoked","proxy-not-inspected","raw-local-store-no-planner-proof"],"intrinsicCases":["Date.UTC","Date.getUTCDate","Date.toISOString","Number.isSafeInteger","Object.entries","Math.round","String.normalize","RegExp.replace","Map.get","Set.has","Array.iterator.next","Set.iterator.next","JSON.parse","Promise.catch","structuredClone","producer.domain.view","PLANNER_TABS.literal"],"globalBindingCases":[{"name":"globalThis.data-proxy","current":false,"marked":false,"traps":0,"getterCalls":0,"restoredCurrent":true,"restoredMarked":true},{"name":"globalThis.accessor","current":false,"marked":false,"traps":0,"getterCalls":0,"restoredCurrent":true,"restoredMarked":true}],"omniSpawns":1,"omniDelegations":0}
+2026-11-28T18:38:01.6595085Z SF_PLANNER_RECORD_ADMISSION_OUTPUT {"schema":"sf-child-output-v1","mode":"custom-projector","exitCode":0,"stdoutTruncated":false,"stderrTruncated":false,"stdoutBytes":1489,"stderrBytes":206,"stdoutBase64":"YnVuIHRlc3QgdjEuMy4xNCAoMGQ5YjI5NmEpClNGX0NPTVBPU0lUSU9OX1BIQVNFIHsiZml4dHVyZSI6InBsYW5uZXItcmVjb3JkLXByb29mLWFkbWlzc2lvbi1jdXN0b20tcHJvamVjdG9yIiwicGhhc2UiOiJuYXRpdmUtZml4dHVyZSIsInN0YXRlIjoic3RhcnRlZCIsImVsYXBzZWRNcyI6MH0KU0ZfQ09NUE9TSVRJT05fUEhBU0UgeyJmaXh0dXJlIjoicGxhbm5lci1yZWNvcmQtcHJvb2YtYWRtaXNzaW9uLWN1c3RvbS1wcm9qZWN0b3IiLCJwaGFzZSI6Im5hdGl2ZS1maXh0dXJlIiwic3RhdGUiOiJyZXR1cm5lZCIsInBoYXNlTXMiOjcxMjAsImVsYXBzZWRNcyI6NzEyMSwiYWJvcnRlZCI6ZmFsc2V9ClNGX0NPTVBPU0lUSU9OX1BIQVNFIHsiZml4dHVyZSI6InBsYW5uZXItcmVjb3JkLXByb29mLWFkbWlzc2lvbi1jdXN0b20tcHJvamVjdG9yIiwicGhhc2UiOiJuYXRpdmUtb3duZXItYW5kLW9yaWdpbmFsLXByb2R1Y2VyIiwic3RhdGUiOiJzdGFydGVkIiwiZWxhcHNlZE1zIjo3MTIxfQpTRl9DT01QT1NJVElPTl9QSEFTRSB7ImZpeHR1cmUiOiJwbGFubmVyLXJlY29yZC1wcm9vZi1hZG1pc3Npb24tY3VzdG9tLXByb2plY3RvciIsInBoYXNlIjoibmF0aXZlLW93bmVyLWFuZC1vcmlnaW5hbC1wcm9kdWNlciIsInN0YXRlIjoicmV0dXJuZWQiLCJwaGFzZU1zIjoxNTMsImVsYXBzZWRNcyI6NzI3NCwiYWJvcnRlZCI6ZmFsc2V9ClNGX1BMQU5ORVJfUkVDT1JEX0FETUlTU0lPTiB7InNjaGVtYSI6InNmLXBsYW5uZXItcmVjb3JkLWFkbWlzc2lvbi12MSIsIm1vZGUiOiJjdXN0b20tcHJvamVjdG9yIiwicGlkIjo0Mjg2LCJvcmRlciI6WyJydW50aW1lLXByb2R1Y2VyLWxvYWRlZCIsImZhY3RvcnktbG9hZGVkLWFuZC1pbnB1dC1jYXB0dXJlLWluc3RhbGxlZCIsIm5hdGl2ZS1maXh0dXJlLXJlYWR5IiwiYWxsLWFkbWlzc2lvbi1hc3NlcnRpb25zLWNvbXBsZXRlZCIsIm5hdGl2ZS1yZXNvdXJjZXMtY2xvc2VkIl0sImJvb3RzdHJhcEN1cnJlbnQiOnRydWUsInByb2plY3Rvck1hcmtlZCI6ZmFsc2UsInByb29mSXNzdWVkIjpmYWxzZSwiY2Fub25pY2FsUmVhZHMiOjIsImNvbGRBbmRIaXQiOmZhbHNlLCJvcGFxdWVXb3JrIjoxLCJvcGFxdWVPcmlnaW5hbElkZW50aXR5Ijp0cnVlLCJzdGF0ZWZ1bENhbGxzQWZ0ZXJDaGFuZ2UiOjEsInN0YXRlZnVsVGhyb3dzQWZ0ZXJDaGFuZ2UiOjAsInBoYXNlcyI6eyJlbnRlcmVkIjp0cnVlLCJjb2xkIjp0cnVlLCJhc3NlcnRpb25zIjp0cnVlfSwicm9vdEVncmVzcyI6Im9rIiwiZGlyZWN0Um9vdEVncmVzcyI6Im9rIiwib3JpZ2luYWxPdXRjb21lIjp7InJlamVjdGVkIjpmYWxzZSwic3RhdGUiOiJ1bmF2YWlsYWJsZSIsInNhbWVTZW50aW5lbCI6ZmFsc2V9LCJkaXJlY3RSb290UGFyaXR5Ijp0cnVlLCJsYXRlVmlld0NvbXBsZXRlZCI6ZmFsc2UsImxhdGVJbnB1dHMiOltdLCJwb3J0Q2FzZXMiOltdLCJpbnRyaW5zaWNDYXNlcyI6W10sImdsb2JhbEJpbmRpbmdDYXNlcyI6W119Cg==","stderrBase64":"CnN1Y2FmaW5hLXBsYW5uZXItcmVjb3JkLWFkbWlzc2lvbi50ZXN0LnRzOgoocGFzcykgUGxhbm5lciByZWNvcmQgZmFjdG9yeSBhZG1pc3Npb24gYW5kIG9yaWdpbmFsIGZhbGxiYWNrOiBjdXN0b20tcHJvamVjdG9yIFs3ODEwLjcwbXNdCgogMSBwYXNzCiAwIGZhaWwKIDM2IGV4cGVjdCgpIGNhbGxzClJhbiAxIHRlc3QgYWNyb3NzIDEgZmlsZS4gWzcuODNzXQo="}
+2026-11-28T18:38:01.6645791Z SF_PLANNER_RECORD_ADMISSION_PARENT {"schema":"sf-planner-record-admission-v1","mode":"custom-projector","pid":4286,"order":["runtime-producer-loaded","factory-loaded-and-input-capture-installed","native-fixture-ready","all-admission-assertions-completed","native-resources-closed"],"bootstrapCurrent":true,"projectorMarked":false,"proofIssued":false,"canonicalReads":2,"coldAndHit":false,"opaqueWork":1,"opaqueOriginalIdentity":true,"statefulCallsAfterChange":1,"statefulThrowsAfterChange":0,"phases":{"entered":true,"cold":true,"assertions":true},"rootEgress":"ok","directRootEgress":"ok","originalOutcome":{"rejected":false,"state":"unavailable","sameSentinel":false},"directRootParity":true,"lateViewCompleted":false,"lateInputs":[],"portCases":[],"intrinsicCases":[],"globalBindingCases":[],"omniSpawns":1,"omniDelegations":0}
+2026-11-28T18:38:01.6729085Z SF_PLANNER_RECORD_ADMISSION_OUTPUT {"schema":"sf-child-output-v1","mode":"custom-clock","exitCode":0,"stdoutTruncated":false,"stderrTruncated":false,"stdoutBytes":1469,"stderrBytes":202,"stdoutBase64":"YnVuIHRlc3QgdjEuMy4xNCAoMGQ5YjI5NmEpClNGX0NPTVBPU0lUSU9OX1BIQVNFIHsiZml4dHVyZSI6InBsYW5uZXItcmVjb3JkLXByb29mLWFkbWlzc2lvbi1jdXN0b20tY2xvY2siLCJwaGFzZSI6Im5hdGl2ZS1maXh0dXJlIiwic3RhdGUiOiJzdGFydGVkIiwiZWxhcHNlZE1zIjowfQpTRl9DT01QT1NJVElPTl9QSEFTRSB7ImZpeHR1cmUiOiJwbGFubmVyLXJlY29yZC1wcm9vZi1hZG1pc3Npb24tY3VzdG9tLWNsb2NrIiwicGhhc2UiOiJuYXRpdmUtZml4dHVyZSIsInN0YXRlIjoicmV0dXJuZWQiLCJwaGFzZU1zIjo3MjQ3LCJlbGFwc2VkTXMiOjcyNDcsImFib3J0ZWQiOmZhbHNlfQpTRl9DT01QT1NJVElPTl9QSEFTRSB7ImZpeHR1cmUiOiJwbGFubmVyLXJlY29yZC1wcm9vZi1hZG1pc3Npb24tY3VzdG9tLWNsb2NrIiwicGhhc2UiOiJuYXRpdmUtb3duZXItYW5kLW9yaWdpbmFsLXByb2R1Y2VyIiwic3RhdGUiOiJzdGFydGVkIiwiZWxhcHNlZE1zIjo3MjQ4fQpTRl9DT01QT1NJVElPTl9QSEFTRSB7ImZpeHR1cmUiOiJwbGFubmVyLXJlY29yZC1wcm9vZi1hZG1pc3Npb24tY3VzdG9tLWNsb2NrIiwicGhhc2UiOiJuYXRpdmUtb3duZXItYW5kLW9yaWdpbmFsLXByb2R1Y2VyIiwic3RhdGUiOiJyZXR1cm5lZCIsInBoYXNlTXMiOjE1NiwiZWxhcHNlZE1zIjo3NDA0LCJhYm9ydGVkIjpmYWxzZX0KU0ZfUExBTk5FUl9SRUNPUkRfQURNSVNTSU9OIHsic2NoZW1hIjoic2YtcGxhbm5lci1yZWNvcmQtYWRtaXNzaW9uLXYxIiwibW9kZSI6ImN1c3RvbS1jbG9jayIsInBpZCI6NDMwMSwib3JkZXIiOlsicnVudGltZS1wcm9kdWNlci1sb2FkZWQiLCJmYWN0b3J5LWxvYWRlZC1hbmQtaW5wdXQtY2FwdHVyZS1pbnN0YWxsZWQiLCJuYXRpdmUtZml4dHVyZS1yZWFkeSIsImFsbC1hZG1pc3Npb24tYXNzZXJ0aW9ucy1jb21wbGV0ZWQiLCJuYXRpdmUtcmVzb3VyY2VzLWNsb3NlZCJdLCJib290c3RyYXBDdXJyZW50Ijp0cnVlLCJwcm9qZWN0b3JNYXJrZWQiOmZhbHNlLCJwcm9vZklzc3VlZCI6ZmFsc2UsImNhbm9uaWNhbFJlYWRzIjoyLCJjb2xkQW5kSGl0IjpmYWxzZSwib3BhcXVlV29yayI6MSwib3BhcXVlT3JpZ2luYWxJZGVudGl0eSI6dHJ1ZSwic3RhdGVmdWxDYWxsc0FmdGVyQ2hhbmdlIjoxLCJzdGF0ZWZ1bFRocm93c0FmdGVyQ2hhbmdlIjoxLCJwaGFzZXMiOnsiZW50ZXJlZCI6dHJ1ZSwiY29sZCI6dHJ1ZSwiYXNzZXJ0aW9ucyI6dHJ1ZX0sInJvb3RFZ3Jlc3MiOiJvayIsImRpcmVjdFJvb3RFZ3Jlc3MiOiJvayIsIm9yaWdpbmFsT3V0Y29tZSI6eyJyZWplY3RlZCI6ZmFsc2UsInN0YXRlIjoidW5hdmFpbGFibGUiLCJzYW1lU2VudGluZWwiOmZhbHNlfSwiZGlyZWN0Um9vdFBhcml0eSI6dHJ1ZSwibGF0ZVZpZXdDb21wbGV0ZWQiOmZhbHNlLCJsYXRlSW5wdXRzIjpbXSwicG9ydENhc2VzIjpbXSwiaW50cmluc2ljQ2FzZXMiOltdLCJnbG9iYWxCaW5kaW5nQ2FzZXMiOltdfQo=","stderrBase64":"CnN1Y2FmaW5hLXBsYW5uZXItcmVjb3JkLWFkbWlzc2lvbi50ZXN0LnRzOgoocGFzcykgUGxhbm5lciByZWNvcmQgZmFjdG9yeSBhZG1pc3Npb24gYW5kIG9yaWdpbmFsIGZhbGxiYWNrOiBjdXN0b20tY2xvY2sgWzc5NDIuNDVtc10KCiAxIHBhc3MKIDAgZmFpbAogMzcgZXhwZWN0KCkgY2FsbHMKUmFuIDEgdGVzdCBhY3Jvc3MgMSBmaWxlLiBbNy45NnNdCg=="}
+2026-11-28T18:38:01.6783100Z SF_PLANNER_RECORD_ADMISSION_PARENT {"schema":"sf-planner-record-admission-v1","mode":"custom-clock","pid":4301,"order":["runtime-producer-loaded","factory-loaded-and-input-capture-installed","native-fixture-ready","all-admission-assertions-completed","native-resources-closed"],"bootstrapCurrent":true,"projectorMarked":false,"proofIssued":false,"canonicalReads":2,"coldAndHit":false,"opaqueWork":1,"opaqueOriginalIdentity":true,"statefulCallsAfterChange":1,"statefulThrowsAfterChange":1,"phases":{"entered":true,"cold":true,"assertions":true},"rootEgress":"ok","directRootEgress":"ok","originalOutcome":{"rejected":false,"state":"unavailable","sameSentinel":false},"directRootParity":true,"lateViewCompleted":false,"lateInputs":[],"portCases":[],"intrinsicCases":[],"globalBindingCases":[],"omniSpawns":1,"omniDelegations":0}
+2026-11-28T18:38:01.6834281Z SF_PLANNER_RECORD_ADMISSION_OUTPUT {"schema":"sf-child-output-v1","mode":"custom-enumerate","exitCode":0,"stdoutTruncated":false,"stderrTruncated":false,"stdoutBytes":1482,"stderrBytes":206,"stdoutBase64":"YnVuIHRlc3QgdjEuMy4xNCAoMGQ5YjI5NmEpClNGX0NPTVBPU0lUSU9OX1BIQVNFIHsiZml4dHVyZSI6InBsYW5uZXItcmVjb3JkLXByb29mLWFkbWlzc2lvbi1jdXN0b20tZW51bWVyYXRlIiwicGhhc2UiOiJuYXRpdmUtZml4dHVyZSIsInN0YXRlIjoic3RhcnRlZCIsImVsYXBzZWRNcyI6MX0KU0ZfQ09NUE9TSVRJT05fUEhBU0UgeyJmaXh0dXJlIjoicGxhbm5lci1yZWNvcmQtcHJvb2YtYWRtaXNzaW9uLWN1c3RvbS1lbnVtZXJhdGUiLCJwaGFzZSI6Im5hdGl2ZS1maXh0dXJlIiwic3RhdGUiOiJyZXR1cm5lZCIsInBoYXNlTXMiOjcxNzAsImVsYXBzZWRNcyI6NzE3MSwiYWJvcnRlZCI6ZmFsc2V9ClNGX0NPTVBPU0lUSU9OX1BIQVNFIHsiZml4dHVyZSI6InBsYW5uZXItcmVjb3JkLXByb29mLWFkbWlzc2lvbi1jdXN0b20tZW51bWVyYXRlIiwicGhhc2UiOiJuYXRpdmUtb3duZXItYW5kLW9yaWdpbmFsLXByb2R1Y2VyIiwic3RhdGUiOiJzdGFydGVkIiwiZWxhcHNlZE1zIjo3MTcxfQpTRl9DT01QT1NJVElPTl9QSEFTRSB7ImZpeHR1cmUiOiJwbGFubmVyLXJlY29yZC1wcm9vZi1hZG1pc3Npb24tY3VzdG9tLWVudW1lcmF0ZSIsInBoYXNlIjoibmF0aXZlLW93bmVyLWFuZC1vcmlnaW5hbC1wcm9kdWNlciIsInN0YXRlIjoicmV0dXJuZWQiLCJwaGFzZU1zIjoxMzIsImVsYXBzZWRNcyI6NzMwMywiYWJvcnRlZCI6ZmFsc2V9ClNGX1BMQU5ORVJfUkVDT1JEX0FETUlTU0lPTiB7InNjaGVtYSI6InNmLXBsYW5uZXItcmVjb3JkLWFkbWlzc2lvbi12MSIsIm1vZGUiOiJjdXN0b20tZW51bWVyYXRlIiwicGlkIjo0MzE2LCJvcmRlciI6WyJydW50aW1lLXByb2R1Y2VyLWxvYWRlZCIsImZhY3RvcnktbG9hZGVkLWFuZC1pbnB1dC1jYXB0dXJlLWluc3RhbGxlZCIsIm5hdGl2ZS1maXh0dXJlLXJlYWR5IiwiYWxsLWFkbWlzc2lvbi1hc3NlcnRpb25zLWNvbXBsZXRlZCIsIm5hdGl2ZS1yZXNvdXJjZXMtY2xvc2VkIl0sImJvb3RzdHJhcEN1cnJlbnQiOnRydWUsInByb2plY3Rvck1hcmtlZCI6dHJ1ZSwicHJvb2ZJc3N1ZWQiOmZhbHNlLCJjYW5vbmljYWxSZWFkcyI6MiwiY29sZEFuZEhpdCI6ZmFsc2UsIm9wYXF1ZVdvcmsiOjEsIm9wYXF1ZU9yaWdpbmFsSWRlbnRpdHkiOnRydWUsInN0YXRlZnVsQ2FsbHNBZnRlckNoYW5nZSI6MCwic3RhdGVmdWxUaHJvd3NBZnRlckNoYW5nZSI6MCwicGhhc2VzIjp7ImVudGVyZWQiOnRydWUsImNvbGQiOnRydWUsImFzc2VydGlvbnMiOnRydWV9LCJyb290RWdyZXNzIjoib2siLCJkaXJlY3RSb290RWdyZXNzIjoib2siLCJvcmlnaW5hbE91dGNvbWUiOnsicmVqZWN0ZWQiOmZhbHNlLCJzdGF0ZSI6ImZyZXNoIiwic2FtZVNlbnRpbmVsIjpmYWxzZX0sImRpcmVjdFJvb3RQYXJpdHkiOnRydWUsImxhdGVWaWV3Q29tcGxldGVkIjpmYWxzZSwibGF0ZUlucHV0cyI6W10sInBvcnRDYXNlcyI6W10sImludHJpbnNpY0Nhc2VzIjpbXSwiZ2xvYmFsQmluZGluZ0Nhc2VzIjpbXX0K","stderrBase64":"CnN1Y2FmaW5hLXBsYW5uZXItcmVjb3JkLWFkbWlzc2lvbi50ZXN0LnRzOgoocGFzcykgUGxhbm5lciByZWNvcmQgZmFjdG9yeSBhZG1pc3Npb24gYW5kIG9yaWdpbmFsIGZhbGxiYWNrOiBjdXN0b20tZW51bWVyYXRlIFs3ODQwLjA4bXNdCgogMSBwYXNzCiAwIGZhaWwKIDM1IGV4cGVjdCgpIGNhbGxzClJhbiAxIHRlc3QgYWNyb3NzIDEgZmlsZS4gWzcuODZzXQo="}
+2026-11-28T18:38:01.6879194Z SF_PLANNER_RECORD_ADMISSION_PARENT {"schema":"sf-planner-record-admission-v1","mode":"custom-enumerate","pid":4316,"order":["runtime-producer-loaded","factory-loaded-and-input-capture-installed","native-fixture-ready","all-admission-assertions-completed","native-resources-closed"],"bootstrapCurrent":true,"projectorMarked":true,"proofIssued":false,"canonicalReads":2,"coldAndHit":false,"opaqueWork":1,"opaqueOriginalIdentity":true,"statefulCallsAfterChange":0,"statefulThrowsAfterChange":0,"phases":{"entered":true,"cold":true,"assertions":true},"rootEgress":"ok","directRootEgress":"ok","originalOutcome":{"rejected":false,"state":"fresh","sameSentinel":false},"directRootParity":true,"lateViewCompleted":false,"lateInputs":[],"portCases":[],"intrinsicCases":[],"globalBindingCases":[],"omniSpawns":1,"omniDelegations":0}
+2026-11-28T18:38:01.6930302Z SF_PLANNER_RECORD_ADMISSION_OUTPUT {"schema":"sf-child-output-v1","mode":"runtime-before-factory","exitCode":0,"stdoutTruncated":false,"stderrTruncated":false,"stdoutBytes":1568,"stderrBytes":212,"stdoutBase64":"YnVuIHRlc3QgdjEuMy4xNCAoMGQ5YjI5NmEpClNGX0NPTVBPU0lUSU9OX1BIQVNFIHsiZml4dHVyZSI6InBsYW5uZXItcmVjb3JkLXByb29mLWFkbWlzc2lvbi1ydW50aW1lLWJlZm9yZS1mYWN0b3J5IiwicGhhc2UiOiJuYXRpdmUtZml4dHVyZSIsInN0YXRlIjoic3RhcnRlZCIsImVsYXBzZWRNcyI6MX0KU0ZfQ09NUE9TSVRJT05fUEhBU0UgeyJmaXh0dXJlIjoicGxhbm5lci1yZWNvcmQtcHJvb2YtYWRtaXNzaW9uLXJ1bnRpbWUtYmVmb3JlLWZhY3RvcnkiLCJwaGFzZSI6Im5hdGl2ZS1maXh0dXJlIiwic3RhdGUiOiJyZXR1cm5lZCIsInBoYXNlTXMiOjcxNTMsImVsYXBzZWRNcyI6NzE1NCwiYWJvcnRlZCI6ZmFsc2V9ClNGX0NPTVBPU0lUSU9OX1BIQVNFIHsiZml4dHVyZSI6InBsYW5uZXItcmVjb3JkLXByb29mLWFkbWlzc2lvbi1ydW50aW1lLWJlZm9yZS1mYWN0b3J5IiwicGhhc2UiOiJuYXRpdmUtb3duZXItYW5kLW9yaWdpbmFsLXByb2R1Y2VyIiwic3RhdGUiOiJzdGFydGVkIiwiZWxhcHNlZE1zIjo3MTU0fQpTRl9DT01QT1NJVElPTl9QSEFTRSB7ImZpeHR1cmUiOiJwbGFubmVyLXJlY29yZC1wcm9vZi1hZG1pc3Npb24tcnVudGltZS1iZWZvcmUtZmFjdG9yeSIsInBoYXNlIjoibmF0aXZlLW93bmVyLWFuZC1vcmlnaW5hbC1wcm9kdWNlciIsInN0YXRlIjoicmV0dXJuZWQiLCJwaGFzZU1zIjoxNTEsImVsYXBzZWRNcyI6NzMwNiwiYWJvcnRlZCI6ZmFsc2V9ClNGX1BMQU5ORVJfUkVDT1JEX0FETUlTU0lPTiB7InNjaGVtYSI6InNmLXBsYW5uZXItcmVjb3JkLWFkbWlzc2lvbi12MSIsIm1vZGUiOiJydW50aW1lLWJlZm9yZS1mYWN0b3J5IiwicGlkIjo0MzMyLCJvcmRlciI6WyJydW50aW1lLXByb2R1Y2VyLWxvYWRlZCIsInN0YXRlZnVsLXZpZXctaW5zdGFsbGVkLWJlZm9yZS1mYWN0b3J5LWltcG9ydCIsImZhY3RvcnktbG9hZGVkLWFuZC1pbnB1dC1jYXB0dXJlLWluc3RhbGxlZCIsIm5hdGl2ZS1maXh0dXJlLXJlYWR5IiwiYWxsLWFkbWlzc2lvbi1hc3NlcnRpb25zLWNvbXBsZXRlZCIsIm5hdGl2ZS1yZXNvdXJjZXMtY2xvc2VkIl0sImJvb3RzdHJhcEN1cnJlbnQiOmZhbHNlLCJwcm9qZWN0b3JNYXJrZWQiOmZhbHNlLCJwcm9vZklzc3VlZCI6ZmFsc2UsImNhbm9uaWNhbFJlYWRzIjoyLCJjb2xkQW5kSGl0IjpmYWxzZSwib3BhcXVlV29yayI6MSwib3BhcXVlT3JpZ2luYWxJZGVudGl0eSI6dHJ1ZSwic3RhdGVmdWxDYWxsc0FmdGVyQ2hhbmdlIjoxLCJzdGF0ZWZ1bFRocm93c0FmdGVyQ2hhbmdlIjoxLCJwaGFzZXMiOnsiZW50ZXJlZCI6dHJ1ZSwiY29sZCI6dHJ1ZSwiYXNzZXJ0aW9ucyI6dHJ1ZX0sInJvb3RFZ3Jlc3MiOiJvayIsImRpcmVjdFJvb3RFZ3Jlc3MiOiJvayIsIm9yaWdpbmFsT3V0Y29tZSI6eyJyZWplY3RlZCI6ZmFsc2UsInN0YXRlIjoidW5hdmFpbGFibGUiLCJzYW1lU2VudGluZWwiOmZhbHNlfSwiZGlyZWN0Um9vdFBhcml0eSI6dHJ1ZSwibGF0ZVZpZXdDb21wbGV0ZWQiOmZhbHNlLCJsYXRlSW5wdXRzIjpbXSwicG9ydENhc2VzIjpbXSwiaW50cmluc2ljQ2FzZXMiOltdLCJnbG9iYWxCaW5kaW5nQ2FzZXMiOltdfQo=","stderrBase64":"CnN1Y2FmaW5hLXBsYW5uZXItcmVjb3JkLWFkbWlzc2lvbi50ZXN0LnRzOgoocGFzcykgUGxhbm5lciByZWNvcmQgZmFjdG9yeSBhZG1pc3Npb24gYW5kIG9yaWdpbmFsIGZhbGxiYWNrOiBydW50aW1lLWJlZm9yZS1mYWN0b3J5IFs3ODMzLjc0bXNdCgogMSBwYXNzCiAwIGZhaWwKIDM4IGV4cGVjdCgpIGNhbGxzClJhbiAxIHRlc3QgYWNyb3NzIDEgZmlsZS4gWzcuODVzXQo="}
+2026-11-28T18:38:01.6977971Z SF_PLANNER_RECORD_ADMISSION_PARENT {"schema":"sf-planner-record-admission-v1","mode":"runtime-before-factory","pid":4332,"order":["runtime-producer-loaded","stateful-view-installed-before-factory-import","factory-loaded-and-input-capture-installed","native-fixture-ready","all-admission-assertions-completed","native-resources-closed"],"bootstrapCurrent":false,"projectorMarked":false,"proofIssued":false,"canonicalReads":2,"coldAndHit":false,"opaqueWork":1,"opaqueOriginalIdentity":true,"statefulCallsAfterChange":1,"statefulThrowsAfterChange":1,"phases":{"entered":true,"cold":true,"assertions":true},"rootEgress":"ok","directRootEgress":"ok","originalOutcome":{"rejected":false,"state":"unavailable","sameSentinel":false},"directRootParity":true,"lateViewCompleted":false,"lateInputs":[],"portCases":[],"intrinsicCases":[],"globalBindingCases":[],"omniSpawns":1,"omniDelegations":0}
+2026-11-28T18:38:01.6981122Z 
+2026-11-28T18:38:01.6981423Z test/product/wp10/integration/planner-record-proof-scope.test.ts:
+2026-11-28T18:38:01.6982159Z (pass) Planner record proofs preserve complete canonical values within only one live owner [7462.70ms]
+2026-11-28T18:38:01.6983022Z (pass) Planner record proofs refuse changed authority, pending work and expired owners without replay [7276.74ms]
+2026-11-28T18:38:01.6983851Z (pass) Planner record proofs preserve original observations outside their retained set [7107.58ms]
+2026-11-28T18:38:01.6985066Z (pass) Planner proof bookkeeping keeps private collections away from late cleanup hooks [7020.16ms]
+2026-11-28T18:38:01.6985468Z 
+2026-11-28T18:38:01.6985761Z test/product/wp10/integration/planner-record-proof-wiring.test.ts:
+2026-11-28T18:38:01.6986537Z (pass) Planner record proof wiring uses the real business and outer criteria owner in an isolated process [15280.53ms]
+2026-11-28T18:38:01.6986991Z 
+2026-11-28T18:38:01.6987291Z test/product/wp10/integration/planner-record-proof-admission.test.ts:
+2026-11-28T18:38:01.6988006Z (pass) Planner record admission keeps original callbacks and bootstrap order: canonical [8344.57ms]
+2026-11-28T18:38:01.6988834Z (pass) Planner record admission keeps original callbacks and bootstrap order: custom-projector [7860.96ms]
+2026-11-28T18:38:01.6989655Z (pass) Planner record admission keeps original callbacks and bootstrap order: custom-clock [7993.00ms]
+2026-11-28T18:38:01.6990512Z (pass) Planner record admission keeps original callbacks and bootstrap order: custom-enumerate [7889.54ms]
+2026-11-28T18:38:01.6991373Z (pass) Planner record admission keeps original callbacks and bootstrap order: runtime-before-factory [7885.94ms]
+2026-11-28T18:38:01.6991813Z 
+2026-11-28T18:38:01.6991906Z  10 pass
+2026-11-28T18:38:01.6992114Z  0 fail
+2026-11-28T18:38:01.6992331Z  571 expect() calls
+2026-11-28T18:38:01.6992628Z Ran 10 tests across 3 files. [84.72s]
+2026-11-28T18:38:01.6992825Z 
+2026-11-28T18:38:01.6994210Z {"verification":"sf613-c24-planner-scenario-work-focal","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","historicalCompositionBase":"4b62fa9f8ef2e29d1b0e2470045c459487b9c0cc"}
+2026-11-28T18:38:14.8955140Z {"gate":"Planner scenario work lease whole-file with one isolated child","source":"ff1dc37ddd004ee35b53170c41c4d1fdc56866d3","sourceTree":"05155baf56c3e9a6e52c88d9387855f72815cf14","snapshot":"d31ede7e5f5be540f1d59342462f0abec1a76c15","run":"46175895509","command":["/home/runner/.bun/bin/bun","test","./test/sucafina-planner-scenario-work.test.ts"],"cwd":"apps/cli","exitCode":0,"durationMs":13417,"stdoutTruncated":false,"stderrTruncated":false}
+2026-11-28T18:38:14.8957561Z bun test v1.3.14 (0d9b296a)
+2026-11-28T18:38:14.9135171Z SF_PLANNER_SCENARIO_WORK_OUTPUT {"schema":"sf-child-output-v1","exitCode":0,"stdoutTruncated":false,"stderrTruncated":false,"stdoutBytes":2689,"stderrBytes":236,"stdoutBase64":"YnVuIHRlc3QgdjEuMy4xNCAoMGQ5YjI5NmEpClNGX0NPTVBPU0lUSU9OX1BIQVNFIHsiZml4dHVyZSI6InBsYW5uZXItc2NlbmFyaW8td29yay1sZWFzZSIsInBoYXNlIjoibmF0aXZlLWZpeHR1cmUiLCJzdGF0ZSI6InN0YXJ0ZWQiLCJlbGFwc2VkTXMiOjB9ClNGX0NPTVBPU0lUSU9OX1BIQVNFIHsiZml4dHVyZSI6InBsYW5uZXItc2NlbmFyaW8td29yay1sZWFzZSIsInBoYXNlIjoibmF0aXZlLWZpeHR1cmUiLCJzdGF0ZSI6InJldHVybmVkIiwicGhhc2VNcyI6NzE3NCwiZWxhcHNlZE1zIjo3MTc0LCJhYm9ydGVkIjpmYWxzZX0KU0ZfQ09NUE9TSVRJT05fUEhBU0UgeyJmaXh0dXJlIjoicGxhbm5lci1zY2VuYXJpby13b3JrLWxlYXNlIiwicGhhc2UiOiJhYnNlbnQtcmV0YWlucy1sb2dpY2FsLW1lbW8iLCJzdGF0ZSI6InN0YXJ0ZWQiLCJlbGFwc2VkTXMiOjcxNzl9ClNGX0NPTVBPU0lUSU9OX1BIQVNFIHsiZml4dHVyZSI6InBsYW5uZXItc2NlbmFyaW8td29yay1sZWFzZSIsInBoYXNlIjoiYWJzZW50LXJldGFpbnMtbG9naWNhbC1tZW1vIiwic3RhdGUiOiJyZXR1cm5lZCIsInBoYXNlTXMiOjI5NDgsImVsYXBzZWRNcyI6MTAxMjcsImFib3J0ZWQiOmZhbHNlfQpTRl9DT01QT1NJVElPTl9QSEFTRSB7ImZpeHR1cmUiOiJwbGFubmVyLXNjZW5hcmlvLXdvcmstbGVhc2UiLCJwaGFzZSI6InJlYWwtZmluYW5jZS1leGFjdC13b3JrLWFuZC1jYW5vbmljYWwtcmVhZGVyIiwic3RhdGUiOiJzdGFydGVkIiwiZWxhcHNlZE1zIjoxMDEyOH0KU0ZfQ09NUE9TSVRJT05fUEhBU0UgeyJmaXh0dXJlIjoicGxhbm5lci1zY2VuYXJpby13b3JrLWxlYXNlIiwicGhhc2UiOiJyZWFsLWZpbmFuY2UtZXhhY3Qtd29yay1hbmQtY2Fub25pY2FsLXJlYWRlciIsInN0YXRlIjoicmV0dXJuZWQiLCJwaGFzZU1zIjoxMDkwLCJlbGFwc2VkTXMiOjExMjE3LCJhYm9ydGVkIjpmYWxzZX0KU0ZfQ09NUE9TSVRJT05fUEhBU0UgeyJmaXh0dXJlIjoicGxhbm5lci1zY2VuYXJpby13b3JrLWxlYXNlIiwicGhhc2UiOiJjbG9zZWQtZnJhbWUtY2Fubm90LWJlLXJlcGxhY2VkLWR1cmluZy1yZWFkZXItYXdhaXQiLCJzdGF0ZSI6InN0YXJ0ZWQiLCJlbGFwc2VkTXMiOjExMjE3fQpTRl9DT01QT1NJVElPTl9QSEFTRSB7ImZpeHR1cmUiOiJwbGFubmVyLXNjZW5hcmlvLXdvcmstbGVhc2UiLCJwaGFzZSI6ImNsb3NlZC1mcmFtZS1jYW5ub3QtYmUtcmVwbGFjZWQtZHVyaW5nLXJlYWRlci1hd2FpdCIsInN0YXRlIjoicmV0dXJuZWQiLCJwaGFzZU1zIjo0MjksImVsYXBzZWRNcyI6MTE2NDYsImFib3J0ZWQiOmZhbHNlfQpTRl9DT01QT1NJVElPTl9QSEFTRSB7ImZpeHR1cmUiOiJwbGFubmVyLXNjZW5hcmlvLXdvcmstbGVhc2UiLCJwaGFzZSI6Im5lc3RlZC1yZWNvcmQtd29yay1wb2lzb25zLWluc3RlYWQtb2YtcmVwbGF5aW5nIiwic3RhdGUiOiJzdGFydGVkIiwiZWxhcHNlZE1zIjoxMTY0Nn0KU0ZfQ09NUE9TSVRJT05fUEhBU0UgeyJmaXh0dXJlIjoicGxhbm5lci1zY2VuYXJpby13b3JrLWxlYXNlIiwicGhhc2UiOiJuZXN0ZWQtcmVjb3JkLXdvcmstcG9pc29ucy1pbnN0ZWFkLW9mLXJlcGxheWluZyIsInN0YXRlIjoicmV0dXJuZWQiLCJwaGFzZU1zIjozOTksImVsYXBzZWRNcyI6MTIwNDUsImFib3J0ZWQiOmZhbHNlfQpTRl9DT01QT1NJVElPTl9QSEFTRSB7ImZpeHR1cmUiOiJwbGFubmVyLXNjZW5hcmlvLXdvcmstbGVhc2UiLCJwaGFzZSI6Im9yZGVyZWQtaW5wdXQtcmVtYWlucy1jdXJyZW50LWFmdGVyLWZ1bGwtcmVhZGVyIiwic3RhdGUiOiJzdGFydGVkIiwiZWxhcHNlZE1zIjoxMjA0NX0KU0ZfQ09NUE9TSVRJT05fUEhBU0UgeyJmaXh0dXJlIjoicGxhbm5lci1zY2VuYXJpby13b3JrLWxlYXNlIiwicGhhc2UiOiJvcmRlcmVkLWlucHV0LXJlbWFpbnMtY3VycmVudC1hZnRlci1mdWxsLXJlYWRlciIsInN0YXRlIjoicmV0dXJuZWQiLCJwaGFzZU1zIjo0MTEsImVsYXBzZWRNcyI6MTI0NTYsImFib3J0ZWQiOmZhbHNlfQpTRl9QTEFOTkVSX1NDRU5BUklPX1dPUktfTEVBU0UgeyJzY2hlbWEiOiJzZi1wbGFubmVyLXNjZW5hcmlvLXdvcmstdjEiLCJxdWFsaWZpY2F0aW9uIjpmYWxzZSwicGlkIjo0Mzc3LCJuYXRpdmVGaW5hbmNlV29ya3MiOjEsInBvc2l0aXZlQ2Fub25pY2FsQmF0Y2hlcyI6MiwiYWJzZW50Q2Fub25pY2FsQmF0Y2hlcyI6MSwicmVwbGFjZWRGcmFtZUJhdGNoZXMiOjEsInBvaXNvbmVkRnJhbWVCYXRjaGVzIjoxLCJtdXRhdGVkUGFpckJhdGNoZXMiOjEsInJlZnVzZWROZXN0ZWRXb3JrcyI6MCwib3V0Y29tZXMiOlsiYWJzZW50LWtlZXBzLW9yaWdpbmFsLWxvZ2ljYWwtcm91dGUiLCJyZWFsLWZpbmFuY2Utb3duZXIiLCJvcmlnaW5hbC1mYWN0b3J5LXJlYWRlciIsImZ1bGwtcmVhZGVyLW9uY2UtcGVyLWNhbGwiLCJ1bnJlZ2lzdGVyZWQtc2NvcGUtYWJzZW50IiwiZm9yZWlnbi1ob3N0LXJlYWRlci1jYWxsLXJlZnVzZWQiLCJvcmRlcmVkLXBhaXItb25seSIsIndvcmstbGVhc2UtY2xvc2VzIiwiZXhhY3QtZnJhbWUtbm90LWNvbXBhdGlibGUtcmVwbGFjZW1lbnQiLCJsYXRlLXJlYWQtZGVuaWVkLXdpdGhvdXQtcmVwbGF5IiwicmVlbnRyYW50LWZyYW1lLWRlbmllZC13aXRob3V0LXdvcmstb3ItcmVwbGF5IiwiY2FsbGVyLXBhaXItY2hhbmdlLWRlbmllZC1hZnRlci1hd2FpdCIsIm5hdGl2ZS1yZXNvdXJjZXMtY2xvc2VkIl19Cg==","stderrBase64":"CnN1Y2FmaW5hLXBsYW5uZXItc2NlbmFyaW8td29yay50ZXN0LnRzOgoocGFzcykgVGhlIGV4YWN0IG5hdGl2ZSBzY2VuYXJpbyB3b3JrIHNlbGVjdHMgdGhlIGZ1bGwgY2Fub25pY2FsIHJlYWRlciBhbmQgcmVmdXNlcyBsb3N0IGxlYXNlcyB3aXRob3V0IHJlcGxheSBbMTI5ODYuODltc10KCiAxIHBhc3MKIDAgZmFpbAogODcgZXhwZWN0KCkgY2FsbHMKUmFuIDEgdGVzdCBhY3Jvc3MgMSBmaWxlLiBbMTMuMDBzXQo="}
+2026-11-28T18:38:14.9253465Z SF_PLANNER_SCENARIO_WORK_LEASE {"schema":"sf-planner-scenario-work-v1","qualification":false,"pid":4377,"nativeFinanceWorks":1,"positiveCanonicalBatches":2,"absentCanonicalBatches":1,"replacedFrameBatches":1,"poisonedFrameBatches":1,"mutatedPairBatches":1,"refusedNestedWorks":0,"outcomes":["absent-keeps-original-logical-route","real-finance-owner","original-factory-reader","full-reader-once-per-call","unregistered-scope-absent","foreign-host-reader-call-refused","ordered-pair-only","work-lease-closes","exact-frame-not-compatible-replacement","late-read-denied-without-replay","reentrant-frame-denied-without-work-or-replay","caller-pair-change-denied-after-await","native-resources-closed"],"omniSpawns":1,"omniDelegations":0}
+2026-11-28T18:38:14.9256493Z 
+2026-11-28T18:38:14.9256716Z test/sucafina-planner-scenario-work.test.ts:
+2026-11-28T18:38:14.9257429Z (pass) Planner scenario work keeps exact native ownership and the complete canonical sibling reader [13379.92ms]
+2026-11-28T18:38:14.9257871Z 
+2026-11-28T18:38:14.9257970Z  1 pass
+2026-11-28T18:38:14.9258177Z  0 fail
+2026-11-28T18:38:14.9258397Z  7 expect() calls
+2026-11-28T18:38:14.9258686Z Ran 1 test across 1 file. [13.40s]
+2026-11-28T18:38:14.9258876Z 
+2026-11-28T18:38:14.9259335Z (pass) Planner scenario work keeps exact private admission and complete canonical reads [13418.47ms]
+2026-11-28T18:38:14.9259733Z 
+2026-11-28T18:38:14.9259830Z  13 pass
+2026-11-28T18:38:14.9260043Z  0 fail
+2026-11-28T18:38:14.9260264Z  67 expect() calls
+2026-11-28T18:38:14.9260553Z Ran 13 tests across 1 file. [636.59s]
+2026-11-28T18:38:14.9261438Z omni positive control [2d25d1cb048f3b3b652862376f7f3b05]: pass (declared: 13 test(s) in test/sucafina-proof-verification.test.ts); 19 omni spawn(s), 0 delegated.
+2026-11-28T18:38:15.0072960Z Post job cleanup.
+2026-11-28T18:38:15.0077273Z ##[start-action display=Setup Bun;id=__26e1020c-5d68-444f-94f4-80c035b088d6.__oven-sh_setup-bun]
+2026-11-28T18:38:15.0118395Z Post job cleanup.
+2026-11-28T18:38:15.1904263Z ##[end-action id=__26e1020c-5d68-444f-94f4-80c035b088d6.__oven-sh_setup-bun;outcome=success;conclusion=success;duration_ms=182]
+2026-11-28T18:38:15.1907205Z ##[start-action display=Setup Node;id=__26e1020c-5d68-444f-94f4-80c035b088d6.__actions_setup-node]
+2026-11-28T18:38:15.1956865Z Post job cleanup.
+2026-11-28T18:38:15.3566501Z (node:4421) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-28T18:38:15.3568196Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-28T18:38:15.3728773Z ##[end-action id=__26e1020c-5d68-444f-94f4-80c035b088d6.__actions_setup-node;outcome=success;conclusion=success;duration_ms=182]
+2026-11-28T18:38:15.3818202Z Post job cleanup.
+2026-11-28T18:38:15.5291287Z (node:4429) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-28T18:38:15.5292417Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-28T18:38:15.5547075Z Post job cleanup.
+2026-11-28T18:38:15.6564213Z [command]/usr/bin/git version
+2026-11-28T18:38:15.6642290Z git version 2.56.1
+2026-11-28T18:38:15.6681855Z Copying '/home/runner/.gitconfig' to '/home/runner/work/_temp/822a3f99-7f7c-4fa0-a221-ce7f9728b224/.gitconfig'
+2026-11-28T18:38:15.6694601Z Temporarily overriding HOME='/home/runner/work/_temp/822a3f99-7f7c-4fa0-a221-ce7f9728b224' before making global git config changes
+2026-11-28T18:38:15.6696680Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-28T18:38:15.6714312Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Orchestra-SF/Orchestra-SF
+2026-11-28T18:38:15.6758134Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-28T18:38:15.6803315Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-28T18:38:15.7172029Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-28T18:38:15.7210750Z http.https://github.com/.extraheader
+2026-11-28T18:38:15.7228517Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-11-28T18:38:15.7277954Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-28T18:38:15.7585116Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-28T18:38:15.7641173Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-28T18:38:15.8098375Z Cleaning up orphan processes
+2026-11-28T18:38:15.8604618Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830, actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5, actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

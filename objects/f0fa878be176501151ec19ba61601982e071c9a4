@@ -1,0 +1,403 @@
+{
+  "schema": "sf613-c23-native-crossing-and-carrier-independent-review-v1",
+  "status": "ACK_STATIC_DRAFT_ONLY_NO_RUNTIME_QUALIFICATION",
+  "reviewer": "focal_migration",
+  "independence": {
+    "nativeTestAuthor": "teams_product",
+    "carrierAuthor": "root",
+    "reviewerAlsoAuthoredBI06": true,
+    "BI06SemanticIndependentReview": "8d08f0dfb09276983d52c8ee5c45b936bcc993a8",
+    "scope": "This receipt independently reviews the native C22 composition draft and the root carrier. The BI06 portion of the combined patch is integrity-checked here; its independent semantic review is the separate Teams receipt."
+  },
+  "base": {
+    "source": "ad3a4a7527baf1e092e87b5478626b2f0a3be57c",
+    "tree": "11bf210f469be26630c39db586bcfcce87e0de1b",
+    "candidate": null,
+    "candidateTree": null,
+    "snapshot": null,
+    "snapshotTree": null,
+    "run": null
+  },
+  "inputs": {
+    "nativeTest": {
+      "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/criterion-comparison-preferences-read.test.ts",
+      "base": {
+        "gitBlob": "b8f59389f0de1be542e36f375f1674c3bc75bd75",
+        "bytes": 44338,
+        "sha256": "8abbc98505500c8f2f4e1400da27af1183b48ce4c811082bc5d8200c708ef3f5",
+        "lf": 766
+      },
+      "post": {
+        "gitBlob": "1f4aeea29d8b730698c64f538b6015f5ef4b874b",
+        "bytes": 45786,
+        "sha256": "97b4a03da56bef8229b291f8311de73ca5ff9cd744bc4ee6a6e1879c42c73960",
+        "lf": 785
+      },
+      "patch": {
+        "gitBlob": "f685f1803f2bb5c3d43e50bf24c0e2b017c9d363",
+        "bytes": 3718,
+        "sha256": "c498ce680ae44646f24c708c2f64de9dad6e8d1c82d1664fe2e61b9d2539b088",
+        "lf": 53
+      }
+    },
+    "carrierBase": {
+      "gitBlob": "2705049e8e729678e24054ac2dacf4c844e8ba71",
+      "bytes": 15595,
+      "sha256": "966d79719108ce39feb1c72657bf8664ab61acd01b48b90b9c7fbfcb8a79193d",
+      "lf": 220
+    },
+    "carrierTemplate": {
+      "gitBlob": "4b47bbb5f7376ea8418ecf901a0e5df2cc8ba00f",
+      "bytes": 15777,
+      "sha256": "47f040faf95f409fe4dd248585d31d2e428bbc0f791adb4bd00851bf90e02a24",
+      "lf": 221
+    },
+    "carrierPatch": {
+      "gitBlob": "dd7998bc03c75be605c86a33b2b35b026d5850d0",
+      "bytes": 4613,
+      "sha256": "6a42887bb7957cfa1c3f458183a1b2895fc407f3f1455f2fba69387c36ed5c21",
+      "lf": 51
+    },
+    "carrierDerivation": {
+      "gitBlob": "e1fbf92697baa00fb0307d5a8ce9be8e4e8e06c3",
+      "bytes": 5387,
+      "sha256": "476910fc6e825f585de4f54962119083990341a5406aca5faf0913c4ad008593",
+      "lf": 139
+    },
+    "combinedSourcePatch": {
+      "gitBlob": "b90c0ddc475a211b6eda61961786abfe5c364b61",
+      "bytes": 4801,
+      "sha256": "a5348763e90ff995084f4ca8da5103acddefbfbb56c968632a04b26cc8c65f2b",
+      "lf": 67
+    },
+    "BI06Draft": {
+      "gitBlob": "8441167f6857c6517db863f353cc9a158a153b7f",
+      "bytes": 56668,
+      "sha256": "236021a67bfbb6031e0f8919994c8f2b558f31234737b453d17fab95e42f5c19",
+      "lf": 815
+    },
+    "BI06Support": {
+      "gitBlob": "1c69b285d7d59ff19e1e638dfb8fe519c0cf68f5",
+      "bytes": 4641,
+      "sha256": "733918eb4af1c132e903013050df1ea318e69a298d682d563a0f8460d9068386",
+      "lf": 131
+    },
+    "BI06IndependentPeer": {
+      "gitBlob": "8d08f0dfb09276983d52c8ee5c45b936bcc993a8",
+      "bytes": 5885,
+      "sha256": "9405e344a75f0c07b8679f4e9937168b50519e83554e7e5b4d99385dba96bb0c",
+      "lf": 172
+    }
+  },
+  "nativeReview": {
+    "delta": {
+      "files": 1,
+      "hunks": 1,
+      "addedLines": 30,
+      "removedLines": 11,
+      "bytes": 1448,
+      "lf": 19
+    },
+    "implementation": "The existing native positive prepares one pair using the already consumed comparison call, then executes real compare/store/proofs/bind/read inside business.withCase and this same recomposed portfolio.withComparisonObservation. No additional comparison, separate scope factory, native method interception or product endpoint is introduced.",
+    "typing": "The stored.kind check narrows the comparison before Prepared is returned. The generic scope callback returns PortResult<Prepared> with literal ok status; outer ok unwraps the accepted withCase result. This is a static signature review, not a typecheck result.",
+    "expectedAssertions": "owned(3) after bind and owned(2) after explicit read retain the real verify counter and post-proof physical-scope checks. The outer logical scope is not itself presented as physical admission.",
+    "negativePlacement": "Method drift and principal revocation remain outside the completed outer logical scope; their existing one-batch/one-proof checks and finally restorations are literal. No claim is made that those negatives test drift inside the new outer scope.",
+    "cleanup": "The entire local fixture/factory seam, ALS separation, proof method restore, portfolio dispose and deadline cleanup remain literal.",
+    "preservedStaticCounts": {
+      "declarations": 5,
+      "expectSites": 125,
+      "reportEmissions": 3,
+      "outcomes": 17,
+      "awaitTokens": 78,
+      "previousAwaitTokens": 73
+    },
+    "deadlines": {
+      "oldCooperative": [
+        12000,
+        12000
+      ],
+      "oldBun": [
+        15000,
+        15000
+      ],
+      "singleCooperative": 50000,
+      "singleBun": 60000,
+      "multipleCooperative": 50000,
+      "multipleBun": 60000,
+      "unsupportedCooperative": 240000,
+      "unsupportedBun": 270000,
+      "wholeFileBunSum": 420000
+    },
+    "dependenciesAlreadyRead": [
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/sensitivity-observation-fixture.ts",
+        "gitBlob": "120f4169cec2e5e82a961399230476a83a5425b7"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-services.ts",
+        "gitBlob": "ee6a5c7a9476ce1786d3532985571f7097becc35"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-authority.ts",
+        "gitBlob": "05f6f4fd963dd2746220a44ec8115ea4c0a40e1a"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-comparison-scope.ts",
+        "gitBlob": "b29b78a9d5d4159d1eec763e773ff34464e34821"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-comparison-observation.ts",
+        "gitBlob": "6c34520bf11aa42c0d42244a830bf00433894757"
+      }
+    ]
+  },
+  "carrierReview": {
+    "delta": {
+      "anchors": 6,
+      "hunks": 4,
+      "addedLines": 7,
+      "removedLines": 6,
+      "bytes": 182,
+      "lf": 1
+    },
+    "engineAndG2ThroughG10Literal": true,
+    "commandsArgvCwdAndDeadlinesLiteral": true,
+    "expected": {
+      "groups": 10,
+      "commands": 16,
+      "truncationIndicators": 32,
+      "functionalProcesses": 6,
+      "functionalDeclarations": 22,
+      "reportEmissions": 11,
+      "pins": 26,
+      "retainedPins": 24,
+      "retargetedPins": 1,
+      "addedPins": 1
+    },
+    "bindTokens": [
+      {
+        "value": "__SF613_SOURCE_SHA__",
+        "count": 1,
+        "width": 20
+      },
+      {
+        "value": "__SF613_SOURCE_TREE__",
+        "count": 1,
+        "width": 21
+      }
+    ],
+    "boundWidthModelBytes": 15816,
+    "sourceMetadata": {
+      "immediateBase": "ad3a4a7527baf1e092e87b5478626b2f0a3be57c",
+      "modifiedTests": 2,
+      "modifiedProductFiles": 0,
+      "addedPaths": 0
+    },
+    "futureSnapshot": {
+      "soleParent": "future actual reviewed source",
+      "adds": [
+        ".ci-run.json",
+        "apps/cli/test/sucafina-proof-verification.test.ts"
+      ],
+      "request": "4a7b64a8392138f1b79d386557e48ac4453617f5"
+    },
+    "G10": {
+      "processMs": 450000,
+      "parentMs": 510000,
+      "wholeFile": true,
+      "nameFilter": null,
+      "requiredC22ReportLines": 3
+    },
+    "configuredCeilings": {
+      "commandsMs": 2070000,
+      "parentsMs": 2730000,
+      "jobMs": 2700000,
+      "statement": "34m30 configured process caps and 45m30 configured parent caps are unchanged; their sums are not observed durations or a promise to fit the45m job."
+    },
+    "BI06": "Its new pin is checked as source identity only. The focal does not execute the BI journey."
+  },
+  "review": {
+    "checkCount": 40,
+    "checks": [
+      {
+        "name": "native preimage authenticated",
+        "passed": true
+      },
+      {
+        "name": "native postimage authenticated",
+        "passed": true
+      },
+      {
+        "name": "native patch authenticated",
+        "passed": true
+      },
+      {
+        "name": "native patch applies literally",
+        "passed": true
+      },
+      {
+        "name": "native patch inverts literally",
+        "passed": true
+      },
+      {
+        "name": "native prefix including fixture and controlled protocol unchanged",
+        "passed": true
+      },
+      {
+        "name": "native suffix including negatives and cleanup unchanged",
+        "passed": true
+      },
+      {
+        "name": "five declarations preserved",
+        "passed": true
+      },
+      {
+        "name": "125 expect sites preserved",
+        "passed": true
+      },
+      {
+        "name": "three report sites preserved",
+        "passed": true
+      },
+      {
+        "name": "17 outcome labels and loop populations preserved",
+        "passed": true
+      },
+      {
+        "name": "all cooperative and Bun deadline declarations unchanged",
+        "passed": true
+      },
+      {
+        "name": "same recomposed Portfolio owns outer scope and bind/read",
+        "passed": true
+      },
+      {
+        "name": "same validated admitted call and case are captured throughout",
+        "passed": true
+      },
+      {
+        "name": "original preparation comparator invoked once without extra warmup",
+        "passed": true
+      },
+      {
+        "name": "withCase encloses withComparisonObservation",
+        "passed": true
+      },
+      {
+        "name": "generic PortResult return retains narrowed comparison Prepared shape",
+        "passed": true
+      },
+      {
+        "name": "ok after outer call requires accepted return and prevents swallowed assertion from passing",
+        "passed": true
+      },
+      {
+        "name": "method and principal negatives follow positive scope closure",
+        "passed": true
+      },
+      {
+        "name": "method restore principal restore deadline cleanup literal",
+        "passed": true
+      },
+      {
+        "name": "78 await tokens reflect moved preparation without new compare",
+        "passed": true
+      },
+      {
+        "name": "carrier base and postimage authenticated",
+        "passed": true
+      },
+      {
+        "name": "carrier patch and derivation authenticated",
+        "passed": true
+      },
+      {
+        "name": "six unique anchors apply and invert completely",
+        "passed": true
+      },
+      {
+        "name": "carrier unified patch applies and inverts completely",
+        "passed": true
+      },
+      {
+        "name": "runCommand engine unchanged",
+        "passed": true
+      },
+      {
+        "name": "G2 through G10 entirely literal",
+        "passed": true
+      },
+      {
+        "name": "ten groups and ten hosted identity and Omni checks",
+        "passed": true
+      },
+      {
+        "name": "sixteen commands retain two truncation indicators and refusal",
+        "passed": true
+      },
+      {
+        "name": "26 distinct pinned paths",
+        "passed": true
+      },
+      {
+        "name": "24 pins literal one retarget one addition",
+        "passed": true
+      },
+      {
+        "name": "two unique source/tree tokens remain guarded",
+        "passed": true
+      },
+      {
+        "name": "bound-width model 15816 bytes is data only",
+        "passed": true
+      },
+      {
+        "name": "prior argv cwd deadlines and output capture unchanged",
+        "passed": true
+      },
+      {
+        "name": "configured command caps sum 2070000 ms",
+        "passed": true
+      },
+      {
+        "name": "configured parent caps sum 2730000 ms",
+        "passed": true
+      },
+      {
+        "name": "combined two-file source patch applies and inverts literally",
+        "passed": true
+      },
+      {
+        "name": "combined source patch is exactly the two individual patches",
+        "passed": true
+      },
+      {
+        "name": "source draft changes two tests and zero product files",
+        "passed": true
+      },
+      {
+        "name": "BI separate independent peer receipt authenticated",
+        "passed": true
+      }
+    ],
+    "findings": []
+  },
+  "limits": [
+    "No test, compiler, repository code or CI was executed by this reviewer.",
+    "No runtime success, physical admission, speedup, cache-hit or full HTTP qualification follows from this draft review.",
+    "All replay/freshness/readback/fence behavior remains implemented by unchanged product code.",
+    "The BI06 readiness change is not an established repair for ERR_ABORTED.",
+    "Source and snapshot objects plus final source/tree bindings still require independent actual-object review before any root activation.",
+    "This review does not authorize an automatic Analytics run."
+  ],
+  "operations": {
+    "gitBlobReceiptOnly": true,
+    "treeCreated": false,
+    "commitCreated": false,
+    "refChanged": false,
+    "runStarted": false,
+    "originalLogGets": 0,
+    "zipGets": 0
+  },
+  "observedRuntime": null
+}

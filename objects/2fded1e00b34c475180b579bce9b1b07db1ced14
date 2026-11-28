@@ -1,0 +1,322 @@
+{
+  "schema": "sf613-c24-root-static-source-control-review-v1",
+  "status": "ACCEPTED_SOURCE_AND_CONTROL_PROPOSAL_PENDING_CARRIER_PEER_AND_ACTUAL_OBJECTS",
+  "at": {
+    "current_time": "2026-11-28 18:14:57 UTC"
+  },
+  "sourceManifest": {
+    "gitBlob": "c699b3f8b42dfda8d970316d1464a7fcf0036140",
+    "bytes": 13293,
+    "sha256": "bbac9500b7ced9cd47fd3f5ee19fcc5621304e2a50262ca7fc78271841e3a5b1",
+    "lf": 300,
+    "endsWithLF": true
+  },
+  "sourceBounds": {
+    "gitBlob": "07af94a4186e611c3cb588c345dc1828e73f202f",
+    "bytes": 14885,
+    "sha256": "99bba6e394a9d0dbdc9ccae6f78ae65f1431345c69034e04c3c20af8b422a6aa",
+    "lf": 241,
+    "endsWithLF": true
+  },
+  "derivation": {
+    "gitBlob": "4b77dc50060c2d586cd300171e3b020e0d1b635d",
+    "bytes": 53201,
+    "sha256": "9e3efdb794603b26259d5eb28c9bea2eaaad15552cbb46f229e4e9b957fe9693",
+    "lf": 551,
+    "endsWithLF": true
+  },
+  "patch": {
+    "gitBlob": "c32260803e0880c542f862368f0cb8f4798b5f16",
+    "bytes": 41191,
+    "sha256": "a471a5955a335c24a13a14d2f09e10dea092c1d2f7ff6ae222641863d858ccc3",
+    "lf": 608,
+    "endsWithLF": true
+  },
+  "hostSemantic": {
+    "schema": "sf613-c24-root-partial-host-review-v1",
+    "status": "HOSTS_REVIEWED_CONTROL_AND_RUNTIME_PENDING",
+    "at": {
+      "current_time": "2026-11-28 17:55:49 UTC"
+    },
+    "source": {
+      "sha": "cc387c4b707f3b110a787634293d9ee93825fb58",
+      "tree": "570ca2fb9e2efe055016f8bd1002b63c8d81879f"
+    },
+    "files": [
+      {
+        "path": "apps/cli/src/sucafina-product/planner-record-proof-scope.ts",
+        "hunks": 6,
+        "before": {
+          "gitBlob": "e795e2154900e1b7c006a765f76bfe568fa1da03",
+          "bytes": 8729,
+          "sha256": "7af9317e7575f02adfe811ff9fcade1472b3d7a65eda19af64451e22a74b0e33",
+          "lf": 156,
+          "endsWithLF": true
+        },
+        "after": {
+          "gitBlob": "5d28257b3867825adee4fc09e10f996f6fcacbab",
+          "bytes": 11104,
+          "sha256": "d5f22032b8730608ad55c202278f78d3c4eb6483d0de4c9778b77e08a3ea688e",
+          "lf": 196,
+          "endsWithLF": true
+        },
+        "forwardLiteral": true,
+        "inverseLiteral": true
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/finance-pair-observation.ts",
+        "hunks": 1,
+        "before": {
+          "gitBlob": "baef3e2fe2169bc556d0358eac8cc74419a4b697",
+          "bytes": 16776,
+          "sha256": "91aafd39be34b0fa812b4696486bbd79439f6bbc151d8d3febac755f88c51679",
+          "lf": 229,
+          "endsWithLF": true
+        },
+        "after": {
+          "gitBlob": "ae9f30104fab5f16413c6409f4b85f5b9cb4872c",
+          "bytes": 16803,
+          "sha256": "c875555ae63aaf80d97f02a15bd15dff01b7fbcc08ebf855ec4a703f0ccc3b85",
+          "lf": 229,
+          "endsWithLF": true
+        },
+        "forwardLiteral": true,
+        "inverseLiteral": true
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/business-services.ts",
+        "hunks": 6,
+        "before": {
+          "gitBlob": "3be682e658192bd3fe9c14805fb9e15591f7cc80",
+          "bytes": 80982,
+          "sha256": "176cbd4105a73e90d22d10de3b19443a14de6206001e9a2b4a5f6dcefc3d0688",
+          "lf": 820,
+          "endsWithLF": true
+        },
+        "after": {
+          "gitBlob": "52b19af5ce623b92190df013351295e0a56305d7",
+          "bytes": 82697,
+          "sha256": "efb5ac0de8b22969895688b4434fcfc713c7a2d76a33a825114ac69f05604acf",
+          "lf": 845,
+          "endsWithLF": true
+        },
+        "forwardLiteral": true,
+        "inverseLiteral": true
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-comparison-scope.ts",
+        "hunks": 2,
+        "before": {
+          "gitBlob": "b29b78a9d5d4159d1eec763e773ff34464e34821",
+          "bytes": 23985,
+          "sha256": "4239d022a499250280de7b8eed31a7155a98db3fda15ef04248c88b08de64772",
+          "lf": 313,
+          "endsWithLF": true
+        },
+        "after": {
+          "gitBlob": "a36e7efc3709dc03ef30be2c923efeb698ecde7d",
+          "bytes": 24763,
+          "sha256": "70cd1c63226342d5e7fa5ce7fc81e1d752d109e4987a90f00f6c74f01fdff7cb",
+          "lf": 323,
+          "endsWithLF": true
+        },
+        "forwardLiteral": true,
+        "inverseLiteral": true
+      }
+    ],
+    "patch": {
+      "gitBlob": "4e31fadc42703c319eed2709546325afc52c1984",
+      "bytes": 17420,
+      "sha256": "f72773546fc3a75b50e633604aad01db1daacebddba2300db89f9112aff9bc35",
+      "lf": 222,
+      "endsWithLF": true
+    },
+    "findings": [],
+    "checks": {
+      "recordReturnShapePreserved": true,
+      "runSeventhArgumentOptional": true,
+      "privateWeakMapNoExportedRegistrar": true,
+      "leaseCapturesExactFrameOnce": true,
+      "leaseChecksExactOrderedPairAndCall": true,
+      "leaseLossLatched": true,
+      "workOpenClosedBothNormalAndFinally": true,
+      "recordCanonicalObserveBodyUnchanged": true,
+      "financeOnlyAdditionalArgument": true,
+      "financeWitnessAndEgressUnchanged": true,
+      "businessRegistersOwnServicesAndRecordScope": true,
+      "readerCapturedAtProductFactoryBirth": true,
+      "notDecisionScenarioLookup": true,
+      "logicalPathCriteriaTrueResolveManyOnly": true,
+      "originalGuardsBeforeLease": true,
+      "scalarPathLiteral": true,
+      "criteriaFalseLegacyPath": true,
+      "undefinedGateLegacyBodyLiteral": true,
+      "falseOrLostLeaseDeniesWithoutReplay": true,
+      "canonicalBatchCalledOnceInAdmittedBranch": true,
+      "originalCallAndReferencesCheckedAfterAwait": true,
+      "legacyWiringForeignWrapperNotRegistered": true,
+      "legacyWiringMockCopiesAllExports": true
+    },
+    "requiredControl": "Real original registered proof object and factory-born reader, transparent producer count before pins, actual canonical delegation, exact-frame loss/escape/drift/revocation controls; no hook count alone as proof.",
+    "runtimeStatus": "NOT_RUN",
+    "treeCreated": false,
+    "refUpdated": false,
+    "production": false
+  },
+  "fullDataChecks": {
+    "checks": 182,
+    "modified": [
+      {
+        "path": "apps/cli/src/sucafina-product/planner-record-proof-scope.ts",
+        "anchors": 10,
+        "forwardLiteral": true,
+        "inverseLiteral": true
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/finance-pair-observation.ts",
+        "anchors": 1,
+        "forwardLiteral": true,
+        "inverseLiteral": true
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/business-services.ts",
+        "anchors": 6,
+        "forwardLiteral": true,
+        "inverseLiteral": true
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-comparison-scope.ts",
+        "anchors": 2,
+        "forwardLiteral": true,
+        "inverseLiteral": true
+      }
+    ],
+    "added": 2,
+    "patch": [
+      {
+        "path": "apps/cli/src/sucafina-product/planner-record-proof-scope.ts",
+        "hunks": 6,
+        "forwardLiteral": true,
+        "inverseLiteral": true
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/finance-pair-observation.ts",
+        "hunks": 1,
+        "forwardLiteral": true,
+        "inverseLiteral": true
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/business-services.ts",
+        "hunks": 6,
+        "forwardLiteral": true,
+        "inverseLiteral": true
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-comparison-scope.ts",
+        "hunks": 2,
+        "forwardLiteral": true,
+        "inverseLiteral": true
+      },
+      {
+        "path": "apps/cli/test/fixture/sucafina-planner-scenario-work.test.ts",
+        "hunks": 1,
+        "forwardLiteral": true,
+        "inverseLiteral": true
+      },
+      {
+        "path": "apps/cli/test/sucafina-planner-scenario-work.test.ts",
+        "hunks": 1,
+        "forwardLiteral": true,
+        "inverseLiteral": true
+      }
+    ]
+  },
+  "control": {
+    "parent": {
+      "gitBlob": "0dd289777e88e2a344bff30989bbe78322db4c9e",
+      "bytes": 1896,
+      "sha256": "0c9bf5cee6f9aacf5c507c89b9ae4e17020d0522858396651e747a8c9fe52467",
+      "lf": 28,
+      "endsWithLF": true
+    },
+    "fixture": {
+      "gitBlob": "b1f9ffd23c41ae9857b6cd79f538bb717a3abf11",
+      "bytes": 20874,
+      "sha256": "393c480fba6c8f01885bf0497eae3f25faf824e0a071732b6d00346e4614d673",
+      "lf": 348,
+      "endsWithLF": true
+    },
+    "bothPathsAbsentInBase": true,
+    "staticParentDeclarations": 1,
+    "staticChildDeclarations": 1,
+    "positiveActualFinanceAndOriginalRegisteredScope": true,
+    "delegatesBeforePins": true,
+    "originalReceiverAndPromiseForPositive": true,
+    "fullCanonicalBodyOncePerRead": true,
+    "expectedPositiveReads": 2,
+    "legacyAbsentColdWarm": [
+      1,
+      0
+    ],
+    "samePhysicalOwnerTwoDistinctFramesControlled": true,
+    "capturedLeaseNotReacquired": true,
+    "negativeReturnedValuesAndCountsOutsideAbsorbingCatch": true,
+    "lateReferenceMutationDenied": true,
+    "reentrantWorkCountZeroExpected": true,
+    "cleanupBeforeReceipt": true,
+    "rawChildOutputPreservedBase64BeforeParse": true,
+    "outputOverflowFailsClosed": true,
+    "deadlineDefaultVerified": {
+      "gitBlob": "3eb140557b597156baf52578d8981d332e52aef3",
+      "bytes": 2313,
+      "sha256": "d3db838157ddfd9143302f84b49b5790e0f949af1ed0e0ce08074b98b97c493c",
+      "lf": 41,
+      "endsWithLF": true
+    },
+    "runtimeResults": null
+  },
+  "carrierAuthorship": {
+    "author": "root",
+    "template": {
+      "gitBlob": "abacff5586d284f5be2a5e2122da0d605c1da394",
+      "bytes": 19395,
+      "sha256": "709f578d6ebeced43280bb0de8ff21b0d933503dc7978741a5e4975436dd9e48",
+      "lf": 262,
+      "endsWithLF": true
+    },
+    "derivation": {
+      "gitBlob": "f8c5390f3569532840d642e51f8dde68bfb18a7d",
+      "bytes": 23170,
+      "sha256": "d4846b2944f6e80f8d917d74abd10586253a670ee42345cffeee10b45b4f1a1f",
+      "lf": 308,
+      "endsWithLF": true
+    },
+    "patch": {
+      "gitBlob": "a6e69d6b571751eeec8334afdcf8bd7ebc92be8b",
+      "bytes": 9659,
+      "sha256": "5fe291f0857214a49b2f724395ffe4e59ac22eb36f7bf06384e1ff3df398694b",
+      "lf": 112,
+      "endsWithLF": true
+    },
+    "independentReviewPending": true
+  },
+  "limits": [
+    "No repository module was executed, compiled, typechecked or tested by this proposal.",
+    "No performance improvement, exclusive CPU cost, cache hit, installed preview success or UI qualification is inferred.",
+    "criteria=true alone cannot issue the lease. The static UI44 sensitivity route has not demonstrated this Finance work, and scalar reads are unchanged.",
+    "No common cause is inferred between preview timeout and BI06 aborted acquisition.",
+    "The test-controlled module factory delegates are not a new source authenticity theorem for arbitrary pre-bootstrap module replacement.",
+    "Existing logical source/coverage/authority/sibling and record-proof owner controls remain separate selected cases; their future execution is root-owned.",
+    "No new source tree, commit, ref, CI run, original log acquisition or ZIP acquisition is included."
+  ],
+  "ui44Boundary": "Same outer criteria=true composition, but sensitivity scalar/replay route has no established native Finance work for this batch gate; no UI44 speed or success claim.",
+  "findings": [],
+  "effects": {
+    "repoExecuted": false,
+    "typecheckRun": false,
+    "sourceTreeCreated": false,
+    "focalTreeCreated": false,
+    "refUpdated": false,
+    "production": false
+  }
+}

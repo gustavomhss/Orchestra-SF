@@ -1,3 +1,93 @@
+# sf613-evidence — R13 documentary proposal
+
+**C23 and C24 passed their reviewed focals. The subsequent original Analytics A24 run failed at the first portfolio preview; its original contextual BI case passed.** This finite archive adds **zero** installed UI acceptances. The historical record remains **12 of 15 areas**; UI42–UI44 remain unqualified.
+
+This is a proposal of documentary Git blobs. It is not a product merge, a final candidate, a gate acceptance, a tar verification or permission to cut over to production. Root must review the package, create and inspect the actual own-tree archive, and freshly confirm the expected R12 ref before any nonforced publication. This proposal does not claim a current ref lease.
+
+## Finite scope and closure
+
+The input catalog is `9c7e57e696534ab6755e890da868d9d76973f3f8` (133523 UTF-8 bytes; SHA256 `58c85b5457f0f06faf37372d0b2856780cf67471d5b4f57b7312a4fae7c99fb5`). It fixes **100 ordered memberships / 99 unique actual input blobs / seven input groups**. There is no redundant seed and no implicit expansion of hashes cited inside those inputs.
+
+The selection contains the effective C23/C24 source and carrier bodies/supports, their bounded reviews and execution authority records, and the terminal metadata, permanently closed preservation records, extractions and root/independent/final receipts for exactly these runs:
+
+| Cut | Run / attempt | Exact source | Executed snapshot | Final receipt |
+| --- | --- | --- | --- | --- |
+| C23 focal | 46169770453 / 1 | `cc387c4b707f3b110a787634293d9ee93825fb58` | `0a2e1322f33ebaa0c3e06eb5a826298776164902` | `50a156d23073d5a8a964f534bad0c5b90cced733` |
+| C24 focal | 46175895509 / 1 | `ff1dc37ddd004ee35b53170c41c4d1fdc56866d3` | `d31ede7e5f5be540f1d59342462f0abec1a76c15` | `db5fdbf45a7434b058fa251c74bac9daee99f9b8` |
+| A24 original Analytics | 46178973326 / 1 | `ff1dc37ddd004ee35b53170c41c4d1fdc56866d3` | `7a75a00d21dd875045387b236194e367659c002a` | `ade308c479c8f0610425b397253a0b78f06b7788` |
+
+The exact supplied closed checkpoint `7062abf61efb01088351a9f03deb9abcd2de805d` and R12 publication receipt `123f09551c9ddb8645a56631daea2275ed9b7aff` are included as closure controls. The checkpoint's references to other work are locators only. R13 excludes D34, the isolated UI44 sensitivityReadScope control, the representative preview control under authorship, the newer operational cut, later diagnostic JPEG pixel inspection, and future checkpoints/helpers. It is **not a global current-status inventory**.
+
+## Results and their limits
+
+| Population | C23 focal | C24 focal |
+| --- | ---: | ---: |
+| Functional parent processes | 6 | 9 |
+| Functional parent cases: pass / fail | 22 / 0 | 37 / 0 |
+| Functional parent assertions | 2,694 | 3,347 |
+| Outer carrier cases: pass / fail | 10 / 0 | 13 / 0 |
+| Outer carrier assertions | 51 | 67 |
+| Commands / exit-zero commands | 16 / 16 | 19 / 19 |
+| False truncation fields | 32 | 38 |
+| Working pins / host identities | 26 / 10 | 38 / 13 |
+| Control report emissions | 11 | 18 |
+
+C24 separately recorded **seven known isolated child cases, seven pass, zero fail and 1,338 child assertions** inside the two named control families. Those children and the outer carrier are distinct populations; they are not added to the 37 parent cases as a universal suite total. The original child bytes remain in complete envelopes inside the main log. Their calculated Git fingerprints are not separate persisted child blobs.
+
+Both focals passed both typechecks. C23 guards reported 78 rules, 860 files and 40 inherited findings with no errors or approved bypasses; only the documented Analytics line offsets changed from R7. C24 reported 78 rules, 862 files and the same 40 findings as C23, with no errors or approved bypasses. The first eleven C24 reports remain literal to C23. Focal acceptance applies only to each executed source/snapshot.
+
+C23 changed two test files over clean R7. C24 changed four product files and added two controls over C23. The C24 positive native Finance lease evidence is scoped to the reviewed work; controlled negative paths are separately identified. Focal success does not establish installed sensitivity admission or a latency improvement.
+
+A24 executed the two original Analytics journeys with one worker. The native journey failed while waiting **60,000 ms** for `decision-portfolio-preview`: the native request was observed, a native response was not, and six native UI42 captures were reported. UI43 and UI44 were not reached. The original contextual BI journey passed, including native original acquisitions, both locales, the operational source resolution HTTP200 and the expected outside-selected-value HTTP403 negative. This BI pass does not demonstrate the cause of an earlier `ERR_ABORTED`.
+
+The A24 final receipts count 47 diagnostic JPEG files / 212 fragment records / 3,498,815 bytes. Their header/transport checks are not original PNG acquisition or visual acceptance. Only six of the 33 mandatory original PNG slots were reached; 27 remain missing, so complete-PNG mode is ineligible. The later diagnostic inspection of a JPEG is outside this cut. No new ZIP or PNG was acquired by this archive.
+
+The timeout and missing response do not isolate CPU, locking, Finance admission or another cause. No cross-run timing inference, successful preview, installed UI43/UI44 result or performance improvement is claimed.
+
+## Original logs and derived stream
+
+Root acquired each of the six original job logs exactly once and permanently closed their reception before interpretation. This archive used only actual preserved Git copies. It made zero original Actions endpoint requests and zero ZIP requests.
+
+| Stream | Original reception closed, UTC | Preserved representation | UTF-8 bytes |
+| --- | --- | --- | ---: |
+| C23 focal main | 2026-11-28 17:25:11 | One actual complete blob | 127,540 |
+| C23 focal cleanup | 2026-11-28 17:25:11 | One actual complete blob | 2,286 |
+| C24 focal main | 2026-11-28 18:45:06 | One actual complete blob | 184,046 |
+| C24 focal cleanup | 2026-11-28 18:45:06 | One actual complete blob | 2,280 |
+| A24 Analytics main | 2026-11-28 19:15:12 | Seventeen ordered actual parts | 4,865,308 |
+| A24 Analytics cleanup | 2026-11-28 19:15:12 | One actual complete blob | 2,281 |
+| A24 marker union | Derived from the closed main | One actual 97-line selection | 34,309 |
+
+These are **six original streams plus one derived stream**, totaling 23 actual part references and 5,218,050 logical stream bytes. All ranges, UTF-8 identities, LF counts and BOM positions match the preserved manifests. A24 main retains BOM byte offsets `[0, 2104595, 4222785]`; the other original streams retain BOM offset0. The 97-line union is literal to the ordered main selection of `SF_ANALYTICS_SOURCE`, `SF_ANALYTICS_CAPTURE`, `SF_DESIGN_DIAGNOSTICS` and `SF_ANALYTICS_SCOPE`.
+
+A24 main's whole Git fingerprint `4b9b3ba5c29a238ce785ed95847d24d8759fbd96` is **calculated only**. It must not be fetched or listed as an actual blob. Recompose only the seventeen real parts enumerated by manifest `59298b9e3beb971094ae3cb2ca6633e53014a5ab`, totaling SHA256 `fc2aa433d69df30c794dac94a490418e65920ac9cab41ec1ae8b30e5a3f83a1b`.
+
+Artifact15276804100 remains metadata only: 45,817,200 bytes, digest `1048f8803b9fdef98b040f85f13929f7d30057ea9f78f7ed2e76f62601bd0220`. Artifact metadata and upload counts do not archive ZIP entries or prove PNG contents.
+
+## Preservation and proposed retention
+
+R12 is the published base: commit `29c83ae5f7824cb67c98222219fd2291b0f91394`, tree `71eea53fa836ee80648efb1bb6c0b88d6f79d750`. Its **1,309 object metadata records/order, 1,577 ordered membership prefixes, 85 groups, 115 streams and 345 part references** remain literal. No old inventory body was reacquired. The first parent retains R12's exact root index and README; they are not duplicated as new object entries.
+
+The 99 inputs contain 96 new bodies and three metadata reuses from R12. This catalog is added once to the index, yielding **1,406 objects / 125,134,766 logical object bytes / 1,678 memberships / 93 groups / 122 streams / 368 part references**. The prospective own-tree delta is **97 added object files plus two modified root documents**, with no deletion. Source paths are metadata only; the archive has only `README.md`, `index.json` and `objects/<actual Git blob SHA>`, all files mode100644.
+
+The proposed parents are these actual commits, in this exact order:
+
+1. Published R12: `29c83ae5f7824cb67c98222219fd2291b0f91394`.
+2. C23 focal: `0a2e1322f33ebaa0c3e06eb5a826298776164902`.
+3. C24 focal: `d31ede7e5f5be540f1d59342462f0abec1a76c15`.
+4. A24 Analytics: `7a75a00d21dd875045387b236194e367659c002a`.
+
+The executed snapshots retain C24 source `ff1dc37d` → C23 source `cc387c4b` → clean R7 `ad3a4a75`. Commit metadata was read; no hash of the raw commit serialization is claimed. Textual references alone are not reachability, and no garbage-collection deadline is asserted. All retention is prospective until root creates and publishes the actual archive.
+
+Historical statuses, verification fields, source states and the inherited D33 final-qualification proposal remain at their original cuts. R13 adds explicit new states and preserves the prior root documents through the first parent; it does not reinterpret older pending fields as current global facts. The historical #349, #588 and technical G09 acceptances remain closed. Migration/Release agreement on a final candidate, verified tar, installed remaining areas and go-live gates are not established here. Production still requires the user's explicit approval.
+
+## Literal R12 history
+
+The entire previous README appears exactly once below. Only this prefix and the final closing delimiter are new.
+
+<details>
+<summary>Published R12 README, preserved literally</summary>
+
 # sf613-evidence — R12 documentary proposal
 
 **The corrected E16R2 diagnostic focal passed for its exact source and snapshot. The subsequent original Analytics run failed both journeys.** This archive preserves the first E16 focal's typecheck rejection, the corrected focal's positive evidence, and the later Analytics negative evidence together. It adds **zero** installed UI acceptances: the historical record remains **12 of 15 areas**, and UI42–UI44 remain unqualified.
@@ -967,5 +1057,7 @@ The JSON derivation supplied separately records every index operation, exact pre
 </details>
 
 ## Preserved R10 README — literal historical text ends
+
+</details>
 
 </details>

@@ -1,0 +1,14 @@
+diff --git a/packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts b/packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts
+index f8a62baf167a1a4374122552a770f1ec49f56313..8441167f6857c6517db863f353cc9a158a153b7f 100644
+--- a/packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts
++++ b/packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts
+@@ -606,7 +606,8 @@
+   await enter(page, owner, installation.origin + "/orchestra/sf-bi/" + encodeSfRouteRef("BI06"), "Analysis details", 40_000)
+   await chooseBi(page, installation.year)
+   const operationsSelection = catalog.locator('[data-sf-field="selection"]')
+-  if (await operationsSelection.isVisible()) await operationsSelection.selectOption({ index: 1 })
++  await expect(operationsSelection).toBeVisible()
++  await operationsSelection.selectOption({ index: 1 })
+   const operationsAcquired = await captureOriginalBiData(page, owner, "BI06", async (observe) => {
+     const operationalResponse = page.waitForResponse(async (response) => {
+       const url = new URL(response.url())

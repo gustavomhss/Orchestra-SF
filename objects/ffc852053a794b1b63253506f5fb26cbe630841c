@@ -1,0 +1,457 @@
+{
+  "schema": "sf613-c23-actual-objects-binding-independent-review-v1",
+  "status": "ACK_ACTUAL_OBJECTS_STATIC_ONLY_NO_RUNTIME",
+  "reviewer": "focal_migration",
+  "supplements": {
+    "gitBlob": "f0fa878be176501151ec19ba61601982e071c9a4",
+    "bytes": 13227,
+    "sha256": "ff7116513e951324c42c70f8a2a3ca2c63b7ea6a01357847bf888c851641ecb7",
+    "lf": 403
+  },
+  "scope": "Actual commit/parent/tree deltas, reviewed source pins and exact template binding. Prior semantic review is retained by reference; no additional test or product change.",
+  "commits": {
+    "base": {
+      "sha": "ad3a4a7527baf1e092e87b5478626b2f0a3be57c",
+      "tree": "11bf210f469be26630c39db586bcfcce87e0de1b"
+    },
+    "source": {
+      "sha": "cc387c4b707f3b110a787634293d9ee93825fb58",
+      "tree": "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+      "parents": [
+        "ad3a4a7527baf1e092e87b5478626b2f0a3be57c"
+      ],
+      "message": "test(sucafina): cover portfolio invocation and await BI selection"
+    },
+    "focal": {
+      "sha": "0a2e1322f33ebaa0c3e06eb5a826298776164902",
+      "tree": "547b27f7cceeb18f3d78b64e9d6ec0d3e93c1a78",
+      "parents": [
+        "cc387c4b707f3b110a787634293d9ee93825fb58"
+      ],
+      "message": "test(sucafina): qualify native comparison invocation control"
+    }
+  },
+  "deltas": {
+    "source": {
+      "pairCount": 12,
+      "literalSiblingCount": 259,
+      "changes": [
+        {
+          "path": "packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts",
+          "kind": "M",
+          "before": {
+            "sha": "f8a62baf167a1a4374122552a770f1ec49f56313",
+            "mode": "100644",
+            "type": "blob"
+          },
+          "after": {
+            "sha": "8441167f6857c6517db863f353cc9a158a153b7f",
+            "mode": "100644",
+            "type": "blob"
+          }
+        },
+        {
+          "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/criterion-comparison-preferences-read.test.ts",
+          "kind": "M",
+          "before": {
+            "sha": "b8f59389f0de1be542e36f375f1674c3bc75bd75",
+            "mode": "100644",
+            "type": "blob"
+          },
+          "after": {
+            "sha": "1f4aeea29d8b730698c64f538b6015f5ef4b874b",
+            "mode": "100644",
+            "type": "blob"
+          }
+        }
+      ],
+      "treePairs": [
+        {
+          "path": "",
+          "before": "11bf210f469be26630c39db586bcfcce87e0de1b",
+          "after": "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "unchangedSiblings": 43
+        },
+        {
+          "path": "modules",
+          "before": "90066f09715917022f807ac6b12668da5eca4da7",
+          "after": "6e7085c7df8261236216137aab72e3865fddb8f7",
+          "unchangedSiblings": 10
+        },
+        {
+          "path": "packages",
+          "before": "a2ae53c79ee905fafd5fae0a4116f3ff2570d6e5",
+          "after": "27f0fc35b1a57a104821af60ef7e90d214baaece",
+          "unchangedSiblings": 17
+        },
+        {
+          "path": "modules/sucafina",
+          "before": "a11acf8463349e7bc7a5f444f4350c573be063fc",
+          "after": "63dfd62b3572bd852da0725644b81d33d86f1557",
+          "unchangedSiblings": 3
+        },
+        {
+          "path": "packages/app-shell",
+          "before": "8d29eb009c7e2d6ddfa3f46b9597b0a4f2b741d8",
+          "after": "483fe951deb58412d66e99adb1cafbbb52fcfb83",
+          "unchangedSiblings": 16
+        },
+        {
+          "path": "modules/sucafina/Sucafinav1",
+          "before": "0805f83447ea98bcc80a18d9f81784d92e0c3624",
+          "after": "5e4318e24662d7fd8c5732a89a0c7713b6588790",
+          "unchangedSiblings": 12
+        },
+        {
+          "path": "packages/app-shell/e2e",
+          "before": "54fec8ad1f271d7ef2aacc7f0b2f07b4fcfa3b4f",
+          "after": "187cc8639c38bcbf30290d36fbfe63af1027bba9",
+          "unchangedSiblings": 10
+        },
+        {
+          "path": "modules/sucafina/Sucafinav1/test",
+          "before": "130fc5a26e75db326b9c8985b78aca93dab3b30e",
+          "after": "74b7aeed6eee8ee20eaa518d7c7daa5d22f692b7",
+          "unchangedSiblings": 70
+        },
+        {
+          "path": "packages/app-shell/e2e/sucafina",
+          "before": "70a27499a675203fefe9733f4c8de6be66d27b8b",
+          "after": "1f9e04ea836abeca37b69744da2d2d2f6d3153bf",
+          "unchangedSiblings": 37
+        },
+        {
+          "path": "modules/sucafina/Sucafinav1/test/product",
+          "before": "4f03ee04ebae39738671542bf1ce42d95cae579b",
+          "after": "e10ed12776426a7ba9fd09e8b2804c01653beb0d",
+          "unchangedSiblings": 8
+        },
+        {
+          "path": "modules/sucafina/Sucafinav1/test/product/wp10",
+          "before": "726929a87d63c7ca564f29b8266f6c782714b383",
+          "after": "77b1f3af703f65d2fdc012a61cf533da23ff66fa",
+          "unchangedSiblings": 0
+        },
+        {
+          "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration",
+          "before": "915ddd048fd3506131c8160ad361284c4ed60d49",
+          "after": "ce942e1b3e7276b99a810a7ee532eadc64a15615",
+          "unchangedSiblings": 33
+        }
+      ]
+    },
+    "focal": {
+      "pairCount": 4,
+      "literalSiblingCount": 124,
+      "changes": [
+        {
+          "path": ".ci-run.json",
+          "kind": "A",
+          "before": null,
+          "after": {
+            "sha": "4a7b64a8392138f1b79d386557e48ac4453617f5",
+            "mode": "100644",
+            "type": "blob"
+          }
+        },
+        {
+          "path": "apps/cli/test/sucafina-proof-verification.test.ts",
+          "kind": "A",
+          "before": null,
+          "after": {
+            "sha": "db12366a58622fbba3c762c2f14f61f35dd1418e",
+            "mode": "100644",
+            "type": "blob"
+          }
+        }
+      ],
+      "treePairs": [
+        {
+          "path": "",
+          "before": "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+          "after": "547b27f7cceeb18f3d78b64e9d6ec0d3e93c1a78",
+          "unchangedSiblings": 44
+        },
+        {
+          "path": "apps",
+          "before": "ecbf5f1e85c082df34ba1bb038df76e576e5e0fd",
+          "after": "286cc98bc6b411a788647e9242b33c04063c4642",
+          "unchangedSiblings": 3
+        },
+        {
+          "path": "apps/cli",
+          "before": "ee2ec5fa020c387b2f86c7aa700c6dc245b2d9d3",
+          "after": "cae568970a956c66ee918717733d46fc87c78a13",
+          "unchangedSiblings": 8
+        },
+        {
+          "path": "apps/cli/test",
+          "before": "29adf3d3ce3e264321f60112c1d354313c5fa7a9",
+          "after": "3fc6d6dd8def6ac4692c14f19274a2b9de33fa6b",
+          "unchangedSiblings": 69
+        }
+      ]
+    }
+  },
+  "pins": {
+    "resolution": "All26 paths below match the listed SHA and mode100644/blob in both actual source and focal trees. Tree identities were rehashed; unchanged blob bodies were not re-fetched.",
+    "items": [
+      {
+        "path": "modules/sucafina/Sucafinav1/product/decisions/current-choice-preview.ts",
+        "sha": "1017609000bdbdb39fc0510b045dc6dfde371faf"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/integration/source-lifecycle.ts",
+        "sha": "b7de9404461591ce0162d496ec917a47fb72a479"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/runtime/local-store.ts",
+        "sha": "91413a24723c27cc5102368c3fe9a6090d9cdcea"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/planner-calculation-root.ts",
+        "sha": "244d46ee41e9ce288a7260938174a57161137bab"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/integration/source-inventory.ts",
+        "sha": "eac8e0b28e591b7cc50ef5cb7fb1ebe768526509"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/integration/source-projections.ts",
+        "sha": "ccc5ea87046144843e1751b1288e907974d24ca5"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/host-binding/acl-state-authorize.ts",
+        "sha": "f183dd1049ef205c38395bda99c83efa8eddc80a"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/integration/product-authority.ts",
+        "sha": "dc483ab92936e410f529bf5c5d2bd52fbc6ffffb"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/host-binding/state-provider.ts",
+        "sha": "6287eedc5387f5e7495963a12364bc31157a7789"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/runtime/contract.ts",
+        "sha": "b3bcbd8e9842ce3e8f966eb7e988474e3ba3f149"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/c08-snapshot-projection.test.ts",
+        "sha": "6bef21db9129db064b018f5f0bf632306e3a16ec"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/host-binding/captured-context-identity.ts",
+        "sha": "11661b32f4dc782558b39902c0f396145cbe8a4a"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/decisions/portfolio-selection.ts",
+        "sha": "44cff7d70fca11ca022f863d7811b9a2610186fd"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/cases-read-contract.test.ts",
+        "sha": "b6938565cb8b468a454178688ea88a4ec88da9fa"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/portfolio-selection-preferences-read.test.ts",
+        "sha": "68ae48f9a039180824f5471a1de27c0ca34be088"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/decisions/scenario-lookup.ts",
+        "sha": "c8dd1c26b46ea7c287db80d0ca5746205e45f1ef"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/scenario-lookup-selection.test.ts",
+        "sha": "1c4b73e4d170a358c0065bd674817f98edd6e86f"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/scenario-candidates-native-projection.test.ts",
+        "sha": "b62d93080073964d7adc993c3a5c02277abab38a"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/decisions/criterion-comparison.ts",
+        "sha": "0b03c45e7288985b99914c186522bf062f9e3595"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-authority.ts",
+        "sha": "05f6f4fd963dd2746220a44ec8115ea4c0a40e1a"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/criterion-comparison-preferences-read.test.ts",
+        "sha": "1f4aeea29d8b730698c64f538b6015f5ef4b874b"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-comparison-observation.ts",
+        "sha": "6c34520bf11aa42c0d42244a830bf00433894757"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/sensitivity-observation-fixture.ts",
+        "sha": "120f4169cec2e5e82a961399230476a83a5425b7"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/composition-test-deadline.ts",
+        "sha": "3eb140557b597156baf52578d8981d332e52aef3"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-services.ts",
+        "sha": "ee6a5c7a9476ce1786d3532985571f7097becc35"
+      },
+      {
+        "path": "packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts",
+        "sha": "8441167f6857c6517db863f353cc9a158a153b7f"
+      }
+    ],
+    "sourceAbsences": [
+      ".ci-run.json",
+      "apps/cli/test/sucafina-proof-verification.test.ts",
+      "modules/sucafina/Sucafinav1/runtime/preview-progress-e16-diagnostic.ts"
+    ]
+  },
+  "binding": {
+    "template": {
+      "gitBlob": "4b47bbb5f7376ea8418ecf901a0e5df2cc8ba00f",
+      "bytes": 15777,
+      "sha256": "47f040faf95f409fe4dd248585d31d2e428bbc0f791adb4bd00851bf90e02a24",
+      "lf": 221
+    },
+    "bound": {
+      "gitBlob": "db12366a58622fbba3c762c2f14f61f35dd1418e",
+      "bytes": 15816,
+      "sha256": "4376e7b788ea61d5e01315827aef58070de9c246d84b7e34520c308b3e01319e",
+      "lf": 221
+    },
+    "request": {
+      "gitBlob": "4a7b64a8392138f1b79d386557e48ac4453617f5",
+      "bytes": 247,
+      "sha256": "3f2761dfb252f9fda15d8ad90ae5da717885ed63c70c8fce9f4a79f5775ecb6e",
+      "lf": 0
+    },
+    "operations": [
+      {
+        "before": "__SF613_SOURCE_SHA__",
+        "after": "cc387c4b707f3b110a787634293d9ee93825fb58",
+        "unique": true
+      },
+      {
+        "before": "__SF613_SOURCE_TREE__",
+        "after": "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+        "unique": true
+      }
+    ],
+    "forwardLiteral": true,
+    "inverseLiteral": true,
+    "bytesDelta": 39,
+    "lfDelta": 0,
+    "intermediateModel": {
+      "gitBlob": "8201334e8ca2b6e27e148300c74eca325b9c8fde",
+      "bytes": 15797,
+      "sha256": "5356bc12a51f56019e5bc33408d859845180065370e70dc94ac0fd0d05e19902",
+      "lf": 221,
+      "calculatedOnly": true,
+      "persisted": false,
+      "fetched": false
+    },
+    "mechanismUnchanged": true
+  },
+  "selection": {
+    "groups": 10,
+    "commands": 16,
+    "truncationIndicatorsExpected": 32,
+    "functionalStaticDeclarations": 22,
+    "expectedReportEmissions": 11,
+    "sourcePins": 26,
+    "wholeFileCriterionProcessMs": 450000,
+    "wholeFileCriterionParentMs": 510000,
+    "configuredCommandsSumMs": 2070000,
+    "configuredParentsSumMs": 2730000,
+    "jobMs": 2700000,
+    "fitGuaranteed": false
+  },
+  "review": {
+    "checkCount": 15,
+    "checks": [
+      {
+        "name": "actual base source commit/tree read",
+        "passed": true
+      },
+      {
+        "name": "actual C23 source sole parent equals clean R7",
+        "passed": true
+      },
+      {
+        "name": "actual C23 source tree equals reviewed root identity",
+        "passed": true
+      },
+      {
+        "name": "all visited tree identities recomputed with Git tree hashing",
+        "passed": true
+      },
+      {
+        "name": "source exactly2M tests and no other leaf delta",
+        "passed": true
+      },
+      {
+        "name": "source12 tree pairs and259 literal siblings",
+        "passed": true
+      },
+      {
+        "name": "all26 driver pins resolve in actual source and actual snapshot",
+        "passed": true
+      },
+      {
+        "name": "source request driver E16 helper absent",
+        "passed": true
+      },
+      {
+        "name": "actual snapshot sole parent equals actual C23 source",
+        "passed": true
+      },
+      {
+        "name": "actual snapshot tree equals reviewed root identity",
+        "passed": true
+      },
+      {
+        "name": "snapshot exactly2A request and driver no other delta",
+        "passed": true
+      },
+      {
+        "name": "snapshot4 tree pairs and124 literal siblings",
+        "passed": true
+      },
+      {
+        "name": "bound driver authenticated15816B expected SHA256",
+        "passed": true
+      },
+      {
+        "name": "two unique token substitutions only with literal inverse",
+        "passed": true
+      },
+      {
+        "name": "request actual247B0LF original CLI selection",
+        "passed": true
+      }
+    ],
+    "findings": []
+  },
+  "restrictions": {
+    "productionFilesChanged": 0,
+    "BI06AbortCauseProven": false,
+    "actualFocalResult": null,
+    "actualAssertions": null,
+    "actualReports": null,
+    "installedAnalyticsResult": null,
+    "qualifiesProduct": false,
+    "activatesNothing": true,
+    "nextRootStep": "Root may use this static actual-object ACK in its authority and fresh preflight; only root may activate a single focal. No automatic Analytics authorization is inferred."
+  },
+  "operations": {
+    "gitReceiptBlobOnly": true,
+    "repoCodeExecuted": false,
+    "createdTrees": 0,
+    "createdCommits": 0,
+    "modifiedRefs": 0,
+    "startedRuns": 0,
+    "originalLogGets": 0,
+    "zipGets": 0
+  }
+}

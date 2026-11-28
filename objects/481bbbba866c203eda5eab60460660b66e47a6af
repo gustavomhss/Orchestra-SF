@@ -1,0 +1,474 @@
+{
+  "schema": "sf613-c24-analytics-root-intake-v1",
+  "status": "ROOT_CLOSED_NEGATIVE_ONE_FAIL_ONE_PASS_PENDING_INDEPENDENT_RECEIPT",
+  "at": {
+    "current_time": "2026-11-28 19:27:06 UTC"
+  },
+  "source": {
+    "sha": "ff1dc37ddd004ee35b53170c41c4d1fdc56866d3",
+    "tree": "05155baf56c3e9a6e52c88d9387855f72815cf14"
+  },
+  "snapshot": {
+    "sha": "7a75a00d21dd875045387b236194e367659c002a",
+    "tree": "f677367d762d8fc9f8e94fb7e7a91204b0369511"
+  },
+  "run": {
+    "id": 46178973326,
+    "attempt": 1,
+    "mainJob": 141083990896,
+    "cleanupJob": 141086658444,
+    "conclusion": "failure",
+    "url": "https://github.com/gustavomhss/Orchestra-SF/actions/runs/46178973326"
+  },
+  "inputs": {
+    "authority": {
+      "gitBlob": "7968990f1ae826740cd66dfeafbf2da651653093",
+      "bytes": 4348,
+      "sha256": "0130359c4599965996a614e3ab298dfb9b71edaeba516da86f8704982d329109",
+      "lf": 157,
+      "endsWithLF": true
+    },
+    "focalFinal": {
+      "gitBlob": "db5fdbf45a7434b058fa251c74bac9daee99f9b8",
+      "bytes": 8862,
+      "sha256": "b48ad623872bb1e5ed2da65235f61c04828dab589d7ae567cfa228f44d5e8322",
+      "lf": 279,
+      "endsWithLF": true
+    },
+    "rootSelection": {
+      "gitBlob": "9f42fe253bfd80ced6793ab2238d72318e59ed82",
+      "bytes": 6670,
+      "sha256": "09b55943605655f5b8994d8e1f9fc2dabb7812c474ced4adb2f77a9cefd8bf25",
+      "lf": 214,
+      "endsWithLF": true
+    },
+    "independentSelection": {
+      "gitBlob": "b9a40476d8052f1ee15946fe8c0592e4c9437019",
+      "bytes": 16039,
+      "sha256": "509840cef419c9240cc715f5a318129634b8e349d3804334ca27ce2113bc2b2a",
+      "lf": 487,
+      "endsWithLF": true
+    },
+    "terminal": {
+      "gitBlob": "1005cc43be5a4e1b9dcf2b011063833cb1b2f8a1",
+      "bytes": 27405,
+      "sha256": "124e7e77dd5c0bb2dadd2c46fcd070c770d6e4e52cc52b48a89178c3993b7e99",
+      "lf": 596,
+      "endsWithLF": true
+    },
+    "closure": {
+      "gitBlob": "1874e1dccedeb7cb4d7a5a19f8dd8b6a121f29f4",
+      "bytes": 9572,
+      "sha256": "8935e250212c7232db6f40eafb987824d676cb71052adc62fc586a04d37974e3",
+      "lf": 305,
+      "endsWithLF": true
+    },
+    "mainManifest": {
+      "gitBlob": "59298b9e3beb971094ae3cb2ca6633e53014a5ab",
+      "bytes": 7865,
+      "sha256": "a7d53a6fb729b79dac22f393031ce3d2583929cfd4d75a1467f7f5bb874a7aa9",
+      "lf": 272,
+      "endsWithLF": true
+    },
+    "cleanupManifest": {
+      "gitBlob": "ec117cfed1b479e3b04ede396925cb6cbc872058",
+      "bytes": 1692,
+      "sha256": "3fa43d2fefff2852266b27737965ae9306ebb6f0e934b83fecc4663cf840c51d",
+      "lf": 60,
+      "endsWithLF": true
+    },
+    "markerUnion": {
+      "gitBlob": "3a2ee2ef76257741bd8c8eb931eb1aa5c60d3591",
+      "bytes": 34309,
+      "sha256": "16bf7b59ed77b92fbcac7e40562568cc762be4f4a34b83c69d60babf14c54651",
+      "lf": 97,
+      "endsWithLF": true
+    },
+    "extraction": {
+      "gitBlob": "ae259e3b8227eab66bf49025e45ec9778fb7f80e",
+      "bytes": 170054,
+      "sha256": "29c9e3f27afa615a88bfc3b7fe9238369dd6729b8d3b7937b93f26ad04119032",
+      "lf": 4539,
+      "endsWithLF": true
+    }
+  },
+  "checks": [
+    {
+      "id": "exact-run-source-snapshot-attempt",
+      "pass": true
+    },
+    {
+      "id": "terminal-failure-main-failure-cleanup-success",
+      "pass": true
+    },
+    {
+      "id": "exact-branch-absent",
+      "pass": true
+    },
+    {
+      "id": "closed-before-interpretation",
+      "pass": true
+    },
+    {
+      "id": "single-original-get-each-no-zip",
+      "pass": true
+    },
+    {
+      "id": "main17-parts-recompose-literally",
+      "pass": true
+    },
+    {
+      "id": "main-whole-not-actual-blob",
+      "pass": true
+    },
+    {
+      "id": "main-bom-preserved",
+      "pass": true
+    },
+    {
+      "id": "cleanup-actual-whole-recomposed",
+      "pass": true
+    },
+    {
+      "id": "two-tests-one-worker-observed",
+      "pass": true
+    },
+    {
+      "id": "two-original-case-starts",
+      "pass": true,
+      "detail": [
+        {
+          "line": 1020,
+          "body": "[1/2] [chromium] › e2e/sucafina/design-wave-five-analytics.spec.ts:12:1 › wave five analytics: native scenarios, recorded results and sensitivity"
+        },
+        {
+          "line": 1306,
+          "body": "[2/2] [chromium] › e2e/sucafina/design-wave-five-analytics.spec.ts:443:1 › wave five analytics: question catalog and original contextual BI"
+        }
+      ]
+    },
+    {
+      "id": "exact-one-failure-block",
+      "pass": true
+    },
+    {
+      "id": "one-failed-one-passed-summary",
+      "pass": true
+    },
+    {
+      "id": "first-preview60s-timeout",
+      "pass": true
+    },
+    {
+      "id": "preview-only-native-request-observed",
+      "pass": true,
+      "detail": [
+        {
+          "line": 1236,
+          "value": {
+            "operation": "decision-portfolio-preview",
+            "phase": "native-request",
+            "sequence": 3,
+            "method": "POST",
+            "ownerBinding": "exact"
+          }
+        }
+      ]
+    },
+    {
+      "id": "no-sensitivity-execution-marker",
+      "pass": true
+    },
+    {
+      "id": "45-source46-capture5-diagnostic1-scope",
+      "pass": true
+    },
+    {
+      "id": "46-distinct-capture-names",
+      "pass": true
+    },
+    {
+      "id": "native-only-six-ui42-captures",
+      "pass": true
+    },
+    {
+      "id": "bi-captures-seven-ui45-thirtythree-ui46",
+      "pass": true
+    },
+    {
+      "id": "only-bi-scope-completed",
+      "pass": true
+    },
+    {
+      "id": "two-original-bi06-completions",
+      "pass": true
+    },
+    {
+      "id": "bi06-receipts-both-locales",
+      "pass": true
+    },
+    {
+      "id": "original-operational-resolution-and-negative",
+      "pass": true
+    },
+    {
+      "id": "no-bi-acquisition-failure-or-err-aborted",
+      "pass": true
+    },
+    {
+      "id": "native-view-ready-and-running",
+      "pass": true
+    },
+    {
+      "id": "reported-page-console-errors-empty",
+      "pass": true
+    },
+    {
+      "id": "212-fragments47-diagnostic-jpegs",
+      "pass": true
+    },
+    {
+      "id": "jpeg-bytes3498815",
+      "pass": true
+    },
+    {
+      "id": "jpeg-structure-and-individual-cap",
+      "pass": true
+    },
+    {
+      "id": "jpeg-capture-name-relation",
+      "pass": true
+    },
+    {
+      "id": "capture-jpeg-viewport-widths",
+      "pass": true
+    },
+    {
+      "id": "diagnostic-hashes-calculated-only",
+      "pass": true
+    },
+    {
+      "id": "complete-png-mode-ineligible",
+      "pass": true
+    },
+    {
+      "id": "one-artifact-metadata-only",
+      "pass": true
+    },
+    {
+      "id": "no-e16-diagnostic-overlay-records",
+      "pass": true
+    }
+  ],
+  "findings": [],
+  "result": {
+    "failed": 1,
+    "passed": 1,
+    "selected": 2,
+    "workers": 1,
+    "failedCase": {
+      "title": "wave five analytics: native scenarios, recorded results and sensitivity",
+      "site": "design-wave-five-analytics.spec.ts:72:32",
+      "operation": "decision-portfolio-preview",
+      "waitMs": 60000,
+      "nativeRequestObserved": true,
+      "nativeResponseObserved": false,
+      "lastUiStage": "UI42 configure/Running",
+      "captures": 6,
+      "ui43Reached": false,
+      "ui44Reached": false
+    },
+    "passedCase": {
+      "title": "wave five analytics: question catalog and original contextual BI",
+      "surfaces": [
+        "UI45",
+        "UI46"
+      ],
+      "scope": {
+        "surfaces": [
+          "UI45",
+          "UI46"
+        ],
+        "catalogViews": 11,
+        "originalFinancialRead": true,
+        "originalOperationalRead": true,
+        "originalSourceResolution": true,
+        "originalOperationalSourceResolution": true,
+        "originalOperationalSourceNegative": "bi-source-outside-selected-value",
+        "originalSensitivityChoices": 0,
+        "invalidatedOnPeriodChange": true,
+        "fabricatedResult": false
+      },
+      "bi06NativeCompletions": [
+        {
+          "line": 1646,
+          "value": {
+            "operation": "bi-data-original-acquisition",
+            "view": "BI06",
+            "acquisition": "native-response-cdp",
+            "phase": "original-request-completed",
+            "http": 200,
+            "sameNativeRequest": true,
+            "nativeRequestFinished": true,
+            "observer": "Network"
+          }
+        },
+        {
+          "line": 1850,
+          "value": {
+            "operation": "bi-data-original-acquisition",
+            "view": "BI06",
+            "acquisition": "native-response-cdp",
+            "phase": "original-request-completed",
+            "http": 200,
+            "sameNativeRequest": true,
+            "nativeRequestFinished": true,
+            "observer": "Network"
+          }
+        }
+      ],
+      "bi06Acquisitions": [
+        {
+          "line": 1648,
+          "value": {
+            "operation": "bi-data-original-acquisition",
+            "view": "BI06",
+            "http": 200,
+            "acquisition": "native-response-cdp"
+          }
+        },
+        {
+          "line": 1852,
+          "value": {
+            "operation": "bi-data-original-acquisition",
+            "view": "BI06",
+            "locale": "pt-BR",
+            "http": 200,
+            "acquisition": "native-response-cdp"
+          }
+        }
+      ],
+      "operationalSource": {
+        "operation": "bi06-original-source-resolution",
+        "http": 200,
+        "acquisition": "native-response",
+        "valueId": "PR-2026-0003:4bd4ce21-5bd0-4008-a45e-3a6cdffa2c04:ageDays",
+        "links": [
+          {
+            "label": "procurement · PR-2026-0003 · v1 · 2026-01-01 a 2026-12-31",
+            "url": "http://127.0.0.1:40079/orchestra/sf-procurement/requests?request=PR-2026-0003"
+          }
+        ],
+        "negativeHttp": 403,
+        "negative": {
+          "status": "denied",
+          "reason": "bi-source-outside-selected-value"
+        }
+      }
+    },
+    "otherNativeObservation": [
+      {
+        "line": 1196,
+        "value": {
+          "operation": "decision-portfolio-results",
+          "phase": "native-request-failed",
+          "sequence": 1,
+          "ownerBinding": "exact",
+          "elapsedMs": 282
+        }
+      },
+      {
+        "line": 1198,
+        "value": {
+          "operation": "decision-portfolio-results",
+          "phase": "native-response",
+          "sequence": 1,
+          "ownerBinding": "exact",
+          "elapsedMs": 280,
+          "http": 200,
+          "acquisitionFailure": "response-body-unavailable"
+        }
+      }
+    ]
+  },
+  "images": {
+    "diagnosticJpegFiles": 47,
+    "fragmentRecords": 212,
+    "bytes": 3498815,
+    "headerStructureOnly": true,
+    "pixelInspection": false,
+    "originalPngAcquired": false,
+    "completePngMode": {
+      "required": 33,
+      "observedRequired": [
+        "UI42-list-dark-desktop-test-data",
+        "UI42-list-light-desktop-test-data",
+        "UI42-list-dark-390-test-data",
+        "UI42-list-light-320-test-data",
+        "UI42-empty-authorized-case-test-data",
+        "UI42-configure-focused-candidate-test-data"
+      ],
+      "missing": [
+        "UI43-recorded-conditioned-dark-desktop-test-data",
+        "UI43-recorded-conditioned-light-desktop-test-data",
+        "UI43-recorded-conditioned-dark-390-test-data",
+        "UI43-recorded-conditioned-light-320-test-data",
+        "UI44-issued-units-editor-dark-desktop-test-data",
+        "UI44-issued-units-editor-light-desktop-test-data",
+        "UI44-issued-units-editor-dark-390-test-data",
+        "UI44-issued-units-editor-light-320-test-data",
+        "UI44-recorded-samples-dark-desktop-test-data",
+        "UI44-recorded-samples-light-desktop-test-data",
+        "UI44-recorded-samples-dark-390-test-data",
+        "UI44-recorded-samples-light-320-test-data",
+        "UI44-recorded-sample-table-dark-desktop-test-data",
+        "UI44-recorded-sample-table-light-desktop-test-data",
+        "UI44-recorded-sample-table-dark-390-test-data",
+        "UI44-recorded-sample-table-light-320-test-data",
+        "UI42-preview-condition-preserved-test-data",
+        "UI42-dark-390-confirm-evaluation-test-data",
+        "UI43-source-restrictions-disclosure-test-data",
+        "UI44-no-source-scenarios-test-data",
+        "UI44-original-source-selection-test-data",
+        "UI44-dark-desktop-review-test-data",
+        "UI44-dark-320-review-actions-test-data",
+        "UI42-pt-BR-dark-desktop-test-data",
+        "UI43-pt-BR-dark-desktop-test-data",
+        "UI44-pt-BR-dark-desktop-test-data",
+        "UI44-pt-BR-dark-320-recorded-test-data"
+      ],
+      "eligible": false
+    }
+  },
+  "artifact": {
+    "id": 15276804100,
+    "name": "playwright-ubuntu-24.04-1",
+    "bytes": 45817200,
+    "sha256": "1048f8803b9fdef98b040f85f13929f7d30057ea9f78f7ed2e76f62601bd0220",
+    "expires": "2026-12-05T19:11:01Z",
+    "acquired": false
+  },
+  "qualification": {
+    "historicalAreas": 12,
+    "totalAreas": 15,
+    "newInstalledAreas": 0,
+    "ui42": false,
+    "ui43": false,
+    "ui44": false,
+    "biFunctionalCasePassedOnThisSnapshot": true,
+    "biVisualRequalification": false,
+    "goLive": false,
+    "finalC613": null,
+    "finalCgo": null,
+    "finalTgo": null,
+    "production": false
+  },
+  "limits": [
+    "The60s waiter failure and missing native response are observations; the log does not establish whether the remaining work is CPU, a lock, an inadmissible C24 lease or another cause.",
+    "C24 source focal passed but this installed preview still did not return by the original deadline; no latency improvement is claimed.",
+    "The successful BI case preserves actual original acquisitions and both locales on this snapshot. It does not prove the isolated causal explanation for the earlier ERR_ABORTED.",
+    "UI43 and UI44 were not reached. Missing captures are not replaced by BI captures or diagnostic JPEGs; original PNG byte reception/visual acceptance remains absent.",
+    "Main whole Git SHA4b9b3ba5c29a238ce785ed95847d24d8759fbd96 is calculated only; use its17 actual preserved parts.",
+    "No rerun, product correction, ZIP acquisition or production action is authorized by this intake receipt."
+  ]
+}

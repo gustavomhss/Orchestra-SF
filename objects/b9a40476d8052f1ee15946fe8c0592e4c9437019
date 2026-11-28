@@ -1,0 +1,487 @@
+{
+  "schema": "sf613-c24-clean-analytics-independent-object-review-v1",
+  "status": "STATIC_OBJECTS_AND_SELECTION_ACCEPTED_PENDING_ROOT_AUTHORITY",
+  "reviewer": "/root/focal_migration",
+  "at": "2026-11-28 18:59:56 UTC",
+  "snapshot": {
+    "sha": "7a75a00d21dd875045387b236194e367659c002a",
+    "tree": "f677367d762d8fc9f8e94fb7e7a91204b0369511",
+    "parents": [
+      "ff1dc37ddd004ee35b53170c41c4d1fdc56866d3"
+    ],
+    "message": "test(sucafina): run clean installed analytics",
+    "createdAt": "2026-11-28T18:55:49Z",
+    "actualGitMetadataRead": true
+  },
+  "source": {
+    "sha": "ff1dc37ddd004ee35b53170c41c4d1fdc56866d3",
+    "tree": "05155baf56c3e9a6e52c88d9387855f72815cf14"
+  },
+  "focalPrerequisite": {
+    "accepted": true,
+    "run": 46175895509,
+    "attempt": 1,
+    "receipt": {
+      "gitBlob": "1f7ea142dcaac18410db35ac5f96ffe96ab19bda",
+      "bytes": 59053,
+      "sha256": "192f3166d59a5c1ed2cba69f5a05ac35175ff06550d5972f848bd9ae6479a34b",
+      "lf": 1985
+    },
+    "scope": "FOCAL_CLOSED_PASS_ONLY; does not establish Analytics acceptance."
+  },
+  "references": {
+    "proposal": {
+      "gitBlob": "034047e5538326713a6492ce892d14d2982d3a19",
+      "bytes": 5690,
+      "sha256": "8e57a521e18a264cd8f2550652a701eaddbd978c158f6b5f4338c3853d8d2f01",
+      "lf": 176
+    },
+    "actualRootReview": {
+      "gitBlob": "9f42fe253bfd80ced6793ab2238d72318e59ed82",
+      "bytes": 6670,
+      "sha256": "09b55943605655f5b8994d8e1f9fc2dabb7812c474ced4adb2f77a9cefd8bf25",
+      "lf": 214
+    },
+    "priorIndependentSourceObjects": {
+      "gitBlob": "c78fce4e5baaaa2738834268a08e5d9ad2601e73",
+      "bytes": 12490,
+      "sha256": "8adc8eb4bd4876d9bf496e62473ac3a235987a0a4103bc9245c7f083ce1ec41b",
+      "lf": 386
+    }
+  },
+  "deltaFromSource": {
+    "before": "05155baf56c3e9a6e52c88d9387855f72815cf14",
+    "after": "f677367d762d8fc9f8e94fb7e7a91204b0369511",
+    "identicalSiblings": 45,
+    "changes": [
+      {
+        "path": ".ci-run.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "eda49a023c07599de00f5af9642ee92b9d9adf3b",
+        "size": 295
+      }
+    ],
+    "deletions": [],
+    "summary": "Exactly 1A .ci-run.json, mode 100644; all 45 previous root entries retain mode/type/SHA. No product/UI/workflow byte change.",
+    "rootPairs": 1
+  },
+  "method": {
+    "actualMetadata": "Read current immutable Git commit/tree resources. Commit identity, tree and sole parent are checked from actual Git metadata; normalized JSON is not represented as raw commit object bytes.",
+    "hashes": "Recomputed nine Git tree hashes from canonical binary tree entries; authenticated the request and six selected source blobs with Git SHA-1, bytes, SHA-256 and LF.",
+    "priorSourceReuse": "The clean C24 source and its overlay absences were already audited in the cited independent object review. The exact root-only addition preserves those complete subtrees and absences.",
+    "repositoryCodeExecuted": false,
+    "testsTriggered": false,
+    "originalGets": 0,
+    "zipGets": 0,
+    "treeCommitRefMutations": false
+  },
+  "checks": {
+    "count": 41,
+    "passed": 41,
+    "failed": 0,
+    "items": [
+      {
+        "id": "actual-snapshot-commit",
+        "pass": true
+      },
+      {
+        "id": "sole-accepted-source-parent",
+        "pass": true
+      },
+      {
+        "id": "actual-snapshot-tree",
+        "pass": true
+      },
+      {
+        "id": "source-tree-unchanged-from-focal",
+        "pass": true
+      },
+      {
+        "id": "one-addition-no-deletion",
+        "pass": true
+      },
+      {
+        "id": "45-literal-root-siblings",
+        "pass": true
+      },
+      {
+        "id": "request-source-absent",
+        "pass": true
+      },
+      {
+        "id": "binary-tree:f677367d762d8fc9f8e94fb7e7a91204b0369511",
+        "pass": true
+      },
+      {
+        "id": "binary-tree:05155baf56c3e9a6e52c88d9387855f72815cf14",
+        "pass": true
+      },
+      {
+        "id": "binary-tree:7663f4b9fe0fdee867137b9e719f29058339317d",
+        "pass": true
+      },
+      {
+        "id": "binary-tree:8260a6fff2f4a343e3b599b0056ebe3841e0c3b0",
+        "pass": true
+      },
+      {
+        "id": "binary-tree:27f0fc35b1a57a104821af60ef7e90d214baaece",
+        "pass": true
+      },
+      {
+        "id": "binary-tree:052820e53c9bcd1e2b5f4ade6f3965e7654d31a7",
+        "pass": true
+      },
+      {
+        "id": "binary-tree:483fe951deb58412d66e99adb1cafbbb52fcfb83",
+        "pass": true
+      },
+      {
+        "id": "binary-tree:187cc8639c38bcbf30290d36fbfe63af1027bba9",
+        "pass": true
+      },
+      {
+        "id": "binary-tree:1f9e04ea836abeca37b69744da2d2d2f6d3153bf",
+        "pass": true
+      },
+      {
+        "id": "blob-and-actual-path:.github/workflows/test-ci.yml",
+        "pass": true
+      },
+      {
+        "id": "blob-and-actual-path:script/test-ci-request.ts",
+        "pass": true
+      },
+      {
+        "id": "blob-and-actual-path:packages/app-shell/e2e/playwright.production.config.ts",
+        "pass": true
+      },
+      {
+        "id": "blob-and-actual-path:packages/app-shell/playwright.config.ts",
+        "pass": true
+      },
+      {
+        "id": "blob-and-actual-path:packages/app-shell/package.json",
+        "pass": true
+      },
+      {
+        "id": "blob-and-actual-path:packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts",
+        "pass": true
+      },
+      {
+        "id": "blob-and-actual-path:.ci-run.json",
+        "pass": true
+      },
+      {
+        "id": "295B-noLF-original-request",
+        "pass": true
+      },
+      {
+        "id": "one-whole-file-selection",
+        "pass": true
+      },
+      {
+        "id": "two-existing-journeys",
+        "pass": true
+      },
+      {
+        "id": "no-test-only-skip-fixme",
+        "pass": true
+      },
+      {
+        "id": "worker1-retries0-cli",
+        "pass": true
+      },
+      {
+        "id": "repeat1-registry",
+        "pass": true
+      },
+      {
+        "id": "selection-validates-exact-files",
+        "pass": true
+      },
+      {
+        "id": "runner-uses-reviewed-argument-builder",
+        "pass": true
+      },
+      {
+        "id": "app-package-runner",
+        "pass": true
+      },
+      {
+        "id": "built-production-profile",
+        "pass": true
+      },
+      {
+        "id": "strict-omni-request",
+        "pass": true
+      },
+      {
+        "id": "case-budgets-780-660",
+        "pass": true
+      },
+      {
+        "id": "preview-and-sensitivity-waiters-unchanged",
+        "pass": true
+      },
+      {
+        "id": "c23-bi-selection-sync-preserved",
+        "pass": true
+      },
+      {
+        "id": "workflow-push-scope-and-45min",
+        "pass": true
+      },
+      {
+        "id": "accepted-focal-source-prerequisite",
+        "pass": true
+      },
+      {
+        "id": "no-focal-or-e16-overlay-inherited",
+        "pass": true
+      },
+      {
+        "id": "root-proposal-and-actual-review-tuple",
+        "pass": true
+      }
+    ]
+  },
+  "findings": [],
+  "treeHashes": [
+    {
+      "sha": "f677367d762d8fc9f8e94fb7e7a91204b0369511",
+      "recomputed": "f677367d762d8fc9f8e94fb7e7a91204b0369511",
+      "same": true
+    },
+    {
+      "sha": "05155baf56c3e9a6e52c88d9387855f72815cf14",
+      "recomputed": "05155baf56c3e9a6e52c88d9387855f72815cf14",
+      "same": true
+    },
+    {
+      "sha": "7663f4b9fe0fdee867137b9e719f29058339317d",
+      "recomputed": "7663f4b9fe0fdee867137b9e719f29058339317d",
+      "same": true
+    },
+    {
+      "sha": "8260a6fff2f4a343e3b599b0056ebe3841e0c3b0",
+      "recomputed": "8260a6fff2f4a343e3b599b0056ebe3841e0c3b0",
+      "same": true
+    },
+    {
+      "sha": "27f0fc35b1a57a104821af60ef7e90d214baaece",
+      "recomputed": "27f0fc35b1a57a104821af60ef7e90d214baaece",
+      "same": true
+    },
+    {
+      "sha": "052820e53c9bcd1e2b5f4ade6f3965e7654d31a7",
+      "recomputed": "052820e53c9bcd1e2b5f4ade6f3965e7654d31a7",
+      "same": true
+    },
+    {
+      "sha": "483fe951deb58412d66e99adb1cafbbb52fcfb83",
+      "recomputed": "483fe951deb58412d66e99adb1cafbbb52fcfb83",
+      "same": true
+    },
+    {
+      "sha": "187cc8639c38bcbf30290d36fbfe63af1027bba9",
+      "recomputed": "187cc8639c38bcbf30290d36fbfe63af1027bba9",
+      "same": true
+    },
+    {
+      "sha": "1f9e04ea836abeca37b69744da2d2d2f6d3153bf",
+      "recomputed": "1f9e04ea836abeca37b69744da2d2d2f6d3153bf",
+      "same": true
+    }
+  ],
+  "request": {
+    "path": ".ci-run.json",
+    "gitBlob": "eda49a023c07599de00f5af9642ee92b9d9adf3b",
+    "bytes": 295,
+    "sha256": "57ce93b730ddf4535548d255126b5bdd665c2a8e9cac62fdd01fcbc36add0a1e",
+    "lf": 0,
+    "endsWithLF": false,
+    "value": {
+      "package": "app",
+      "directory": "packages/app-shell",
+      "packageSelector": "@orchestra/app",
+      "runner": "playwright",
+      "args": [
+        "e2e/sucafina/design-wave-five-analytics.spec.ts"
+      ],
+      "env": {
+        "ORCHESTRA_EXPERIMENTAL_OMNI_SPAWNER": "strict",
+        "ORCHESTRA_CHANNEL": "prod"
+      },
+      "config": "e2e/playwright.production.config.ts"
+    },
+    "literalHistoricalRequest": true
+  },
+  "resolvedPins": [
+    {
+      "path": ".github/workflows/test-ci.yml",
+      "gitBlob": "8cdc9485b3c26b75b6157981ca5c3300b1847151",
+      "bytes": 18476,
+      "sha256": "f8554fed390d2c1b1e40cc433abc0fddde95fea8b346c3b0bdc1eaee628b6a44",
+      "lf": 337,
+      "mode": "100644",
+      "type": "blob",
+      "inSource": true,
+      "inAnalytics": true,
+      "sourcePin": "8cdc9485b3c26b75b6157981ca5c3300b1847151",
+      "analyticsPin": "8cdc9485b3c26b75b6157981ca5c3300b1847151"
+    },
+    {
+      "path": "script/test-ci-request.ts",
+      "gitBlob": "5007e48270b80c83eb719d35cec9e6343206a195",
+      "bytes": 17001,
+      "sha256": "4097286f73438bf767cf47561fc03e29338eef8ffd48149b2dcba0b3323fa4cc",
+      "lf": 280,
+      "mode": "100644",
+      "type": "blob",
+      "inSource": true,
+      "inAnalytics": true,
+      "sourcePin": "5007e48270b80c83eb719d35cec9e6343206a195",
+      "analyticsPin": "5007e48270b80c83eb719d35cec9e6343206a195"
+    },
+    {
+      "path": "packages/app-shell/e2e/playwright.production.config.ts",
+      "gitBlob": "6dfd2ddffb73d3efc8cfe4b492aef25418c7930c",
+      "bytes": 4384,
+      "sha256": "cccd36594aa600935e3b0ca310bdf7cbb4eaf26e66147d22aee689fb206598ac",
+      "lf": 75,
+      "mode": "100644",
+      "type": "blob",
+      "inSource": true,
+      "inAnalytics": true,
+      "sourcePin": "6dfd2ddffb73d3efc8cfe4b492aef25418c7930c",
+      "analyticsPin": "6dfd2ddffb73d3efc8cfe4b492aef25418c7930c"
+    },
+    {
+      "path": "packages/app-shell/playwright.config.ts",
+      "gitBlob": "d935c68f5b996c0e53195ec832b969c217fcf858",
+      "bytes": 1892,
+      "sha256": "8f324ab055ef943afc2e1deb1f7a3c9bb809e9530583e5641f3586bfc9d4d4b5",
+      "lf": 53,
+      "mode": "100644",
+      "type": "blob",
+      "inSource": true,
+      "inAnalytics": true,
+      "sourcePin": "d935c68f5b996c0e53195ec832b969c217fcf858",
+      "analyticsPin": "d935c68f5b996c0e53195ec832b969c217fcf858"
+    },
+    {
+      "path": "packages/app-shell/package.json",
+      "gitBlob": "32567c3e0d67a3cceacab355bb34e291cd419c26",
+      "bytes": 4225,
+      "sha256": "b2e1fa57886983bc308f37db40c401afd2fcdecc09a6abbe68db2897f611f155",
+      "lf": 109,
+      "mode": "100644",
+      "type": "blob",
+      "inSource": true,
+      "inAnalytics": true,
+      "sourcePin": "32567c3e0d67a3cceacab355bb34e291cd419c26",
+      "analyticsPin": "32567c3e0d67a3cceacab355bb34e291cd419c26"
+    },
+    {
+      "path": "packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts",
+      "gitBlob": "8441167f6857c6517db863f353cc9a158a153b7f",
+      "bytes": 56668,
+      "sha256": "236021a67bfbb6031e0f8919994c8f2b558f31234737b453d17fab95e42f5c19",
+      "lf": 815,
+      "mode": "100644",
+      "type": "blob",
+      "inSource": true,
+      "inAnalytics": true,
+      "sourcePin": "8441167f6857c6517db863f353cc9a158a153b7f",
+      "analyticsPin": "8441167f6857c6517db863f353cc9a158a153b7f"
+    },
+    {
+      "path": ".ci-run.json",
+      "gitBlob": "eda49a023c07599de00f5af9642ee92b9d9adf3b",
+      "bytes": 295,
+      "sha256": "57ce93b730ddf4535548d255126b5bdd665c2a8e9cac62fdd01fcbc36add0a1e",
+      "lf": 0,
+      "mode": "100644",
+      "type": "blob",
+      "inSource": false,
+      "inAnalytics": true,
+      "sourcePin": null,
+      "analyticsPin": "eda49a023c07599de00f5af9642ee92b9d9adf3b"
+    }
+  ],
+  "selection": {
+    "journeys": [
+      {
+        "title": "wave five analytics: native scenarios, recorded results and sensitivity",
+        "line": 12
+      },
+      {
+        "title": "wave five analytics: question catalog and original contextual BI",
+        "line": 443
+      }
+    ],
+    "file": "packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts",
+    "specFiles": 1,
+    "actualSpec": "8441167f6857c6517db863f353cc9a158a153b7f",
+    "precision": "The two existing journeys are selected whole-file. The current spec retains C23's reviewed BI06 visibility plus single selection; it is not claimed byte-identical to the earlier f8a62baf preimage.",
+    "workers": 1,
+    "retries": 0,
+    "repeatEach": 1,
+    "workerRetrySource": "script/test-ci-request.ts:159-166; production config registry at lines 18-20.",
+    "retryPrecedence": "The imported base config contains a CI default of two retries. The effective runner supplies explicit --retries 0 (and --workers 1); acceptance is based on that complete path, not on the base config alone.",
+    "selectionCheck": "Workflow lists the selected file and validates exact file membership before executing the same generated argument list. No title grep, skip, only, shard or timeout override is added by this request.",
+    "runner": "package script test:e2e:local = playwright test",
+    "profile": "production built web bundle",
+    "strictOmni": true,
+    "existingContextualBiObserverPreserved": true,
+    "noAdditionalFetchRetryOrFallbackAdded": true
+  },
+  "limits": {
+    "firstJourneyMs": 780000,
+    "secondJourneyMs": 660000,
+    "configuredCaseSumMs": 1440000,
+    "previewHttpWaiterMs": 60000,
+    "sensitivityHttpWaiterMs": 120000,
+    "workflowMinutes": 45,
+    "configurationOnly": "These are unchanged configured limits; the case sum does not include setup/build/cleanup and is not a promise of job fit or duration.",
+    "productFences": "The Analytics overlay does not modify any product file or freshness/replay/readback/fence. Prior C24 product review and focal acceptance remain the authority for those source bytes.",
+    "preservedAbsences": [
+      {
+        "path": "apps/cli/test/sucafina-proof-verification.test.ts",
+        "present": false
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/runtime/preview-progress-e16-diagnostic.ts",
+        "present": false
+      },
+      {
+        "path": "apps/cli/test/fixture/sucafina-preview-route-e16-diagnostic.ts",
+        "present": false
+      }
+    ],
+    "qualification": "Hosted installed Analytics lane using the production build profile. No production deployment or real Microsoft identity qualification is inferred.",
+    "ui42Accepted": false,
+    "ui43Accepted": false,
+    "ui44Accepted": false,
+    "biAccepted": false,
+    "performanceQualified": false,
+    "goLiveAuthorized": false,
+    "migrationQualified": false
+  },
+  "authority": {
+    "proposedBranch": "ci-run-sf613c24a",
+    "runtime": null,
+    "runId": null,
+    "activation": null,
+    "executionAuthorizedByThisReceipt": false,
+    "remainingRootSteps": [
+      "Specific root authority for this actual snapshot after both focal and object receipts",
+      "Fresh protected-ref/exact-branch/no-existing-run preflight",
+      "At most the one authorized branch activation",
+      "Preserve and close both original job logs before subsequent interpretation"
+    ],
+    "historicalCuts": "The proposal and root object review retain their original independent-focal-receipt:null fields. This later independent receipt binds the now-completed focal receipt without rewriting those histories."
+  }
+}

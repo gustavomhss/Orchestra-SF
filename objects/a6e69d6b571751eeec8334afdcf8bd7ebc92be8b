@@ -1,0 +1,112 @@
+diff --git a/apps/cli/test/sucafina-proof-verification.test.ts b/apps/cli/test/sucafina-proof-verification.test.ts
+--- a/apps/cli/test/sucafina-proof-verification.test.ts
++++ b/apps/cli/test/sucafina-proof-verification.test.ts
+@@ -18,7 +18,7 @@
+ 
+ function requireHostedCandidate() {
+   if (!/^[a-f0-9]{40}$/.test(source) || !/^[a-f0-9]{40}$/.test(sourceTree))
+-    throw new Error("C23 composition source and tree must be bound to reviewed Git objects before execution")
++    throw new Error("C24 Planner scenario work source and tree must be bound to reviewed Git objects before execution")
+   if (process.env.CI !== "true" || process.env.RUNNER_OS !== "Linux" ||
+       process.env.GITHUB_REPOSITORY !== "gustavomhss/Orchestra-SF" ||
+       !/^\d+$/.test(process.env.GITHUB_RUN_ID ?? "") ||
+@@ -26,7 +26,7 @@
+     throw new Error("This verification requires its actual Linux GitHub Actions snapshot")
+   }
+   process.stdout.write(JSON.stringify({
+-    verification: "sf613-c23-native-comparison-invocation-focal", source, sourceTree,
++    verification: "sf613-c24-planner-scenario-work-focal", source, sourceTree,
+     snapshot: process.env.GITHUB_SHA, run: process.env.GITHUB_RUN_ID,
+     historicalCompositionBase,
+   }) + "\n")
+@@ -60,12 +60,12 @@
+   requireHostedCandidate()
+   expectSpawn(import.meta.path)
+   process.stdout.write(JSON.stringify({ criterionChecksManifest: {
+-    source, sourceTree, qualification: false, sourcePaths: 26, productDeltaPaths: 0, testDeltaPaths: 2, candidateDeltaPaths: 2,
+-    deltaBase: "ad3a4a7527baf1e092e87b5478626b2f0a3be57c",
+-    expectedGroups: 10, expectedCommands: 16, functionalProcessesLaunched: 6,
+-    staticDeclarationSites: { casesContract: 7, projection: 5, portfolioSelection: 3, scenarioLookup: 1, nativeScenarioSelection: 1, criterionChecks: 5 },
+-    expectedControlReports: 11, preservedC16Outcomes: 31, identityProjectionOracles: 9, nameFilter: null,
+-    mechanism: "one existing native positive case uses the same admitted call and recomposed portfolio for preparation, durable bind and read under withCase and withComparisonObservation; original 3+2 post-proof batches and later drift/revocation remain",
++    source, sourceTree, qualification: false, sourcePaths: 38, productDeltaPaths: 4, testDeltaPaths: 2, candidateDeltaPaths: 6,
++    deltaBase: "cc387c4b707f3b110a787634293d9ee93825fb58",
++    expectedGroups: 13, expectedCommands: 19, functionalProcessesLaunched: 9,
++    staticDeclarationSites: { casesContract: 7, projection: 5, portfolioSelection: 3, scenarioLookup: 1, nativeScenarioSelection: 1, criterionChecks: 5, portfolioCriteria: 4, plannerRecordProof: 10, scenarioWorkLease: 1 },
++    expectedControlReports: 18, preservedC16Outcomes: 31, identityProjectionOracles: 9, nameFilter: null,
++    mechanism: "criteria resolveMany selects the complete canonical batch only inside an exact private live Finance work lease; unchanged logical guards precede selection, absent retains full original fences, lost or invalid lease denies without replay; original C23 native crossing remains",
+     callbackIdentity: "private checks require one completed callback, original rules.evaluate receiver, unchanged hook/registry/evaluate/binding and true observer egress; no observer can supply checks",
+     assertions: "whole-file cases contract, C08 projection, Portfolio, scenario lookup, native scenario selection and comparison criterion observation controls; observed test and assertion totals require actual footers",
+     casesControlsMs: { cooperativePerTest: 12000, bunPerTest: 15000, declaredTests: 7, nominalSum: 105000, process: 120000, parent: 180000 },
+@@ -74,6 +74,9 @@
+     scenarioControlsMs: { cooperative: 18000, bun: 20000, declaredTests: 1, internalInvocations: 14, nominalSum: 20000, process: 45000, parent: 60000 },
+     nativeScenarioControlsMs: { cooperative: 18000, bun: 20000, declaredTests: 1, nominalSum: 20000, process: 45000, parent: 60000 },
+     criterionChecksControlsMs: { inheritedCooperative: [12000, 12000], inheritedBun: [15000, 15000], addedCooperative: [50000, 50000, 240000], addedBun: [60000, 60000, 270000], declaredTests: 5, nominalSum: 420000, process: 450000, parent: 510000 },
++    portfolioCriteriaControlsMs: { cooperativePerTest: 105000, bunPerTest: 120000, declaredTests: 4, process: 600000, parent: 660000 },
++    plannerRecordProofControlsMs: { declaredTests: 10, isolatedChildren: 6, process: 600000, parent: 660000 },
++    scenarioWorkLeaseControlsMs: { declaredParentTests: 1, isolatedChildTests: 1, childCooperative: 105000, childBun: 120000, childProcess: 135000, childKill: 1000, childStreamBytes: 1048576, parentBun: 150000, process: 180000, parent: 240000 },
+     typecheckMs: { process: 240000, parent: 300000 },
+     guardsMs: { defaultProcess: 180000, parent: 600000 },
+     snapshotOverlays: [".ci-run.json", "apps/cli/test/sucafina-proof-verification.test.ts"],
+@@ -116,6 +119,18 @@
+     ["modules/sucafina/Sucafinav1/test/product/wp10/integration/composition-test-deadline.ts","3eb140557b597156baf52578d8981d332e52aef3"],
+     ["apps/cli/src/sucafina-product/portfolio-services.ts","ee6a5c7a9476ce1786d3532985571f7097becc35"],
+     ["packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts","8441167f6857c6517db863f353cc9a158a153b7f"],
++    ["apps/cli/src/sucafina-product/planner-record-proof-scope.ts","5d28257b3867825adee4fc09e10f996f6fcacbab"],
++    ["apps/cli/src/sucafina-product/finance-pair-observation.ts","ae9f30104fab5f16413c6409f4b85f5b9cb4872c"],
++    ["apps/cli/src/sucafina-product/business-services.ts","52b19af5ce623b92190df013351295e0a56305d7"],
++    ["apps/cli/src/sucafina-product/portfolio-comparison-scope.ts","a36e7efc3709dc03ef30be2c923efeb698ecde7d"],
++    ["modules/sucafina/Sucafinav1/test/product/wp10/integration/portfolio-criteria-invocation.test.ts","abcf80346b94fe2dd5fa727b3aba212b21dd4a1d"],
++    ["modules/sucafina/Sucafinav1/test/product/wp10/integration/planner-record-proof-scope.test.ts","3fa4b1344593e40d830f1abb1d92e43cf90a56a1"],
++    ["modules/sucafina/Sucafinav1/test/product/wp10/integration/planner-record-proof-wiring.test.ts","1ffa2d55d2fee0b1d02d0c4311b13e54030b3c77"],
++    ["modules/sucafina/Sucafinav1/test/product/wp10/integration/planner-record-proof-admission.test.ts","175c580509bf0363f709eeb272ab8cf2213482ba"],
++    ["apps/cli/test/fixture/sucafina-planner-record-admission.test.ts","c6f206095a855f9e2a967c66764cc750ac451f60"],
++    ["apps/cli/test/fixture/sucafina-planner-record-wiring.test.ts","699c7ca4793d46ed5a90d880a6d8412ab19cd79d"],
++    ["apps/cli/test/sucafina-planner-scenario-work.test.ts","0dd289777e88e2a344bff30989bbe78322db4c9e"],
++    ["apps/cli/test/fixture/sucafina-planner-scenario-work.test.ts","b1f9ffd23c41ae9857b6cd79f538bb717a3abf11"],
+   ] as const
+   const observed: { path: string; sha: string }[] = []
+   const gitBlob = (bytes: Uint8Array) => new Bun.CryptoHasher("sha1")
+@@ -127,9 +142,9 @@
+     observed.push({ path: file, sha: actual })
+   }
+   process.stdout.write(JSON.stringify({ gate: "reviewed source blobs", source, sourceTree,
+-    snapshot, files: observed, expectedGroups: 10, expectedCommands: 16,
+-    functionalProcessesLaunched: 6, staticDeclarationSites: { casesContract: 7, projection: 5, portfolioSelection: 3, scenarioLookup: 1, nativeScenarioSelection: 1, criterionChecks: 5 },
+-    expectedControlReports: 11 }) + "\n")
++    snapshot, files: observed, expectedGroups: 13, expectedCommands: 19,
++    functionalProcessesLaunched: 9, staticDeclarationSites: { casesContract: 7, projection: 5, portfolioSelection: 3, scenarioLookup: 1, nativeScenarioSelection: 1, criterionChecks: 5, portfolioCriteria: 4, plannerRecordProof: 10, scenarioWorkLease: 1 },
++    expectedControlReports: 18 }) + "\n")
+ }), 180_000)
+ 
+ checks.live("complete cases read-set preserves original guards and late case lookups", () => Effect.gen(function* () {
+@@ -219,3 +234,29 @@
+     ["test", "./test/product/wp10/integration/criterion-comparison-preferences-read.test.ts"], module, 450_000)
+   expect(output.split("\n").filter((line) => line.startsWith("SF_C22_COMPARISON_CRITERIA_OBSERVATION "))).toHaveLength(3)
+ }), 510_000)
++
++checks.live("Portfolio criteria composition preserves its original controls", () => Effect.gen(function* () {
++  requireHostedCandidate()
++  expectSpawn(import.meta.path)
++  yield* runCommand("4 original Portfolio criteria and sibling controls", process.execPath, [
++    "test", "./test/product/wp10/integration/portfolio-criteria-invocation.test.ts",
++  ], module, 600_000)
++}), 660_000)
++
++checks.live("Planner record proof preserves scope wiring and admission controls", () => Effect.gen(function* () {
++  requireHostedCandidate()
++  expectSpawn(import.meta.path)
++  yield* runCommand("10 Planner proof parent controls; six isolated children declared", process.execPath, [
++    "test", "./test/product/wp10/integration/planner-record-proof-scope.test.ts",
++    "./test/product/wp10/integration/planner-record-proof-wiring.test.ts",
++    "./test/product/wp10/integration/planner-record-proof-admission.test.ts",
++  ], module, 600_000)
++}), 660_000)
++
++checks.live("Planner scenario work keeps exact private admission and complete canonical reads", () => Effect.gen(function* () {
++  requireHostedCandidate()
++  expectSpawn(import.meta.path)
++  const output = yield* runCommand("Planner scenario work lease whole-file with one isolated child", process.execPath,
++    ["test", "./test/sucafina-planner-scenario-work.test.ts"], path.join(repository, "apps/cli"), 180_000)
++  expect(output.split("\n").filter((line) => line.startsWith("SF_PLANNER_SCENARIO_WORK_LEASE "))).toHaveLength(1)
++}), 240_000)

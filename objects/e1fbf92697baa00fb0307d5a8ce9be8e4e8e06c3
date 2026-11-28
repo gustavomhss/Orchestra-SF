@@ -1,0 +1,139 @@
+{
+  "schema": "sf613-c23-focal-carrier-derivation-v1",
+  "status": "STATIC_UNBOUND_SOURCE_AND_TREE_NO_EXECUTION",
+  "at": {
+    "current_time": "2026-11-28 17:10:34 UTC"
+  },
+  "base": {
+    "gitBlob": "2705049e8e729678e24054ac2dacf4c844e8ba71",
+    "bytes": 15595,
+    "sha256": "966d79719108ce39feb1c72657bf8664ab61acd01b48b90b9c7fbfcb8a79193d",
+    "lf": 220,
+    "endsWithLF": true
+  },
+  "postimage": {
+    "gitBlob": "4b47bbb5f7376ea8418ecf901a0e5df2cc8ba00f",
+    "bytes": 15777,
+    "sha256": "47f040faf95f409fe4dd248585d31d2e428bbc0f791adb4bd00851bf90e02a24",
+    "lf": 221,
+    "endsWithLF": true
+  },
+  "patch": {
+    "gitBlob": "dd7998bc03c75be605c86a33b2b35b026d5850d0",
+    "bytes": 4613,
+    "sha256": "6a42887bb7957cfa1c3f458183a1b2895fc407f3f1455f2fba69387c36ed5c21",
+    "lf": 51,
+    "endsWithLF": true
+  },
+  "operations": [
+    {
+      "label": "bound source message",
+      "before": "C22 R7 source and tree must be bound to reviewed Git objects before execution",
+      "after": "C23 composition source and tree must be bound to reviewed Git objects before execution"
+    },
+    {
+      "label": "diagnostic identity",
+      "before": "verification: \"sf613-c22r7-comparison-criteria-observation-focal\"",
+      "after": "verification: \"sf613-c23-native-comparison-invocation-focal\""
+    },
+    {
+      "label": "exact delta metadata",
+      "before": "source, sourceTree, qualification: false, sourcePaths: 25, productDeltaPaths: 2, candidateDeltaPaths: 3,\n    deltaBase: \"29374ab6a0f38dd9ff8848a083c61ea35dcecdfb\",",
+      "after": "source, sourceTree, qualification: false, sourcePaths: 26, productDeltaPaths: 0, testDeltaPaths: 2, candidateDeltaPaths: 2,\n    deltaBase: \"ad3a4a7527baf1e092e87b5478626b2f0a3be57c\","
+    },
+    {
+      "label": "scope under test metadata",
+      "before": "mechanism: \"canonical composition observes only a single-criterion validation batch after verifyBinding; zero or multiple criteria retain original work, and every validation, replay, write and readback remains\",",
+      "after": "mechanism: \"one existing native positive case uses the same admitted call and recomposed portfolio for preparation, durable bind and read under withCase and withComparisonObservation; original 3+2 post-proof batches and later drift/revocation remain\","
+    },
+    {
+      "label": "retarget exact native test pin",
+      "before": "[\"modules/sucafina/Sucafinav1/test/product/wp10/integration/criterion-comparison-preferences-read.test.ts\",\"b8f59389f0de1be542e36f375f1674c3bc75bd75\"],",
+      "after": "[\"modules/sucafina/Sucafinav1/test/product/wp10/integration/criterion-comparison-preferences-read.test.ts\",\"1f4aeea29d8b730698c64f538b6015f5ef4b874b\"],"
+    },
+    {
+      "label": "pin BI readiness change",
+      "before": "    [\"apps/cli/src/sucafina-product/portfolio-services.ts\",\"ee6a5c7a9476ce1786d3532985571f7097becc35\"],\n  ] as const",
+      "after": "    [\"apps/cli/src/sucafina-product/portfolio-services.ts\",\"ee6a5c7a9476ce1786d3532985571f7097becc35\"],\n    [\"packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts\",\"8441167f6857c6517db863f353cc9a158a153b7f\"],\n  ] as const"
+    }
+  ],
+  "sourceDelta": {
+    "base": {
+      "sha": "ad3a4a7527baf1e092e87b5478626b2f0a3be57c",
+      "tree": "11bf210f469be26630c39db586bcfcce87e0de1b"
+    },
+    "changes": [
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/criterion-comparison-preferences-read.test.ts",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1f4aeea29d8b730698c64f538b6015f5ef4b874b"
+      },
+      {
+        "path": "packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8441167f6857c6517db863f353cc9a158a153b7f"
+      }
+    ],
+    "patch": {
+      "gitBlob": "b90c0ddc475a211b6eda61961786abfe5c364b61",
+      "bytes": 4801,
+      "sha256": "a5348763e90ff995084f4ca8da5103acddefbfbb56c968632a04b26cc8c65f2b",
+      "lf": 67,
+      "endsWithLF": true
+    },
+    "modified": 2,
+    "added": 0,
+    "deleted": 0,
+    "productFilesChanged": 0,
+    "testFilesChanged": 2,
+    "addedLines": 32,
+    "removedLines": 12,
+    "byteDelta": 1455,
+    "lfDelta": 20
+  },
+  "templateDelta": {
+    "hunks": 4,
+    "added": 7,
+    "removed": 6,
+    "bytes": 182,
+    "lf": 1
+  },
+  "fixedEngine": {
+    "G2ThroughG10Literal": true,
+    "groups": 10,
+    "commands": 16,
+    "functionalProcesses": 6,
+    "functionalStaticDeclarations": 22,
+    "nativeDeclarationCount": 5,
+    "nativeExpectSites": 125,
+    "reports": 11,
+    "sourcePins": 26,
+    "timeoutChanges": 0,
+    "typechecks": 2
+  },
+  "binding": {
+    "tokens": [
+      "__SF613_SOURCE_SHA__",
+      "__SF613_SOURCE_TREE__"
+    ],
+    "status": "UNBOUND",
+    "sourceParent": "ad3a4a7527baf1e092e87b5478626b2f0a3be57c",
+    "futureFocalSoleParent": "actual reviewed clean source",
+    "snapshotAdds": [
+      ".ci-run.json",
+      "apps/cli/test/sucafina-proof-verification.test.ts"
+    ],
+    "requestBlob": "4a7b64a8392138f1b79d386557e48ac4453617f5"
+  },
+  "limits": {
+    "testCompositionOnly": true,
+    "analyticsNotExecuted": true,
+    "BIAbortCauseNotProvenFixed": true,
+    "noNewGateQualification": true,
+    "noPerformanceImprovementClaim": true,
+    "originalBudgetsNotAFitGuarantee": true,
+    "productionAuthorized": false
+  }
+}

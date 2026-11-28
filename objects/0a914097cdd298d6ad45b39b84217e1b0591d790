@@ -1,0 +1,1170 @@
+{
+  "schema": "sf613-c23-independent-focal-intake-v1",
+  "status": "CLOSED_FOCAL_PASS_ONLY_CURRENT_CROSSING",
+  "reviewer": "focal_migration",
+  "repository": "gustavomhss/Orchestra-SF",
+  "reviewedAtUtc": "2026-11-28 17:36:36 UTC",
+  "scope": "Independent full intake of the preserved C23 focal main and cleanup Git copies; no new execution or original acquisition.",
+  "tuple": {
+    "runId": 46169770453,
+    "attempt": 1,
+    "branch": "ci-run-sf613c23",
+    "source": {
+      "sha": "cc387c4b707f3b110a787634293d9ee93825fb58",
+      "tree": "570ca2fb9e2efe055016f8bd1002b63c8d81879f"
+    },
+    "snapshot": {
+      "sha": "0a2e1322f33ebaa0c3e06eb5a826298776164902",
+      "tree": "547b27f7cceeb18f3d78b64e9d6ec0d3e93c1a78"
+    },
+    "main": {
+      "jobId": 141055325541,
+      "conclusion": "success",
+      "completedAt": "2026-11-28T17:23:32Z"
+    },
+    "cleanup": {
+      "jobId": 141056732773,
+      "conclusion": "success",
+      "completedAt": "2026-11-28T17:23:40Z"
+    }
+  },
+  "provenance": {
+    "independentInputChannel": "Actual preserved Git blobs only",
+    "inputs": {
+      "main": {
+        "gitBlob": "3ac2d51adf55068b73ae21c45f91703ee03ea313",
+        "bytes": 127540,
+        "sha256": "56c238b9482aebea9006cccbb5a37af06aa5ed3c22caa2ef3b28125cf1f7c31f",
+        "lf": 987,
+        "endsWithLF": true
+      },
+      "mainManifest": {
+        "gitBlob": "73dde16477ddeb594c6393184ab570ed4c5199d5",
+        "bytes": 1694,
+        "sha256": "1cd931750f1072bef96e43f14e59c3ecb5b2cd53b52763e27a5855429157f62b",
+        "lf": 60,
+        "endsWithLF": true
+      },
+      "cleanup": {
+        "gitBlob": "6771984419d2df4e872d87640e991659f13a6437",
+        "bytes": 2286,
+        "sha256": "8e59c6ba937eab7405e879ca8c11becb7526783e7b30eacb99d3444c16f03493",
+        "lf": 39,
+        "endsWithLF": true
+      },
+      "cleanupManifest": {
+        "gitBlob": "d7cd44505b82c2e7af19a66f37ec6c0008b5f722",
+        "bytes": 1684,
+        "sha256": "6f0f58eea0d48327ae810ba0e5bc374cb812a6e26f19e3b19c56caed16b6aeec",
+        "lf": 60,
+        "endsWithLF": true
+      },
+      "terminal": {
+        "gitBlob": "34720bd27fbbb8696daa5ae077981b1d10c60c9a",
+        "bytes": 26231,
+        "sha256": "d22b98e7f22f288c9ece3df6a325965cd24f6c0c05fbf3177077269455dd6e3b",
+        "lf": 567,
+        "endsWithLF": true
+      },
+      "closure": {
+        "gitBlob": "0fe1938f076273abc7c224a52e329cb3b99545b3",
+        "bytes": 2766,
+        "sha256": "7ab5eb9bdd100ef7a88a0681a71ffc3e0aa48b440886d62b56ddc9543998acf9",
+        "lf": 95,
+        "endsWithLF": true
+      }
+    },
+    "allSixAuthenticatedBeforeParsing": true,
+    "bytePreservation": {
+      "mainBomByteOffsets": [
+        0
+      ],
+      "cleanupBomByteOffsets": [
+        0
+      ],
+      "normalizationOfPreservedCopies": false,
+      "analysisOnlyAnsiRemoval": true
+    },
+    "originals": {
+      "rootGets": {
+        "main": 1,
+        "cleanup": 1
+      },
+      "closedPermanentlyAt": "2026-11-28 17:25:11 UTC",
+      "closedBeforeInterpretation": true,
+      "reviewerOriginalGets": 0,
+      "zipGets": 0
+    },
+    "noRepositoryCodeExecutedByReviewer": true,
+    "noNewRunOrRefCreatedByReviewer": true,
+    "inheritedStaticReview": {
+      "gitBlob": "f0fa878be176501151ec19ba61601982e071c9a4",
+      "bytes": 13227,
+      "sha256": "ff7116513e951324c42c70f8a2a3ca2c63b7ea6a01357847bf888c851641ecb7",
+      "lf": 403,
+      "endsWithLF": true
+    },
+    "inheritedActualObjectReview": {
+      "gitBlob": "ffc852053a794b1b63253506f5fb26cbe630841c",
+      "bytes": 15612,
+      "sha256": "5e05625729af9f46d78380d1fa8b17f677ad1be4a6d1a3bca739a8af607b4b62",
+      "lf": 457,
+      "endsWithLF": true
+    }
+  },
+  "terminalMetadata": {
+    "runConclusion": "success",
+    "bothJobsCompleted": true,
+    "failedSteps": 0,
+    "artifacts": 0,
+    "exactRefAbsent": true,
+    "branchAbsenceEvidence": "The preserved terminal metadata explicitly records exactRefAbsent=true; the cleanup shell alone is not treated as proof of deletion."
+  },
+  "carrier": {
+    "boundDriver": {
+      "gitBlob": "db12366a58622fbba3c762c2f14f61f35dd1418e",
+      "bytes": 15816,
+      "sha256": "4376e7b788ea61d5e01315827aef58070de9c246d84b7e34520c308b3e01319e",
+      "lf": 221,
+      "endsWithLF": true
+    },
+    "request": {
+      "gitBlob": "4a7b64a8392138f1b79d386557e48ac4453617f5",
+      "bytes": 247,
+      "sha256": "3f2761dfb252f9fda15d8ad90ae5da717885ed63c70c8fce9f4a79f5775ecb6e",
+      "lf": 0,
+      "endsWithLF": false
+    },
+    "verification": "sf613-c23-native-comparison-invocation-focal",
+    "metadataLine": 737,
+    "workingPinsLine": 749,
+    "structuredRecords": 30,
+    "hostedIdentities": 10,
+    "hostLines": [
+      736,
+      751,
+      770,
+      792,
+      797,
+      802,
+      823,
+      839,
+      853,
+      867
+    ],
+    "commands": 16,
+    "streamTruncationFlags": 32,
+    "allFlagsFalse": true,
+    "commandChecks": [
+      {
+        "line": 738,
+        "gate": "fetch source parent",
+        "argvCwd": true,
+        "exitZero": true,
+        "flagsFalse": true,
+        "identity": true,
+        "durationMs": 575,
+        "capMs": 60000,
+        "underConfiguredCap": true
+      },
+      {
+        "line": 742,
+        "gate": "snapshot identity",
+        "argvCwd": true,
+        "exitZero": true,
+        "flagsFalse": true,
+        "identity": true,
+        "durationMs": 3,
+        "capMs": 30000,
+        "underConfiguredCap": true
+      },
+      {
+        "line": 745,
+        "gate": "source identity",
+        "argvCwd": true,
+        "exitZero": true,
+        "flagsFalse": true,
+        "identity": true,
+        "durationMs": 14,
+        "capMs": 30000,
+        "underConfiguredCap": true
+      },
+      {
+        "line": 752,
+        "gate": "complete cases read-set contract whole-file",
+        "argvCwd": true,
+        "exitZero": true,
+        "flagsFalse": true,
+        "identity": true,
+        "durationMs": 233,
+        "capMs": 120000,
+        "underConfiguredCap": true
+      },
+      {
+        "line": 771,
+        "gate": "C14/C15/C16/C17 snapshot projection and closed case selection",
+        "argvCwd": true,
+        "exitZero": true,
+        "flagsFalse": true,
+        "identity": true,
+        "durationMs": 548,
+        "capMs": 300000,
+        "underConfiguredCap": true
+      },
+      {
+        "line": 793,
+        "gate": "CLI package typecheck",
+        "argvCwd": true,
+        "exitZero": true,
+        "flagsFalse": true,
+        "identity": true,
+        "durationMs": 26222,
+        "capMs": 240000,
+        "underConfiguredCap": true
+      },
+      {
+        "line": 799,
+        "gate": "Sucafina package typecheck",
+        "argvCwd": true,
+        "exitZero": true,
+        "flagsFalse": true,
+        "identity": true,
+        "durationMs": 24937,
+        "capMs": 240000,
+        "underConfiguredCap": true
+      },
+      {
+        "line": 803,
+        "gate": "inspect history completeness",
+        "argvCwd": true,
+        "exitZero": true,
+        "flagsFalse": true,
+        "identity": true,
+        "durationMs": 3,
+        "capMs": 30000,
+        "underConfiguredCap": true
+      },
+      {
+        "line": 806,
+        "gate": "fetch current dev and source ancestry",
+        "argvCwd": true,
+        "exitZero": true,
+        "flagsFalse": true,
+        "identity": true,
+        "durationMs": 19856,
+        "capMs": 120000,
+        "underConfiguredCap": true
+      },
+      {
+        "line": 811,
+        "gate": "current dev identity",
+        "argvCwd": true,
+        "exitZero": true,
+        "flagsFalse": true,
+        "identity": true,
+        "durationMs": 4,
+        "capMs": 30000,
+        "underConfiguredCap": true
+      },
+      {
+        "line": 814,
+        "gate": "actual guard merge base",
+        "argvCwd": true,
+        "exitZero": true,
+        "flagsFalse": true,
+        "identity": true,
+        "durationMs": 6,
+        "capMs": 30000,
+        "underConfiguredCap": true
+      },
+      {
+        "line": 818,
+        "gate": "canonical guardrails",
+        "argvCwd": true,
+        "exitZero": true,
+        "flagsFalse": true,
+        "identity": true,
+        "durationMs": 1272,
+        "capMs": 180000,
+        "underConfiguredCap": true
+      },
+      {
+        "line": 824,
+        "gate": "Portfolio selection cases and preferences whole-file",
+        "argvCwd": true,
+        "exitZero": true,
+        "flagsFalse": true,
+        "identity": true,
+        "durationMs": 208,
+        "capMs": 120000,
+        "underConfiguredCap": true
+      },
+      {
+        "line": 840,
+        "gate": "Scenario lookup complete candidates whole-file",
+        "argvCwd": true,
+        "exitZero": true,
+        "flagsFalse": true,
+        "identity": true,
+        "durationMs": 140,
+        "capMs": 45000,
+        "underConfiguredCap": true
+      },
+      {
+        "line": 854,
+        "gate": "Native scenario candidates selection whole-file",
+        "argvCwd": true,
+        "exitZero": true,
+        "flagsFalse": true,
+        "identity": true,
+        "durationMs": 390,
+        "capMs": 45000,
+        "underConfiguredCap": true
+      },
+      {
+        "line": 868,
+        "gate": "Comparison criterion observation whole-file",
+        "argvCwd": true,
+        "exitZero": true,
+        "flagsFalse": true,
+        "identity": true,
+        "durationMs": 185451,
+        "capMs": 450000,
+        "underConfiguredCap": true
+      }
+    ],
+    "workingPins": [
+      {
+        "path": "modules/sucafina/Sucafinav1/product/decisions/current-choice-preview.ts",
+        "gitBlob": "1017609000bdbdb39fc0510b045dc6dfde371faf"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/integration/source-lifecycle.ts",
+        "gitBlob": "b7de9404461591ce0162d496ec917a47fb72a479"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/runtime/local-store.ts",
+        "gitBlob": "91413a24723c27cc5102368c3fe9a6090d9cdcea"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/planner-calculation-root.ts",
+        "gitBlob": "244d46ee41e9ce288a7260938174a57161137bab"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/integration/source-inventory.ts",
+        "gitBlob": "eac8e0b28e591b7cc50ef5cb7fb1ebe768526509"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/integration/source-projections.ts",
+        "gitBlob": "ccc5ea87046144843e1751b1288e907974d24ca5"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/host-binding/acl-state-authorize.ts",
+        "gitBlob": "f183dd1049ef205c38395bda99c83efa8eddc80a"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/integration/product-authority.ts",
+        "gitBlob": "dc483ab92936e410f529bf5c5d2bd52fbc6ffffb"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/host-binding/state-provider.ts",
+        "gitBlob": "6287eedc5387f5e7495963a12364bc31157a7789"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/runtime/contract.ts",
+        "gitBlob": "b3bcbd8e9842ce3e8f966eb7e988474e3ba3f149"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/c08-snapshot-projection.test.ts",
+        "gitBlob": "6bef21db9129db064b018f5f0bf632306e3a16ec"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/host-binding/captured-context-identity.ts",
+        "gitBlob": "11661b32f4dc782558b39902c0f396145cbe8a4a"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/decisions/portfolio-selection.ts",
+        "gitBlob": "44cff7d70fca11ca022f863d7811b9a2610186fd"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/cases-read-contract.test.ts",
+        "gitBlob": "b6938565cb8b468a454178688ea88a4ec88da9fa"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/portfolio-selection-preferences-read.test.ts",
+        "gitBlob": "68ae48f9a039180824f5471a1de27c0ca34be088"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/decisions/scenario-lookup.ts",
+        "gitBlob": "c8dd1c26b46ea7c287db80d0ca5746205e45f1ef"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/scenario-lookup-selection.test.ts",
+        "gitBlob": "1c4b73e4d170a358c0065bd674817f98edd6e86f"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/scenario-candidates-native-projection.test.ts",
+        "gitBlob": "b62d93080073964d7adc993c3a5c02277abab38a"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/product/decisions/criterion-comparison.ts",
+        "gitBlob": "0b03c45e7288985b99914c186522bf062f9e3595"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-authority.ts",
+        "gitBlob": "05f6f4fd963dd2746220a44ec8115ea4c0a40e1a"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/criterion-comparison-preferences-read.test.ts",
+        "gitBlob": "1f4aeea29d8b730698c64f538b6015f5ef4b874b"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-comparison-observation.ts",
+        "gitBlob": "6c34520bf11aa42c0d42244a830bf00433894757"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/sensitivity-observation-fixture.ts",
+        "gitBlob": "120f4169cec2e5e82a961399230476a83a5425b7"
+      },
+      {
+        "path": "modules/sucafina/Sucafinav1/test/product/wp10/integration/composition-test-deadline.ts",
+        "gitBlob": "3eb140557b597156baf52578d8981d332e52aef3"
+      },
+      {
+        "path": "apps/cli/src/sucafina-product/portfolio-services.ts",
+        "gitBlob": "ee6a5c7a9476ce1786d3532985571f7097becc35"
+      },
+      {
+        "path": "packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts",
+        "gitBlob": "8441167f6857c6517db863f353cc9a158a153b7f"
+      }
+    ],
+    "all26ObservedInReviewedOrder": true,
+    "functionalProcesses": 6,
+    "populationLimit": "These are the wrapper's command, host and functional populations, not a universal count of all job subprocesses.",
+    "configuredBudgetsPreserved": true,
+    "configuredCommandCapsMs": 2070000,
+    "configuredParentCapsMs": 2730000,
+    "jobTimeoutMinutes": 45,
+    "budgetInterpretation": "Configured upper bounds are not additive scheduling guarantees and do not promise fitting the job timeout."
+  },
+  "observedResults": {
+    "functional": [
+      {
+        "file": "cases-read-contract.test.ts",
+        "startLine": 765,
+        "endLine": 768,
+        "pass": 7,
+        "fail": 0,
+        "assertions": 843,
+        "tests": 7,
+        "files": 1,
+        "elapsedLabel": "223.00ms"
+      },
+      {
+        "file": "c08-snapshot-projection.test.ts",
+        "startLine": 787,
+        "endLine": 790,
+        "pass": 5,
+        "fail": 0,
+        "assertions": 757,
+        "tests": 5,
+        "files": 1,
+        "elapsedLabel": "531.00ms"
+      },
+      {
+        "file": "portfolio-selection-preferences-read.test.ts",
+        "startLine": 833,
+        "endLine": 836,
+        "pass": 3,
+        "fail": 0,
+        "assertions": 503,
+        "tests": 3,
+        "files": 1,
+        "elapsedLabel": "195.00ms"
+      },
+      {
+        "file": "scenario-lookup-selection.test.ts",
+        "startLine": 848,
+        "endLine": 851,
+        "pass": 1,
+        "fail": 0,
+        "assertions": 147,
+        "tests": 1,
+        "files": 1,
+        "elapsedLabel": "128.00ms"
+      },
+      {
+        "file": "scenario-candidates-native-projection.test.ts",
+        "startLine": 861,
+        "endLine": 864,
+        "pass": 1,
+        "fail": 0,
+        "assertions": 157,
+        "tests": 1,
+        "files": 1,
+        "elapsedLabel": "367.00ms"
+      },
+      {
+        "file": "criterion-comparison-preferences-read.test.ts",
+        "startLine": 953,
+        "endLine": 956,
+        "pass": 5,
+        "fail": 0,
+        "assertions": 287,
+        "tests": 5,
+        "files": 1,
+        "elapsedLabel": "185.41s"
+      }
+    ],
+    "functionalTotals": {
+      "pass": 22,
+      "fail": 0,
+      "assertions": 2694
+    },
+    "outer": {
+      "startLine": 894,
+      "endLine": 897,
+      "pass": 10,
+      "fail": 0,
+      "assertions": 51,
+      "tests": 10,
+      "files": 1,
+      "elapsedLabel": "260.08s"
+    },
+    "footerClassification": "Outer footer is lines 894-897. The native functional footer is lines 953-956 and is flushed later; the last footer is not the outer footer.",
+    "currentNativePasses": [
+      {
+        "line": 947,
+        "title": "Comparison binding callback preserves authority order, late result key and original return identity",
+        "durationMs": 3.58
+      },
+      {
+        "line": 948,
+        "title": "Comparison binding read-set keeps both native observations, complete graph, fallback and fresh revocation",
+        "durationMs": 65.15
+      },
+      {
+        "line": 949,
+        "title": "Comparison criteria observation owns the post-proof single-criterion batch and retains protocol, method and authority fences",
+        "durationMs": 28126.53
+      },
+      {
+        "line": 950,
+        "title": "Comparison criteria observation retains original parallel evaluation for multiple Planner criteria with a shared source",
+        "durationMs": 29113.12
+      },
+      {
+        "line": 951,
+        "title": "Comparison criteria observation preserves the complete fallback for unsupported Planner replacements",
+        "durationMs": 127745.23
+      }
+    ],
+    "bothTypechecksPassed": true,
+    "guard": {
+      "line": 819,
+      "dev": "c0bc0f22a4f2f5a2bdfa64407cd35769fd877886",
+      "mergeBase": "490a1e1352081d28c0eb22afcd05fffea8b5323f",
+      "base": "490a1e1352081d28c0eb22afcd05fffea8b5323f",
+      "bootstrap": false,
+      "rules": 78,
+      "files": 860,
+      "warnings": 40,
+      "warningRules": {
+        "test-timeout-raised": 38,
+        "test-globalthis": 2
+      },
+      "errors": 0,
+      "approved": 0,
+      "touchesGuards": false,
+      "parity": {
+        "comparedTo": {
+          "gitBlob": "3864ebf7ee0bccce857264832e4731da685e3fb6",
+          "bytes": 14082,
+          "sha256": "f451b20f7b419f65e62c9e97a539574b85399ab368c84d33e8aab40387874665"
+        },
+        "r7Receipt": "581e7295a9ef05c23e14e8536cfca4ed46122d99",
+        "r7ReceiptStatesGuardLiteralToC21": true,
+        "independentComparison": {
+          "baseCount": 40,
+          "currentCount": 40,
+          "differences": [
+            {
+              "index": 17,
+              "path": "packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts",
+              "beforeLine": 616,
+              "afterLine": 617,
+              "allOtherFieldsLiteral": true
+            },
+            {
+              "index": 18,
+              "path": "packages/app-shell/e2e/sucafina/design-wave-five-analytics.spec.ts",
+              "beforeLine": 661,
+              "afterLine": 662,
+              "allOtherFieldsLiteral": true
+            }
+          ],
+          "literalAfterExactlyTwoLineOffsets": true,
+          "r7ReceiptSaysLiteralToC21": true
+        },
+        "interpretation": "Current guard data are semantically unchanged from the recorded R7 guard; exactly two source-line offsets move by +1 after the BI06 insertion. Literal equality of the unmodified whole finding array is false."
+      }
+    },
+    "omni": {
+      "nonce": "125c9387763e18bcc9d6cf2cef12d996",
+      "declared": 10,
+      "spawned": 16,
+      "delegated": 0,
+      "startLine": 621,
+      "endLine": 958,
+      "status": "pass"
+    },
+    "runtime": {
+      "bunVersion": "1.3.14",
+      "displayedRevision": "0d9b296a",
+      "revisionIsAbbreviated": true,
+      "matchingHeaders": 7
+    }
+  },
+  "reports": {
+    "emissions": 11,
+    "wireDefinition": "Original prefix, one separating space, original JSON text and terminating LF, with Actions timestamp removed for the derived wire only.",
+    "records": [
+      {
+        "ordinal": 1,
+        "line": 774,
+        "prefix": "SF_C14_SNAPSHOT_CONTROL",
+        "bytes": 585,
+        "sha256": "4b26dc61cc6f0f0f33fcc2727faad9ec7e9b9dc5608954658ef210a2ab04c977",
+        "lf": 1,
+        "scenario": "complete-product-and-fresh-authorization"
+      },
+      {
+        "ordinal": 2,
+        "line": 775,
+        "prefix": "SF_C14_SNAPSHOT_CONTROL",
+        "bytes": 1581,
+        "sha256": "178661688acccc8be65a0fc0d435ad070b2487d82a4f491d108d10b133aef9a3",
+        "lf": 1,
+        "scenario": "opaque-equivalence-and-live-refusal"
+      },
+      {
+        "ordinal": 3,
+        "line": 776,
+        "prefix": "SF_C15_SELECTION_CONTROL",
+        "bytes": 591,
+        "sha256": "e6a13b7deddc596bc7eb7bbaaf642fc593cc90c46ef96fee0cff162ff823517a",
+        "lf": 1,
+        "scenario": "whole-graphs-and-shape"
+      },
+      {
+        "ordinal": 4,
+        "line": 777,
+        "prefix": "SF_C15_SELECTION_CONTROL",
+        "bytes": 1937,
+        "sha256": "59a3294a3386606a3153a9798a80ad576eec21b1fb9cf2c2b3dc5fbf69674c22",
+        "lf": 1,
+        "scenario": "shape-precedence-and-drift"
+      },
+      {
+        "ordinal": 5,
+        "line": 778,
+        "prefix": "SF_C16_SELECTION_CONTROL",
+        "bytes": 4407,
+        "sha256": "28ae0d25800202dcb4b9ba32a2c25b305ca3df65591a1a2f5df3793a9c3a82c0",
+        "lf": 1,
+        "scenario": "closed-case-factories"
+      },
+      {
+        "ordinal": 6,
+        "line": 826,
+        "prefix": "SF_C19_PORTFOLIO_CASES",
+        "bytes": 150,
+        "sha256": "361f33924b2654e03c112c3fa163165b67c1983ab3b2c058cf12f81270f1bc2c",
+        "lf": 1,
+        "scenario": null
+      },
+      {
+        "ordinal": 7,
+        "line": 843,
+        "prefix": "SF_C20_SCENARIO_LOOKUP",
+        "bytes": 564,
+        "sha256": "4a1128cbf4c9ba67274aee658012244e8cebab175d7dd559a4bea519322dd913",
+        "lf": 1,
+        "scenario": null
+      },
+      {
+        "ordinal": 8,
+        "line": 856,
+        "prefix": "SF_C21_NATIVE_SCENARIO_SELECTION",
+        "bytes": 876,
+        "sha256": "461277e50e6f2c7efde533e40738040a2c3f5ae56629b4575dc3848f314e2ab5",
+        "lf": 1,
+        "scenario": null
+      },
+      {
+        "ordinal": 9,
+        "line": 916,
+        "prefix": "SF_C22_COMPARISON_CRITERIA_OBSERVATION",
+        "bytes": 623,
+        "sha256": "618effd8bc9a7bdcb086cb8deb6a30f56816dfa1b65bdec751c9f144a714932e",
+        "lf": 1,
+        "scenario": "single-criterion-and-protocol"
+      },
+      {
+        "ordinal": 10,
+        "line": 933,
+        "prefix": "SF_C22_COMPARISON_CRITERIA_OBSERVATION",
+        "bytes": 316,
+        "sha256": "ed8d1285741c5117527eff39a1f6712d0d0e7222e61f977a4592c2ef29fe2907",
+        "lf": 1,
+        "scenario": "multiple-criteria-shared-source"
+      },
+      {
+        "ordinal": 11,
+        "line": 944,
+        "prefix": "SF_C22_COMPARISON_CRITERIA_OBSERVATION",
+        "bytes": 296,
+        "sha256": "b7f9e4df187383d5682d91b7763bd120daec6d8a7a266bfc62f14cb41b7bf91f",
+        "lf": 1,
+        "scenario": "unsupported-planner-closure"
+      }
+    ],
+    "inheritedEight": {
+      "reference": {
+        "git": "b00b7bce817291a3cf9b5f119bc5841eaf6a407d",
+        "bytes": 10691,
+        "sha256": "6521259718943d63b0bbbd49d0c70a3460dbf28473e7881c87a515a038329c70",
+        "lf": 8,
+        "endsWithLF": true
+      },
+      "matches": [
+        {
+          "ordinal": 1,
+          "identical": true
+        },
+        {
+          "ordinal": 2,
+          "identical": true
+        },
+        {
+          "ordinal": 3,
+          "identical": true
+        },
+        {
+          "ordinal": 4,
+          "identical": true
+        },
+        {
+          "ordinal": 5,
+          "identical": true
+        },
+        {
+          "ordinal": 6,
+          "identical": true
+        },
+        {
+          "ordinal": 7,
+          "identical": true
+        },
+        {
+          "ordinal": 8,
+          "identical": true
+        }
+      ]
+    },
+    "r7Reference": {
+      "gitBlob": "581e7295a9ef05c23e14e8536cfca4ed46122d99",
+      "bytes": 9245,
+      "sha256": "5dd7dbbf41580ba48c2791b59fac7938fbf3b6f5a4d19b634c28d1c8e66e3f55",
+      "lf": 306,
+      "endsWithLF": true
+    },
+    "c22R7Matches": [
+      {
+        "scenario": "single-criterion-and-protocol",
+        "line": 916,
+        "emissions": 1,
+        "bytes": 623,
+        "sha256": "618effd8bc9a7bdcb086cb8deb6a30f56816dfa1b65bdec751c9f144a714932e",
+        "expectedBytes": 623,
+        "expectedSha256": "618effd8bc9a7bdcb086cb8deb6a30f56816dfa1b65bdec751c9f144a714932e",
+        "equal": true
+      },
+      {
+        "scenario": "multiple-criteria-shared-source",
+        "line": 933,
+        "emissions": 1,
+        "bytes": 316,
+        "sha256": "ed8d1285741c5117527eff39a1f6712d0d0e7222e61f977a4592c2ef29fe2907",
+        "expectedBytes": 316,
+        "expectedSha256": "ed8d1285741c5117527eff39a1f6712d0d0e7222e61f977a4592c2ef29fe2907",
+        "equal": true
+      },
+      {
+        "scenario": "unsupported-planner-closure",
+        "line": 944,
+        "emissions": 1,
+        "bytes": 296,
+        "sha256": "b7f9e4df187383d5682d91b7763bd120daec6d8a7a266bfc62f14cb41b7bf91f",
+        "expectedBytes": 296,
+        "expectedSha256": "b7f9e4df187383d5682d91b7763bd120daec6d8a7a266bfc62f14cb41b7bf91f",
+        "equal": true
+      }
+    ],
+    "c22Payloads": [
+      {
+        "line": 916,
+        "payload": {
+          "schema": "sf-c22-comparison-criteria-observation-v2",
+          "scenario": "single-criterion-and-protocol",
+          "qualification": false,
+          "singleCriterion": {
+            "bindingBatches": 3,
+            "readBatches": 2,
+            "nativeScope": true
+          },
+          "outcomes": [
+            "absent-opt-in-order-and-receiver",
+            "single-work-private-checks",
+            "no-work",
+            "refused-after-work",
+            "double-work",
+            "late-work",
+            "hook-drift",
+            "registry-drift",
+            "method-drift",
+            "binding-drift",
+            "throw-undefined-not-converted-or-replayed",
+            "original-check-status",
+            "native-single-criterion-post-proof-and-durable-bind",
+            "native-evaluator-identity-drift",
+            "native-authority-revoked-after-batch"
+          ]
+        }
+      },
+      {
+        "line": 933,
+        "payload": {
+          "schema": "sf-c22-comparison-criteria-observation-v2",
+          "scenario": "multiple-criteria-shared-source",
+          "qualification": false,
+          "multipleCriteria": {
+            "criteria": 2,
+            "sharedPlannerSources": true,
+            "newBatchObservations": 0
+          },
+          "outcomes": [
+            "multiple-planner-criteria-original-parallel-fallback"
+          ]
+        }
+      },
+      {
+        "line": 944,
+        "payload": {
+          "schema": "sf-c22-comparison-criteria-observation-v2",
+          "scenario": "unsupported-planner-closure",
+          "qualification": false,
+          "unsupportedClosure": {
+            "bindingBatches": 3,
+            "readBatches": 2,
+            "nativeScope": false
+          },
+          "outcomes": [
+            "unsupported-planner-closure-complete-fallback"
+          ]
+        }
+      }
+    ],
+    "c22OutcomePartition": [
+      15,
+      1,
+      1
+    ],
+    "c22Outcomes": 17,
+    "derivedUnion": {
+      "calculatedGitSha": "492e62c7201a1b7f978b84ffdf741dcced1ace85",
+      "bytes": 11926,
+      "sha256": "587a188600f8d6d7c999af1632aeb93406bb1f1be883856072017149c30b9e5f",
+      "lf": 11,
+      "createdOrFetchedAsWholeByThisReviewer": false,
+      "meaning": "Pure-data derivation for parity; not claimed here as an actual Git blob."
+    }
+  },
+  "phases": {
+    "records": 66,
+    "pairs": 33,
+    "fixtures": [
+      {
+        "fixture": "comparison-criteria-single",
+        "pairs": 20,
+        "allClosedAndNoAbort": true
+      },
+      {
+        "fixture": "comparison-criteria-multiple",
+        "pairs": 8,
+        "allClosedAndNoAbort": true
+      },
+      {
+        "fixture": "comparison-criteria-unsupported",
+        "pairs": 5,
+        "allClosedAndNoAbort": true
+      }
+    ],
+    "allAbortedFlagsFalse": true,
+    "singlePositive": {
+      "setupElapsedMs": 4518,
+      "preparationElapsedMs": 2404,
+      "bindElapsedMs": 9005,
+      "readElapsedMs": 5874,
+      "testElapsedMs": 28126.53
+    },
+    "interpretation": "Phase state='returned' is emitted from finally and does not by itself attest success. Current assertions, reports and completed pass footers establish this focal result. Phase elapsed clocks are local to each fixture; buffered log timestamps are not substituted for those clocks.",
+    "r6CompositionProgressTracePresent": false
+  },
+  "crossingConclusion": {
+    "positive": "The pinned real C23 single-criterion case completed one preparation and bind/read within the same admitted context, same recomposed portfolio and outer withComparisonObservation, nested under withCase. Its existing physical post-proof assertions retained three bind batches and two read batches.",
+    "negatives": "The existing evaluator-identity and principal-revocation checks passed afterwards. They remain outside the outer logical scope; no additional in-scope negative coverage is claimed.",
+    "otherCases": "The existing two-criterion shared-source fallback and the unsupported Planner-closure complete fallback both passed and emitted their separate original reports.",
+    "sourceChangeScope": "C23 changes two test files over clean R7; runtime product code remains unchanged.",
+    "noPerformanceQualification": true,
+    "noUiQualification": true,
+    "noBiSameRequestQualification": true,
+    "noInstalledAnalyticsQualification": true,
+    "analyticsNotSelectedByThisFocal": true,
+    "noAutomaticNextExecutionAuthorized": true,
+    "limitations": [
+      "The BI06 spec is a verified source pin but its Playwright journey is not run by this CLI focal.",
+      "This result does not establish cache hits, equality of physical owner identities across batches, or HTTP preview completion.",
+      "Observed elapsed times are current-test facts only; no causal or comparative performance improvement is inferred.",
+      "The three C22 payloads retain qualification=false."
+    ]
+  },
+  "verification": {
+    "checks": 54,
+    "passed": 54,
+    "findings": [],
+    "items": [
+      {
+        "name": "all six current copies authenticated before parse",
+        "passed": true
+      },
+      {
+        "name": "main actual whole was persisted and equals manifest",
+        "passed": true
+      },
+      {
+        "name": "main one real part and literal readback declared",
+        "passed": true
+      },
+      {
+        "name": "main one original acquisition and no ZIP declared",
+        "passed": true
+      },
+      {
+        "name": "main BOM preserved at byte0",
+        "passed": true
+      },
+      {
+        "name": "cleanup actual whole was persisted and equals manifest",
+        "passed": true
+      },
+      {
+        "name": "cleanup one real part and literal readback declared",
+        "passed": true
+      },
+      {
+        "name": "cleanup one original acquisition and no ZIP declared",
+        "passed": true
+      },
+      {
+        "name": "cleanup BOM preserved at byte0",
+        "passed": true
+      },
+      {
+        "name": "closure precedes interpretation and permanently closes both originals",
+        "passed": true
+      },
+      {
+        "name": "run46169770453 attempt1 terminal success",
+        "passed": true
+      },
+      {
+        "name": "run head equals reviewed focal D",
+        "passed": true
+      },
+      {
+        "name": "two expected jobs completed success",
+        "passed": true
+      },
+      {
+        "name": "poststeps completed without failed step",
+        "passed": true
+      },
+      {
+        "name": "artifacts0 and exact branch absence in preserved metadata",
+        "passed": true
+      },
+      {
+        "name": "cleanup operates on expected branch",
+        "passed": true
+      },
+      {
+        "name": "source and tree identity current across terminal and closure",
+        "passed": true
+      },
+      {
+        "name": "snapshot and tree identity current across terminal and closure",
+        "passed": true
+      },
+      {
+        "name": "30 expected structured wrapper records parsed",
+        "passed": true
+      },
+      {
+        "name": "16 expected wrapper command records",
+        "passed": true
+      },
+      {
+        "name": "all16 argv cwd equal bound driver",
+        "passed": true
+      },
+      {
+        "name": "all16 commands exit0",
+        "passed": true
+      },
+      {
+        "name": "all32 stream truncation flags false",
+        "passed": true
+      },
+      {
+        "name": "all16 command source tree snapshot run identities match",
+        "passed": true
+      },
+      {
+        "name": "all observed command durations below unchanged individual caps",
+        "passed": true
+      },
+      {
+        "name": "10 hosted identities equal current tuple",
+        "passed": true
+      },
+      {
+        "name": "26 working blob pins equal reviewed list in order",
+        "passed": true
+      },
+      {
+        "name": "metadata reflects2test changes0product and R7 base",
+        "passed": true
+      },
+      {
+        "name": "metadata selection10groups16commands6processes22decl11reports",
+        "passed": true
+      },
+      {
+        "name": "six complete functional footers",
+        "passed": true
+      },
+      {
+        "name": "functional totals22pass0fail2694assertions from current footers",
+        "passed": true
+      },
+      {
+        "name": "outer footer10pass0fail51assertions260.08s correctly identified",
+        "passed": true
+      },
+      {
+        "name": "later native footer5pass0fail287 not mistaken for outer",
+        "passed": true
+      },
+      {
+        "name": "pass title populations10outer22functional",
+        "passed": true
+      },
+      {
+        "name": "all five current native test titles passed",
+        "passed": true
+      },
+      {
+        "name": "both real typecheck commands succeeded",
+        "passed": true
+      },
+      {
+        "name": "guard actual ancestry current dev and merge base",
+        "passed": true
+      },
+      {
+        "name": "guard78rules860files40warnings0errors0approvals",
+        "passed": true
+      },
+      {
+        "name": "guard warning populations38timeouts2globalthis",
+        "passed": true
+      },
+      {
+        "name": "all11 reports present in current main",
+        "passed": true
+      },
+      {
+        "name": "eight inherited payload lines literally equal preserved C21 union",
+        "passed": true
+      },
+      {
+        "name": "three C22 payloads match R7 recorded byte hashes",
+        "passed": true
+      },
+      {
+        "name": "three distinct C22 scenarios emitted once each",
+        "passed": true
+      },
+      {
+        "name": "17 C22 outcomes partition15+1+1",
+        "passed": true
+      },
+      {
+        "name": "single criterion report retains3+2 native scopes",
+        "passed": true
+      },
+      {
+        "name": "multiple criteria report retains two criteria and zero new batch observations",
+        "passed": true
+      },
+      {
+        "name": "unsupported report retains full fallback3+2 without native scope",
+        "passed": true
+      },
+      {
+        "name": "allC22 qualification flags remain false",
+        "passed": true
+      },
+      {
+        "name": "phase pairs20+8+5 complete with no aborted flag",
+        "passed": true
+      },
+      {
+        "name": "R6 progress tracing absent",
+        "passed": true
+      },
+      {
+        "name": "Omni matching nonce10decl16spawn0delegate passed",
+        "passed": true
+      },
+      {
+        "name": "Bun headers agree1.3.14 and abbreviated0d9b296a",
+        "passed": true
+      },
+      {
+        "name": "BI Analytics journey not selected by focal",
+        "passed": true
+      },
+      {
+        "name": "guard whole object differs from preserved C21/R7 reference only by Analytics616to617 and661to662",
+        "passed": true
+      }
+    ]
+  },
+  "documentRevision": {
+    "previousGitBlob": "e2cb4460674e84810a6f700ab9f0cbe9c4654fc0",
+    "scope": "Only append the independent two-line-offset guard parity precision and its check; no result or code changed."
+  }
+}

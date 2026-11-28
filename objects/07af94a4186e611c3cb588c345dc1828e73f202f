@@ -1,0 +1,241 @@
+{
+  "schema": "sf-planner-scenario-work-bounds-v1",
+  "status": "PROPOSED_STATIC_NOT_EXECUTED",
+  "base": {
+    "commit": "cc387c4b707f3b110a787634293d9ee93825fb58",
+    "tree": "570ca2fb9e2efe055016f8bd1002b63c8d81879f",
+    "description": "clean C23; no diagnostic overlay"
+  },
+  "paths": [
+    {
+      "path": "apps/cli/src/sucafina-product/planner-record-proof-scope.ts",
+      "preimage": {
+        "bytes": 8729,
+        "sha256": "7af9317e7575f02adfe811ff9fcade1472b3d7a65eda19af64451e22a74b0e33",
+        "gitBlob": "e795e2154900e1b7c006a765f76bfe568fa1da03"
+      },
+      "postimage": {
+        "bytes": 11104,
+        "sha256": "d5f22032b8730608ad55c202278f78d3c4eb6483d0de4c9778b77e08a3ea688e",
+        "gitBlob": "5d28257b3867825adee4fc09e10f996f6fcacbab"
+      }
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/finance-pair-observation.ts",
+      "preimage": {
+        "bytes": 16776,
+        "sha256": "91aafd39be34b0fa812b4696486bbd79439f6bbc151d8d3febac755f88c51679",
+        "gitBlob": "baef3e2fe2169bc556d0358eac8cc74419a4b697"
+      },
+      "postimage": {
+        "bytes": 16803,
+        "sha256": "c875555ae63aaf80d97f02a15bd15dff01b7fbcc08ebf855ec4a703f0ccc3b85",
+        "gitBlob": "ae9f30104fab5f16413c6409f4b85f5b9cb4872c"
+      }
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/business-services.ts",
+      "preimage": {
+        "bytes": 80982,
+        "sha256": "176cbd4105a73e90d22d10de3b19443a14de6206001e9a2b4a5f6dcefc3d0688",
+        "gitBlob": "3be682e658192bd3fe9c14805fb9e15591f7cc80"
+      },
+      "postimage": {
+        "bytes": 82697,
+        "sha256": "efb5ac0de8b22969895688b4434fcfc713c7a2d76a33a825114ac69f05604acf",
+        "gitBlob": "52b19af5ce623b92190df013351295e0a56305d7"
+      }
+    },
+    {
+      "path": "apps/cli/src/sucafina-product/portfolio-comparison-scope.ts",
+      "preimage": {
+        "bytes": 23985,
+        "sha256": "4239d022a499250280de7b8eed31a7155a98db3fda15ef04248c88b08de64772",
+        "gitBlob": "b29b78a9d5d4159d1eec763e773ff34464e34821"
+      },
+      "postimage": {
+        "bytes": 24763,
+        "sha256": "70cd1c63226342d5e7fa5ce7fc81e1d752d109e4987a90f00f6c74f01fdff7cb",
+        "gitBlob": "a36e7efc3709dc03ef30be2c923efeb698ecde7d"
+      }
+    },
+    {
+      "path": "apps/cli/test/fixture/sucafina-planner-scenario-work.test.ts",
+      "postimage": {
+        "bytes": 20874,
+        "sha256": "393c480fba6c8f01885bf0497eae3f25faf824e0a071732b6d00346e4614d673",
+        "gitBlob": "b1f9ffd23c41ae9857b6cd79f538bb717a3abf11"
+      }
+    },
+    {
+      "path": "apps/cli/test/sucafina-planner-scenario-work.test.ts",
+      "postimage": {
+        "bytes": 1896,
+        "sha256": "0c9bf5cee6f9aacf5c507c89b9ae4e17020d0522858396651e747a8c9fe52467",
+        "gitBlob": "0dd289777e88e2a344bff30989bbe78322db4c9e"
+      }
+    }
+  ],
+  "surface": {
+    "modifiedHostFiles": 4,
+    "newControlFiles": 2,
+    "anchors": 19,
+    "addedFiles": 2,
+    "fullDiff": {
+      "files": 6,
+      "hunks": 17,
+      "addedLines": 460,
+      "removedLines": 9,
+      "deltaBytes": 27665,
+      "deltaLF": 451
+    }
+  },
+  "admission": {
+    "logicalScope": "criteria === true, after the existing active/current/selectedCase/duplicate/ancestry guards",
+    "business": "actual services object registered only before return of createSfBusinessServices; readonly query has no registrar",
+    "reader": "the product.scenarios object captured immediately after this business factory calls createPlannerProduct; never Decisions scenarioLookup",
+    "record": "actual {observe,run} object registered privately by createSfPlannerRecordProofScope; no extra public method in its inferred return shape",
+    "nativeOwner": "existing readSfPlannerCalculationRootProof host/call capability, current readonly native owner and reader pins; no new currentSnapshots eligibility shortcut",
+    "work": "workOpen is true only across this admitted run's one original awaited work; the frame is captured once",
+    "pair": "two nonempty distinct strings, private frozen ordered copy; exactly matching caller references",
+    "lease": "captures exact Frame; every current check requires that same Frame in ALS, open work, same call/pair and existing owner/readers/witness current; failure sticky",
+    "postAwait": "same lease, existing logical current and original caller-reference digest; never reacquire or fallback after admission",
+    "scalar": "literal original method",
+    "criteriaFalse": "does not call the new query and retains the original logical route",
+    "absent": "original scenarioFences/memo/full-producer route remains literal",
+    "invalid": "denied results, no replay of the canonical producer",
+    "nativePurityLimit": "The reused bootstrap/current checks pin runtime methods relative to their bootstrap. They are not a new proof of native purity before bootstrap."
+  },
+  "preserved": {
+    "fullCanonicalBatch": "resolvePlannerScenarioBatch unchanged: full array clone, cardinality fence and per-entry clones",
+    "storedScenarioReader": "createStoredPlannerScenarioHost unchanged: initial and final result reads, initial/final complete-case observations and original Planner projections",
+    "sourceAndCoverage": "original compareScenarios/source/coverage/revalidation/replay checks unchanged; new path selects the full canonical batch instead of logical memo-fence computation only inside its exact native work",
+    "finance": "all existing preparation, before/after witness, live actor/rules/source checks, callback and fresh egress remain; the only line change forwards the already decoded pair",
+    "recordProof": "observe, authorize-on-hit, busy/pending refusal and existing owner cleanup remain; workOpen closes before egress and in finally",
+    "callbacks": "one existing awaited work in recordProof; no new await, timer, retry or fallback replay added to the four host files other than the single chosen full-reader await in the new logical branch",
+    "runCompatibility": "new last scenarioRefs argument optional; old six-argument callers and {observe,run} structural fixtures remain valid",
+    "currentC23Controls": "C23 criterion comparison test and BI06 spec are not changed",
+    "budgets": "no product timeout, root fence, retry, Analytics60/120 waiter, or final campaign gate is changed"
+  },
+  "controlledProof": {
+    "files": {
+      "fixture": {
+        "bytes": 20874,
+        "sha256": "393c480fba6c8f01885bf0497eae3f25faf824e0a071732b6d00346e4614d673",
+        "gitBlob": "b1f9ffd23c41ae9857b6cd79f538bb717a3abf11"
+      },
+      "parent": {
+        "bytes": 1896,
+        "sha256": "0c9bf5cee6f9aacf5c507c89b9ae4e17020d0522858396651e747a8c9fe52467",
+        "gitBlob": "0dd289777e88e2a344bff30989bbe78322db4c9e"
+      }
+    },
+    "childIsolation": "one AppProcess child; dynamic mock.module calls and domain imports occur only in the child body",
+    "prePinDelegates": "product factory returns the original product. Original resolve/resolveMany bodies are delegated with their original receiver. These stable methods are installed before business pins them; no post-pin method replacement proves positive admission.",
+    "recordFactory": "only observes construction, returns the original scope and leaves its methods untouched",
+    "positive": "same real business/portfolio, UI admit+validate, withCase then withComparisonObservation, real createSfPortfolioComparisonObservation.scenarios; actual native readonly generic/Planner owner and private lease asserted",
+    "positiveCounts": "two scoped sibling reads, exactly one full canonical resolveMany body each; zero measured scalar reads. This is a proposed oracle, not an observed result.",
+    "values": "both results must be ok, ordered real source refs and known subtotals 120/100, pending coverage; returned objects distinct. Only comparison of projection context timestamps uses existing projectionDigest in the assertion; actual returned bytes are not edited.",
+    "fallback": "before Finance admission, two reads in one logical invocation must preserve the old cold/warm count 1/0 and exact values",
+    "registrationNegatives": "spread services and spread scope absent; foreign host/reader/call refused; reversed pair absent; valid original lease remains live",
+    "exactFrame": "under one real native physical root, the original factory scope opens L1 then L2. The full reader under L1 has completed but its returned Promise remains held; L1 closes, L2 is live with the same call/owner/pair; L1 result must be denied without replay and old lease must remain false",
+    "generationBoundaryLimit": "The L1/L2 and poison/mutation controls call the actual private factory scope through a captured construction seam with a genuine native root proof. Their supplied unchanged callback is controlled; they do not independently certify a full Finance witness. The separate positive above does.",
+    "poison": "reentrant scope.run poisons the admitted parent; the nested work count remains zero and the already-read batch is denied with one original producer call",
+    "latePair": "reverse only the caller's refs after the full original body; captured pair remains private but result must be denied by the original input-current guard",
+    "negativeOraclePlacement": "negative result/count assertions occur after the absorbing record/root callbacks; success assertions inside callbacks are followed by outer ok checks",
+    "cleanup": "deadline owns both admitted UI contexts and native resources; gates are released in finally, child receipt after awaited deadline.close",
+    "counts": {
+      "parentDeclarations": 1,
+      "childDeclarations": 1,
+      "parentExpectSites": 7,
+      "childExpectSites": 62,
+      "outcomeLabels": 13,
+      "expectedChildReports": 1,
+      "expectedParentReports": 1,
+      "runtimeAssertions": null
+    },
+    "outcomeLabels": [
+      "absent-keeps-original-logical-route",
+      "real-finance-owner",
+      "original-factory-reader",
+      "full-reader-once-per-call",
+      "unregistered-scope-absent",
+      "foreign-host-reader-call-refused",
+      "ordered-pair-only",
+      "work-lease-closes",
+      "exact-frame-not-compatible-replacement",
+      "late-read-denied-without-replay",
+      "reentrant-frame-denied-without-work-or-replay",
+      "caller-pair-change-denied-after-await",
+      "native-resources-closed"
+    ]
+  },
+  "process": {
+    "cooperativeChildMs": 105000,
+    "childBunMs": 120000,
+    "childCommand": {
+      "executable": "process.execPath",
+      "argv": [
+        "test",
+        "import.meta.path",
+        "--timeout",
+        "120000"
+      ],
+      "cwd": "import.meta.dir",
+      "environment": {
+        "SF_PLANNER_SCENARIO_WORK_CHILD": "1"
+      }
+    },
+    "childAppProcessMs": 135000,
+    "childStdoutCapBytes": 1048576,
+    "childStderrCapBytes": 1048576,
+    "killSignal": "SIGTERM",
+    "forceKillAfterMs": 1000,
+    "parentBunMs": 150000,
+    "proposedCarrierProcessMs": 180000,
+    "proposedCarrierParentMs": 240000,
+    "relationship": "nested timers/caps, not additive execution populations; configured upper limits do not guarantee completion or fit in a global CI budget",
+    "productFence": "The existing verification-fence lifetime is unchanged; the proposal does not extend the 30-second fence or assign that duration as a new private-work deadline."
+  },
+  "transport": {
+    "receiptPrefix": "SF_PLANNER_SCENARIO_WORK_LEASE ",
+    "receiptByteCapEachIncludingLF": 8192,
+    "runtimePid": true,
+    "proposedCompletedChildModel": {
+      "bytes": 704,
+      "sha256": "19e50619b00504ebabeb38e54fd7882dae221c810ff76bd93e4fb81219cb1e61",
+      "wire": "SF_PLANNER_SCENARIO_WORK_LEASE {\"schema\":\"sf-planner-scenario-work-v1\",\"qualification\":false,\"pid\":4294967295,\"nativeFinanceWorks\":1,\"positiveCanonicalBatches\":2,\"absentCanonicalBatches\":1,\"replacedFrameBatches\":1,\"poisonedFrameBatches\":1,\"mutatedPairBatches\":1,\"refusedNestedWorks\":0,\"outcomes\":[\"absent-keeps-original-logical-route\",\"real-finance-owner\",\"original-factory-reader\",\"full-reader-once-per-call\",\"unregistered-scope-absent\",\"foreign-host-reader-call-refused\",\"ordered-pair-only\",\"work-lease-closes\",\"exact-frame-not-compatible-replacement\",\"late-read-denied-without-replay\",\"reentrant-frame-denied-without-work-or-replay\",\"caller-pair-change-denied-after-await\",\"native-resources-closed\"]}\n"
+    },
+    "proposedCompletedParentModel": {
+      "bytes": 739,
+      "sha256": "e08ddf95e0a8012c9b847785ee73586cf0c2046aa1f8f185262722fb47017b46",
+      "wire": "SF_PLANNER_SCENARIO_WORK_LEASE {\"schema\":\"sf-planner-scenario-work-v1\",\"qualification\":false,\"pid\":4294967295,\"nativeFinanceWorks\":1,\"positiveCanonicalBatches\":2,\"absentCanonicalBatches\":1,\"replacedFrameBatches\":1,\"poisonedFrameBatches\":1,\"mutatedPairBatches\":1,\"refusedNestedWorks\":0,\"outcomes\":[\"absent-keeps-original-logical-route\",\"real-finance-owner\",\"original-factory-reader\",\"full-reader-once-per-call\",\"unregistered-scope-absent\",\"foreign-host-reader-call-refused\",\"ordered-pair-only\",\"work-lease-closes\",\"exact-frame-not-compatible-replacement\",\"late-read-denied-without-replay\",\"reentrant-frame-denied-without-work-or-replay\",\"caller-pair-change-denied-after-await\",\"native-resources-closed\"],\"omniSpawns\":1,\"omniDelegations\":0}\n"
+    },
+    "modelsOnly": "computed data; not Git blobs of results and not runtime evidence",
+    "childOutputBeforeParse": {
+      "prefix": "SF_PLANNER_SCENARIO_WORK_OUTPUT ",
+      "stdoutAndStderr": "base64; raw Bun/Omni footers remain encoded data",
+      "maxEach": 1048576,
+      "b64Each": 1398104,
+      "overhead": 215,
+      "maxLineBytes": 2796423
+    },
+    "outputLimits": "separate from main/carrier truncation. Exit nonzero, truncation or missing/extra receipt fails before parent acceptance."
+  },
+  "evidenceLimits": [
+    "No repository module was executed, compiled, typechecked or tested by this proposal.",
+    "No performance improvement, exclusive CPU cost, cache hit, installed preview success or UI qualification is inferred.",
+    "criteria=true alone cannot issue the lease. The static UI44 sensitivity route has not demonstrated this Finance work, and scalar reads are unchanged.",
+    "No common cause is inferred between preview timeout and BI06 aborted acquisition.",
+    "The test-controlled module factory delegates are not a new source authenticity theorem for arbitrary pre-bootstrap module replacement.",
+    "Existing logical source/coverage/authority/sibling and record-proof owner controls remain separate selected cases; their future execution is root-owned.",
+    "No new source tree, commit, ref, CI run, original log acquisition or ZIP acquisition is included."
+  ],
+  "finalBindings": {
+    "source": null,
+    "sourceTree": null,
+    "focal": null,
+    "focalTree": null,
+    "run": null
+  }
+}

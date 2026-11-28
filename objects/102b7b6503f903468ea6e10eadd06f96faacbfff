@@ -1,0 +1,727 @@
+{
+  "schema": "sf613-c24-root-focal-reception-v1",
+  "status": "ROOT_ACCEPTED_PENDING_INDEPENDENT_RECEIPT",
+  "source": {
+    "sha": "ff1dc37ddd004ee35b53170c41c4d1fdc56866d3",
+    "tree": "05155baf56c3e9a6e52c88d9387855f72815cf14"
+  },
+  "snapshot": {
+    "sha": "d31ede7e5f5be540f1d59342462f0abec1a76c15",
+    "tree": "e76f9307e46dd033efb0b5c26c025113fffa724e"
+  },
+  "run": {
+    "id": 46175895509,
+    "attempt": 1,
+    "main": 141074340827,
+    "cleanup": 141077667945,
+    "conclusion": "success"
+  },
+  "terminal": {
+    "gitBlob": "31328655ddf58b97bce756b602373ba8aa37dc5f",
+    "bytes": 26211,
+    "sha256": "64d291d64361df5317e0660b2433be0fc3d0ee5f3338dc597e55b8b5f9995ece",
+    "lf": 567,
+    "endsWithLF": true
+  },
+  "closure": {
+    "gitBlob": "0c7a28195d448d927c44db1716633442c19d0437",
+    "bytes": 2149,
+    "sha256": "86b953ebd0d0a05e3f85f931c41adf36abc5db3f603e53595828a86f25029566",
+    "lf": 69,
+    "endsWithLF": true
+  },
+  "originalLogs": {
+    "main": {
+      "gitBlob": "378d3f65224391805cc66341993ac103d89e4c18",
+      "bytes": 184046,
+      "sha256": "608aa9885fe9f5a2258eede5267961f457923618d696ffadbc7531851f569808",
+      "lf": 1154,
+      "endsWithLF": true
+    },
+    "cleanup": {
+      "gitBlob": "f91d0fdbfbb8630ff1066f4a0d91a0420dce2f3e",
+      "bytes": 2280,
+      "sha256": "6b5ee3b30ad262361c58f4ea6ce1dbb9cd29a558ba13fa65da87ff9ba45ab9fb",
+      "lf": 39,
+      "endsWithLF": true
+    }
+  },
+  "priorC23Receipt": {
+    "gitBlob": "50a156d23073d5a8a964f534bad0c5b90cced733",
+    "bytes": 6192,
+    "sha256": "3cdd0082994b6400a2ed7b571fc319051baa0108bc59dfa03e31587ffa25206b",
+    "lf": 210,
+    "endsWithLF": true
+  },
+  "staticReview": {
+    "gitBlob": "2fded1e00b34c475180b579bce9b1b07db1ced14",
+    "bytes": 11409,
+    "sha256": "327f6ab55d87f89a13fa4903eb74bcfcc9c7a5bc931f5a172939a561cec8b91f",
+    "lf": 322,
+    "endsWithLF": true
+  },
+  "actualReview": {
+    "gitBlob": "554cea24cb5f96b1b2bd9c28f3def3ca2f294a46",
+    "bytes": 19130,
+    "sha256": "6f7e709d0724579d611c4d88c3dc15ebdc1abe5518bdfec369c63a30f9d242ed",
+    "lf": 539,
+    "endsWithLF": true
+  },
+  "populations": {
+    "commands": 19,
+    "truncationFields": 38,
+    "sourcePins": 38,
+    "groups": 13,
+    "controlReports": 18,
+    "functional": {
+      "processes": 9,
+      "pass": 37,
+      "fail": 0,
+      "assertions": 3347
+    },
+    "outer": {
+      "line": 1124,
+      "complete": true,
+      "pass": 13,
+      "fail": 0,
+      "assertions": 67,
+      "tests": 13,
+      "files": 1,
+      "text": "Ran 13 tests across 1 file. [636.59s]"
+    },
+    "children": {
+      "processes": 7,
+      "pass": 7,
+      "fail": 0,
+      "assertions": 1338,
+      "assertionsByChild": [
+        929,
+        176,
+        36,
+        37,
+        35,
+        38,
+        87
+      ],
+      "standaloneOmniLines": 0,
+      "parentReceiptsEachSpawn": 1,
+      "parentReceiptsEachDelegation": 0
+    },
+    "outerOmni": {
+      "declared": 13,
+      "spawns": 19,
+      "delegated": 0
+    }
+  },
+  "guards": {
+    "rules": 78,
+    "files": 862,
+    "errors": 0,
+    "approved": 0,
+    "warnings": 40,
+    "literalToC23": true,
+    "fileDelta": 2
+  },
+  "leaseReport": {
+    "schema": "sf-planner-scenario-work-v1",
+    "qualification": false,
+    "pid": 4377,
+    "nativeFinanceWorks": 1,
+    "positiveCanonicalBatches": 2,
+    "absentCanonicalBatches": 1,
+    "replacedFrameBatches": 1,
+    "poisonedFrameBatches": 1,
+    "mutatedPairBatches": 1,
+    "refusedNestedWorks": 0,
+    "outcomes": [
+      "absent-keeps-original-logical-route",
+      "real-finance-owner",
+      "original-factory-reader",
+      "full-reader-once-per-call",
+      "unregistered-scope-absent",
+      "foreign-host-reader-call-refused",
+      "ordered-pair-only",
+      "work-lease-closes",
+      "exact-frame-not-compatible-replacement",
+      "late-read-denied-without-replay",
+      "reentrant-frame-denied-without-work-or-replay",
+      "caller-pair-change-denied-after-await",
+      "native-resources-closed"
+    ],
+    "omniSpawns": 1,
+    "omniDelegations": 0
+  },
+  "checks": [
+    {
+      "id": "original-intake-closed-before-interpretation",
+      "pass": true
+    },
+    {
+      "id": "one-original-get-per-job",
+      "pass": true
+    },
+    {
+      "id": "main-literal-whole-preserved",
+      "pass": true
+    },
+    {
+      "id": "main-bom-preserved-at-zero",
+      "pass": true
+    },
+    {
+      "id": "cleanup-literal-whole-preserved",
+      "pass": true
+    },
+    {
+      "id": "cleanup-bom-preserved-at-zero",
+      "pass": true
+    },
+    {
+      "id": "run-identity",
+      "pass": true
+    },
+    {
+      "id": "exact-terminal-jobs",
+      "pass": true
+    },
+    {
+      "id": "terminal-artifacts-zero",
+      "pass": true
+    },
+    {
+      "id": "exact-ref-absent",
+      "pass": true
+    },
+    {
+      "id": "source-and-snapshot-bindings",
+      "pass": true
+    },
+    {
+      "id": "all-command-and-host-identities",
+      "pass": true
+    },
+    {
+      "id": "commands-19",
+      "pass": true
+    },
+    {
+      "id": "exit-codes-all-zero",
+      "pass": true
+    },
+    {
+      "id": "38-complete-stream-flags",
+      "pass": true
+    },
+    {
+      "id": "13-hosted-groups",
+      "pass": true
+    },
+    {
+      "id": "38-reviewed-pins-literal",
+      "pass": true
+    },
+    {
+      "id": "runtime-populations-match-carrier",
+      "pass": true
+    },
+    {
+      "id": "no-name-filter",
+      "pass": true
+    },
+    {
+      "id": "ten-complete-external-footers",
+      "pass": true
+    },
+    {
+      "id": "functional-footer-1",
+      "pass": true,
+      "actual": {
+        "line": 800,
+        "complete": true,
+        "pass": 7,
+        "fail": 0,
+        "assertions": 843,
+        "tests": 7,
+        "files": 1,
+        "text": "Ran 7 tests across 1 file. [519.00ms]"
+      }
+    },
+    {
+      "id": "functional-footer-2",
+      "pass": true,
+      "actual": {
+        "line": 821,
+        "complete": true,
+        "pass": 5,
+        "fail": 0,
+        "assertions": 757,
+        "tests": 5,
+        "files": 1,
+        "text": "Ran 5 tests across 1 file. [1.93s]"
+      }
+    },
+    {
+      "id": "functional-footer-3",
+      "pass": true,
+      "actual": {
+        "line": 869,
+        "complete": true,
+        "pass": 3,
+        "fail": 0,
+        "assertions": 503,
+        "tests": 3,
+        "files": 1,
+        "text": "Ran 3 tests across 1 file. [329.00ms]"
+      }
+    },
+    {
+      "id": "functional-footer-4",
+      "pass": true,
+      "actual": {
+        "line": 883,
+        "complete": true,
+        "pass": 1,
+        "fail": 0,
+        "assertions": 147,
+        "tests": 1,
+        "files": 1,
+        "text": "Ran 1 test across 1 file. [222.00ms]"
+      }
+    },
+    {
+      "id": "functional-footer-5",
+      "pass": true,
+      "actual": {
+        "line": 897,
+        "complete": true,
+        "pass": 1,
+        "fail": 0,
+        "assertions": 157,
+        "tests": 1,
+        "files": 1,
+        "text": "Ran 1 test across 1 file. [600.00ms]"
+      }
+    },
+    {
+      "id": "functional-footer-6",
+      "pass": true,
+      "actual": {
+        "line": 983,
+        "complete": true,
+        "pass": 5,
+        "fail": 0,
+        "assertions": 287,
+        "tests": 5,
+        "files": 1,
+        "text": "Ran 5 tests across 1 file. [306.48s]"
+      }
+    },
+    {
+      "id": "functional-footer-7",
+      "pass": true,
+      "actual": {
+        "line": 1010,
+        "complete": true,
+        "pass": 4,
+        "fail": 0,
+        "assertions": 75,
+        "tests": 4,
+        "files": 1,
+        "text": "Ran 4 tests across 1 file. [103.67s]"
+      }
+    },
+    {
+      "id": "functional-footer-8",
+      "pass": true,
+      "actual": {
+        "line": 1103,
+        "complete": true,
+        "pass": 10,
+        "fail": 0,
+        "assertions": 571,
+        "tests": 10,
+        "files": 3,
+        "text": "Ran 10 tests across 3 files. [84.72s]"
+      }
+    },
+    {
+      "id": "functional-footer-9",
+      "pass": true,
+      "actual": {
+        "line": 1117,
+        "complete": true,
+        "pass": 1,
+        "fail": 0,
+        "assertions": 7,
+        "tests": 1,
+        "files": 1,
+        "text": "Ran 1 test across 1 file. [13.40s]"
+      }
+    },
+    {
+      "id": "functional-total-37-0-3347",
+      "pass": true
+    },
+    {
+      "id": "outer-footer-distinct-13-0-67",
+      "pass": true,
+      "actual": {
+        "line": 1124,
+        "complete": true,
+        "pass": 13,
+        "fail": 0,
+        "assertions": 67,
+        "tests": 13,
+        "files": 1,
+        "text": "Ran 13 tests across 1 file. [636.59s]"
+      }
+    },
+    {
+      "id": "outer-omni-13-19-0",
+      "pass": true
+    },
+    {
+      "id": "18-control-reports",
+      "pass": true
+    },
+    {
+      "id": "prior-report-1-literal-to-c23",
+      "pass": true
+    },
+    {
+      "id": "prior-report-2-literal-to-c23",
+      "pass": true
+    },
+    {
+      "id": "prior-report-3-literal-to-c23",
+      "pass": true
+    },
+    {
+      "id": "prior-report-4-literal-to-c23",
+      "pass": true
+    },
+    {
+      "id": "prior-report-5-literal-to-c23",
+      "pass": true
+    },
+    {
+      "id": "prior-report-6-literal-to-c23",
+      "pass": true
+    },
+    {
+      "id": "prior-report-7-literal-to-c23",
+      "pass": true
+    },
+    {
+      "id": "prior-report-8-literal-to-c23",
+      "pass": true
+    },
+    {
+      "id": "prior-report-9-literal-to-c23",
+      "pass": true
+    },
+    {
+      "id": "prior-report-10-literal-to-c23",
+      "pass": true
+    },
+    {
+      "id": "prior-report-11-literal-to-c23",
+      "pass": true
+    },
+    {
+      "id": "seven-complete-child-envelopes",
+      "pass": true
+    },
+    {
+      "id": "child-1-bytes-utf8-base64",
+      "pass": true
+    },
+    {
+      "id": "child-1-finite-footer",
+      "pass": true
+    },
+    {
+      "id": "child-1-mode-report",
+      "pass": true
+    },
+    {
+      "id": "child-1-parent-literal",
+      "pass": true
+    },
+    {
+      "id": "child-1-native-cleanup",
+      "pass": true
+    },
+    {
+      "id": "child-2-bytes-utf8-base64",
+      "pass": true
+    },
+    {
+      "id": "child-2-finite-footer",
+      "pass": true
+    },
+    {
+      "id": "child-2-mode-report",
+      "pass": true
+    },
+    {
+      "id": "child-2-parent-literal",
+      "pass": true
+    },
+    {
+      "id": "child-2-native-cleanup",
+      "pass": true
+    },
+    {
+      "id": "child-3-bytes-utf8-base64",
+      "pass": true
+    },
+    {
+      "id": "child-3-finite-footer",
+      "pass": true
+    },
+    {
+      "id": "child-3-mode-report",
+      "pass": true
+    },
+    {
+      "id": "child-3-parent-literal",
+      "pass": true
+    },
+    {
+      "id": "child-3-native-cleanup",
+      "pass": true
+    },
+    {
+      "id": "child-4-bytes-utf8-base64",
+      "pass": true
+    },
+    {
+      "id": "child-4-finite-footer",
+      "pass": true
+    },
+    {
+      "id": "child-4-mode-report",
+      "pass": true
+    },
+    {
+      "id": "child-4-parent-literal",
+      "pass": true
+    },
+    {
+      "id": "child-4-native-cleanup",
+      "pass": true
+    },
+    {
+      "id": "child-5-bytes-utf8-base64",
+      "pass": true
+    },
+    {
+      "id": "child-5-finite-footer",
+      "pass": true
+    },
+    {
+      "id": "child-5-mode-report",
+      "pass": true
+    },
+    {
+      "id": "child-5-parent-literal",
+      "pass": true
+    },
+    {
+      "id": "child-5-native-cleanup",
+      "pass": true
+    },
+    {
+      "id": "child-6-bytes-utf8-base64",
+      "pass": true
+    },
+    {
+      "id": "child-6-finite-footer",
+      "pass": true
+    },
+    {
+      "id": "child-6-mode-report",
+      "pass": true
+    },
+    {
+      "id": "child-6-parent-literal",
+      "pass": true
+    },
+    {
+      "id": "child-6-native-cleanup",
+      "pass": true
+    },
+    {
+      "id": "child-7-bytes-utf8-base64",
+      "pass": true
+    },
+    {
+      "id": "child-7-finite-footer",
+      "pass": true
+    },
+    {
+      "id": "child-7-mode-report",
+      "pass": true
+    },
+    {
+      "id": "child-7-parent-literal",
+      "pass": true
+    },
+    {
+      "id": "child-7-native-cleanup",
+      "pass": true
+    },
+    {
+      "id": "children-total-separate-7-0-1338",
+      "pass": true
+    },
+    {
+      "id": "seven-distinct-child-pids",
+      "pass": true
+    },
+    {
+      "id": "lease-positive-negative-counts",
+      "pass": true
+    },
+    {
+      "id": "13-lease-outcomes-exact",
+      "pass": true
+    },
+    {
+      "id": "typechecks-both-success",
+      "pass": true
+    },
+    {
+      "id": "canonical-guards-current-dev",
+      "pass": true
+    },
+    {
+      "id": "guards-78-rules-862-files-zero-errors-approvals",
+      "pass": true
+    },
+    {
+      "id": "all-40-warning-objects-literal-to-c23",
+      "pass": true
+    },
+    {
+      "id": "no-parsed-test-ts-or-execution-errors",
+      "pass": true
+    },
+    {
+      "id": "all-composition-phases-returned-without-abort",
+      "pass": true
+    },
+    {
+      "id": "nine-functional-processes",
+      "pass": true
+    },
+    {
+      "id": "functional-command-1-within-existing-process-cap",
+      "pass": true,
+      "actual": {
+        "gate": "complete cases read-set contract whole-file",
+        "durationMs": 531,
+        "existingCapMs": 120000
+      }
+    },
+    {
+      "id": "functional-command-2-within-existing-process-cap",
+      "pass": true,
+      "actual": {
+        "gate": "C14/C15/C16/C17 snapshot projection and closed case selection",
+        "durationMs": 1950,
+        "existingCapMs": 300000
+      }
+    },
+    {
+      "id": "functional-command-3-within-existing-process-cap",
+      "pass": true,
+      "actual": {
+        "gate": "Portfolio selection cases and preferences whole-file",
+        "durationMs": 343,
+        "existingCapMs": 120000
+      }
+    },
+    {
+      "id": "functional-command-4-within-existing-process-cap",
+      "pass": true,
+      "actual": {
+        "gate": "Scenario lookup complete candidates whole-file",
+        "durationMs": 233,
+        "existingCapMs": 45000
+      }
+    },
+    {
+      "id": "functional-command-5-within-existing-process-cap",
+      "pass": true,
+      "actual": {
+        "gate": "Native scenario candidates selection whole-file",
+        "durationMs": 621,
+        "existingCapMs": 45000
+      }
+    },
+    {
+      "id": "functional-command-6-within-existing-process-cap",
+      "pass": true,
+      "actual": {
+        "gate": "Comparison criterion observation whole-file",
+        "durationMs": 306523,
+        "existingCapMs": 450000
+      }
+    },
+    {
+      "id": "functional-command-7-within-existing-process-cap",
+      "pass": true,
+      "actual": {
+        "gate": "4 original Portfolio criteria and sibling controls",
+        "durationMs": 103709,
+        "existingCapMs": 600000
+      }
+    },
+    {
+      "id": "functional-command-8-within-existing-process-cap",
+      "pass": true,
+      "actual": {
+        "gate": "10 Planner proof parent controls; six isolated children declared",
+        "durationMs": 84744,
+        "existingCapMs": 600000
+      }
+    },
+    {
+      "id": "functional-command-9-within-existing-process-cap",
+      "pass": true,
+      "actual": {
+        "gate": "Planner scenario work lease whole-file with one isolated child",
+        "durationMs": 13417,
+        "existingCapMs": 180000
+      }
+    },
+    {
+      "id": "stdout-snapshot-and-source-identities",
+      "pass": true
+    }
+  ],
+  "findings": [],
+  "limits": [
+    "These are focal source controls, not installed Analytics or UI qualification.",
+    "Seven isolated child tests and the outer carrier footer are distinct from the 37 functional parent cases; populations are not double-counted.",
+    "Decoded child-stream Git hashes are calculated only; their original bytes are retained in complete base64 envelopes within the actual main log blob.",
+    "Positive lease evidence uses original native Finance; replacement, reentrance and caller-pair negatives use the reviewed controlled frame path and do not independently prove all Finance witnesses.",
+    "No claim of latency improvement or causation from cross-run timings.",
+    "C24 lexical reach does not establish a Finance lease in UI44 sensitivity; original installed journeys remain unexecuted on this source.",
+    "Historical 12/15 areas unchanged; no final C613/Cgo/Tgo, no gate acceptance, no production cutover."
+  ],
+  "qualification": {
+    "historicalAreas": 12,
+    "totalAreas": 15,
+    "newInstalledAreas": 0,
+    "ui42": false,
+    "ui43": false,
+    "ui44": false
+  },
+  "production": false,
+  "at": {
+    "current_time": "2026-11-28 18:48:00 UTC"
+  }
+}

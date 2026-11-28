@@ -1,0 +1,222 @@
+diff --git a/apps/cli/src/sucafina-product/planner-record-proof-scope.ts b/apps/cli/src/sucafina-product/planner-record-proof-scope.ts
+index e795e2154900e1b7c006a765f76bfe568fa1da03..5d28257b3867825adee4fc09e10f996f6fcacbab 100644
+--- a/apps/cli/src/sucafina-product/planner-record-proof-scope.ts
++++ b/apps/cli/src/sucafina-product/planner-record-proof-scope.ts
+@@ -7,10 +7,15 @@
+ import { readSfPlannerCalculationRootProof, type SfPlannerCalculationRootProof } from "./planner-calculation-root.ts"
+ import { sfCanonicalPlannerSourceRuntimeCurrent } from "../../../../modules/sucafina/Sucafinav1/product/integration/source-projections.ts"
+ 
++type ScenarioWork = Readonly<{ current: () => boolean }> | false | undefined
++type ScenarioWorkQuery = (references: readonly string[], call: TrustedDomainContext) => ScenarioWork
++
+ type Frame = {
+   open: boolean
+   invalid: boolean
+   call: TrustedDomainContext
++  workOpen: boolean
++  scenarioRefs?: readonly string[]
+   refs: ReadonlySet<string>
+   busy: Set<string>
+   pending: number
+@@ -23,7 +28,11 @@
+   if (!sfCanonicalPlannerSourceRuntimeCurrent()) return undefined
+   const apply = Reflect.apply, mapClear = Map.prototype.clear
+   const setClear = Set.prototype.clear, setDelete = Set.prototype.delete
++  const getWork = WeakMap.prototype.get, setWork = WeakMap.prototype.set
++  const workQueries = new WeakMap<object, ScenarioWorkQuery>()
+   return {
++    readWork: (scope: object): ScenarioWorkQuery | undefined => apply(getWork, workQueries, [scope]),
++    registerWork: (scope: object, query: ScenarioWorkQuery) => { apply(setWork, workQueries, [scope, query]) },
+     asyncFunctionPrototype: Object.getPrototypeOf(async () => undefined),
+     removeBusy: (value: Set<string>, key: string) => { apply(setDelete, value, [key]) },
+     clearBusy: (value: Set<string>) => { apply(setClear, value, []) },
+@@ -31,6 +40,11 @@
+   }
+ })()
+ 
++/** Read only factory-born work; no caller can register a substitute scope. */
++export function readSfPlannerRecordScenarioWork(scope: object, references: readonly string[], call: TrustedDomainContext): ScenarioWork {
++  try { return recordBootstrap?.readWork(scope)?.(references, call) } catch { return false }
++}
++
+ /** Pin factory-born readers before their objects are exposed to callers. */
+ export function pinSfPlannerRecordReaders(readers: readonly unknown[]) {
+   if (!recordBootstrap || !sfCanonicalPlannerSourceRuntimeCurrent()) return () => false
+@@ -118,9 +132,28 @@
+     } catch { return refused() }
+     finally { if (entered && recordBootstrap) recordBootstrap.removeBusy(frame.busy, key) }
+   }
++  // A lease belongs to this exact admitted work, never just compatible owner fields.
++  // An absent lease preserves the caller's original route; a lost lease cannot do so.
++  const readScenarioWork: ScenarioWorkQuery = (references, call) => {
++    const frame = frames.getStore()
++    if (!frame) return undefined
++    if (!frame.workOpen || frame.call !== call || !frame.current()) return false
++    const pair = frame.scenarioRefs
++    if (!pair || references.length !== 2 || references[0] !== pair[0] || references[1] !== pair[1]) return undefined
++    const integrity = { failed: false }
++    return Object.freeze({ current: () => {
++      if (integrity.failed) return false
++      try {
++        const valid = frame.workOpen && frames.getStore() === frame && frame.call === call &&
++          references.length === 2 && references[0] === pair[0] && references[1] === pair[1] && frame.current()
++        if (!valid) integrity.failed = true
++        return valid
++      } catch { integrity.failed = true; return false }
++    } })
++  }
+   const run = async <Value>(refs: readonly BusinessEvidenceRef[], call: TrustedDomainContext,
+     proof: SfPlannerCalculationRootProof | undefined, authorize: () => Promise<boolean>, unchanged: () => boolean,
+-    work: () => Promise<PortResult<Value>>): Promise<PortResult<Value>> => {
++    work: () => Promise<PortResult<Value>>, scenarioRefs?: readonly string[]): Promise<PortResult<Value>> => {
+     const parent = frames.getStore()
+     if (parent) { parent.invalid = true; return unavailable() }
+     try {
+@@ -133,7 +166,10 @@
+       if (!readersCurrent() || !cleanup) return await work()
+       if (!refs.length || !refs.every(terminal)) return unavailable()
+       const refsDigest = digestSfValue(refs), admitted = new Set(refs.map((ref) => digestSfValue(ref)))
+-      const frame: Frame = { open: true, invalid: false, call, refs: admitted, busy: new Set(), pending: 0, values: new Map(), authorize,
++      const frame: Frame = { open: true, invalid: false, call, workOpen: false,
++        scenarioRefs: scenarioRefs?.length === 2 && scenarioRefs.every((reference) => typeof reference === "string" && !!reference) && scenarioRefs[0] !== scenarioRefs[1]
++          ? Object.freeze([...scenarioRefs]) : undefined,
++        refs: admitted, busy: new Set(), pending: 0, values: new Map(), authorize,
+         current: () => {
+           if (frame.invalid) return false
+           try {
+@@ -146,11 +182,15 @@
+       try {
+         return await frames.run(frame, async () => {
+           if (!frame.current()) return unavailable()
++          frame.workOpen = true
+           const result = await work()
++          frame.workOpen = false
+           return frame.current() && frame.busy.size === 0 && frame.pending === 0 ? result : unavailable()
+         })
+-      } finally { frame.open = false; cleanup.clearValues(frame.values); cleanup.clearBusy(frame.busy) }
++      } finally { frame.workOpen = false; frame.open = false; cleanup.clearValues(frame.values); cleanup.clearBusy(frame.busy) }
+     } catch { return unavailable() }
+   }
+-  return { observe, run }
++  const scope = { observe, run }
++  recordBootstrap?.registerWork(scope, readScenarioWork)
++  return scope
+ }
+diff --git a/apps/cli/src/sucafina-product/finance-pair-observation.ts b/apps/cli/src/sucafina-product/finance-pair-observation.ts
+index baef3e2fe2169bc556d0358eac8cc74419a4b697..ae9f30104fab5f16413c6409f4b85f5b9cb4872c 100644
+--- a/apps/cli/src/sucafina-product/finance-pair-observation.ts
++++ b/apps/cli/src/sucafina-product/finance-pair-observation.ts
+@@ -151,7 +151,7 @@
+             await host.revalidate(call) && current()
+         }
+         const result = observeRecords && before.records
+-          ? await observeRecords(before.records.refs, call, root.proof(call), authorizeRecords, current, work)
++          ? await observeRecords(before.records.refs, call, root.proof(call), authorizeRecords, current, work, parsed.value.scenarioRefs)
+           : await work()
+         const after = await witness()
+         return after?.kind === "current" && after.digest === before.digest
+diff --git a/apps/cli/src/sucafina-product/business-services.ts b/apps/cli/src/sucafina-product/business-services.ts
+index 3be682e658192bd3fe9c14805fb9e15591f7cc80..52b19af5ce623b92190df013351295e0a56305d7 100644
+--- a/apps/cli/src/sucafina-product/business-services.ts
++++ b/apps/cli/src/sucafina-product/business-services.ts
+@@ -12,7 +12,7 @@
+ import type { ConfirmationScope, Period } from "../../../../modules/sucafina/Sucafinav1/product/contracts/context.ts"
+ import type { ForecastCompareRequest, WorkListRequest } from "../../../../modules/sucafina/Sucafinav1/product/contracts/operations.ts"
+ import type { CapabilityDescriptor } from "../../../../modules/sucafina/Sucafinav1/product/contracts/sf-execution.ts"
+-import type { PlannerSourceHost, PortResult } from "../../../../modules/sucafina/Sucafinav1/product/contracts/ports.ts"
++import type { DomainPortHost, PlannerSourceHost, PortResult } from "../../../../modules/sucafina/Sucafinav1/product/contracts/ports.ts"
+ import type { TrustedDomainContext } from "../../../../modules/sucafina/Sucafinav1/product/contracts/sf-execution.ts"
+ import type { AuthorizedCaseProjection, BusinessContextService, BusinessEvidenceRef, BusinessEvidenceResolution } from "../../../../modules/sucafina/Sucafinav1/product/contracts/business-context.ts"
+ import type { DecisionCase, DocumentEvidence } from "../../../../modules/sucafina/Sucafinav1/product/contracts/decisions.ts"
+@@ -52,7 +52,7 @@
+ import { createSfPlannerEvidence } from "./planner-evidence.ts"
+ import { createSfPlannerCalculationServices } from "./planner-calculation-services.ts"
+ import { createSfFinancePairObservation } from "./finance-pair-observation.ts"
+-import { createSfPlannerRecordProofScope, pinSfPlannerRecordReaders } from "./planner-record-proof-scope.ts"
++import { createSfPlannerRecordProofScope, pinSfPlannerRecordReaders, readSfPlannerRecordScenarioWork } from "./planner-record-proof-scope.ts"
+ import { observeSfUiContextIntegrity, type SfUiContextIntegrity } from "../../../../modules/sucafina/Sucafinav1/product/integration/ui-authority.ts"
+ import { createSfScenarioOperationAccess } from "./scenario-operation-access.ts"
+ import { createSfRecordedPlannerOperationAccess } from "./recorded-planner-operation-access.ts"
+@@ -82,6 +82,19 @@
+ const bindingWitnessGet = WeakMap.prototype.get
+ const bindingWitnessSet = WeakMap.prototype.set
+ 
++type PlannerScenarioWork = ReturnType<typeof readSfPlannerRecordScenarioWork>
++type PlannerScenarioWorkQuery = (host: DomainPortHost, reader: unknown, references: readonly string[], call: TrustedDomainContext) => PlannerScenarioWork
++const plannerScenarioWorkQueries = sfCanonicalCaptureRuntime() ? new BindingWitnessMap<object, PlannerScenarioWorkQuery>() : undefined
++
++/** Query only an actual business factory's private native work. No caller can register a substitute. */
++export function readSfPlannerScenarioWork(business: object, host: DomainPortHost, reader: unknown, references: readonly string[], call: TrustedDomainContext): PlannerScenarioWork {
++  if (!plannerScenarioWorkQueries) return undefined
++  try {
++    const query: PlannerScenarioWorkQuery | undefined = bindingWitnessApply(bindingWitnessGet, plannerScenarioWorkQueries, [business])
++    return query?.(host, reader, references, call)
++  } catch { return false }
++}
++
+ export function createSfBusinessServices(input: { authority: ReturnType<typeof createSfProductAuthority>; persistence: Parameters<CreateSfHostRuntime>[0]["persistence"]; proposalCoverageWrites: WeakSet<object>; dashboardHostWrites?: WeakSet<object>; procurementEvidenceWrites?: WeakSet<object>; caseSelectionWrites?: WeakSet<object>; threadHistoryWrites?: WeakSet<object>; readQuestionContribution?: ReturnType<typeof createSfContributionReader>; documentEvidenceList?: (documentRef: string, call: TrustedDomainContext) => Promise<PortResult<readonly DocumentEvidence[]>>; extraDescriptors?: readonly CapabilityDescriptor[]; documentRead?: SfDocumentReader; currentChoicePreparing?: (context: TrustedDomainContext, baseRef: string) => boolean; procurementRequest?: Readonly<{ request: Request; period: Period }>; reviewerRecall?: ReturnType<typeof createSfReviewerRecall> }) {
+   const host = input.authority.host
+   const dashboardHostWrites = input.dashboardHostWrites ?? new WeakSet<object>()
+@@ -469,6 +482,7 @@
+     storedScenarios: { store: results, cases, coverageRefFor: (caseRef, alternative) => decisionCoverageRef(caseRef, alternative.id, alternative.version) } }
+   const plannerScopedSources = plannerProductInput.scopedSources
+   const product = createPlannerProduct(plannerProductInput)
++  const plannerScenarioReader = product.scenarios
+   const procurementComposite = createSfProcurementCompositePlanner({ host, state: input.authority.state, planner: product.planner, selectedCase, readSourceFences })
+   const planner = procurementComposite.planner
+   const readOnlyScenario = (request: Parameters<typeof planner.simulateScenario>[0]) => procurementScenarios.producer.supports(request) || procurementComposite.supports(request)
+@@ -799,7 +813,7 @@
+       return current.status === "ok" && digestSfValue(stable(current.value)) === digestSfValue(stable(material)) && await host.revalidate(call)
+     },
+   }) }
+-  return { host, authorizeCase, dashboardSources, dashboardRecords, dashboard, dashboardServices, dashboardDecisions, procurement, procurementScenarios, procurementDecisions, procurementConfirmation, procurementDossier, procurementQueueView, collaboration, planner, plannerProduct: product, plannerSources, registry, individual, contracts, cases, context, evidence, caseRecall, results, calculations, scenarioLookup, sourcingEvidence, operationIdentity, receipt, resolveCase, withCase, readSourceFences, lockedSourceFences, lockedDecisionStateDigest, descriptors, procurementSelections, forecastInputs, initializeAtlas,
++  const services = { host, authorizeCase, dashboardSources, dashboardRecords, dashboard, dashboardServices, dashboardDecisions, procurement, procurementScenarios, procurementDecisions, procurementConfirmation, procurementDossier, procurementQueueView, collaboration, planner, plannerProduct: product, plannerSources, registry, individual, contracts, cases, context, evidence, caseRecall, results, calculations, scenarioLookup, sourcingEvidence, operationIdentity, receipt, resolveCase, withCase, readSourceFences, lockedSourceFences, lockedDecisionStateDigest, descriptors, procurementSelections, forecastInputs, initializeAtlas,
+     projectPlannerEvidence, documentScenarios, resolveProcurement, selectedCase, baselineCoverage, bindDecisionDomain, withProcurementWorkPeriod,
+     withMemoryObservation, withPlannerObservation, createPlannerCriteriaObservation, biObservation,
+     plannerReaderIdentities: plannerObservationInput.readerIdentities,
+@@ -817,4 +831,15 @@
+       ? { recall: recall.current, evidence: evidence.current, atlas: atlasState.current } : undefined,
+     remainingOperations: () => freeze.operations.map((entry) => entry.operation).filter((operation) => !descriptors.some((descriptor) => descriptor.id === operation)),
+     dispose: () => { reviewCollaboration.dispose(); workBridge.current = undefined; plannerConfirmation.current = undefined; dashboardServices.dispose(); procurementDecisions?.dispose(); periods.clear(); evidence.current = undefined; canonicalPlannerAtlas = undefined; recall.current = undefined; decisionEvidence.current = undefined; atlasState.current = undefined; forecastCoverage.current = undefined; decisionDomain.current = undefined; plannerHolder.current = undefined; clearAtlasDescriptors() } }
++  if (plannerScenarioWorkQueries) {
++    const query: PlannerScenarioWorkQuery = (candidateHost, reader, references, call) => {
++      const lease = readSfPlannerRecordScenarioWork(plannerRecordProof, references, call)
++      if (!lease) return lease
++      if (candidateHost !== host || reader !== plannerScenarioReader || product.scenarios !== plannerScenarioReader) return false
++      return Object.freeze({ current: () => candidateHost === host && reader === plannerScenarioReader &&
++        product.scenarios === plannerScenarioReader && lease.current() })
++    }
++    bindingWitnessApply(bindingWitnessSet, plannerScenarioWorkQueries, [services, query])
++  }
++  return services
+ }
+diff --git a/apps/cli/src/sucafina-product/portfolio-comparison-scope.ts b/apps/cli/src/sucafina-product/portfolio-comparison-scope.ts
+index b29b78a9d5d4159d1eec763e773ff34464e34821..a36e7efc3709dc03ef30be2c923efeb698ecde7d 100644
+--- a/apps/cli/src/sucafina-product/portfolio-comparison-scope.ts
++++ b/apps/cli/src/sucafina-product/portfolio-comparison-scope.ts
+@@ -16,7 +16,7 @@
+ import { decisionCoverageRef } from "../../../../modules/sucafina/Sucafinav1/product/decisions/coverage-access.ts"
+ import { resolvePlannerScenarioBatch } from "../../../../modules/sucafina/Sucafinav1/product/planner/scenario-comparison-port.ts"
+ import type { PlannerScenarioHost } from "../../../../modules/sucafina/Sucafinav1/product/planner/scenario-comparison-port.ts"
+-import type { createSfBusinessServices } from "./business-services.ts"
++import { readSfPlannerScenarioWork, type createSfBusinessServices } from "./business-services.ts"
+ 
+ type Compare = ReturnType<typeof createDecisionComparisonService>
+ type Value = Extract<Awaited<ReturnType<Compare>>, { status: "ok" }>["value"]
+@@ -175,6 +175,16 @@
+     const parent = reading.getStore(), ancestors = parent?.scope === scope ? parent.keys : undefined
+     if (keys.some((key) => ancestors?.has(key))) return captured.map(denied)
+     return reading.run({ scope, keys: new Set([...(ancestors ?? []), ...keys]) }, async () => {
++      const lease = scope.criteria ? readSfPlannerScenarioWork(input.business, host, scenarios, captured, call) : undefined
++      if (lease === false) return captured.map(denied)
++      if (lease) {
++        // This work already owns its native Finance witness. Keep the entire
++        // original sibling reader; only the logical memo's extra fences are bypassed.
++        if (!lease.current() || !current(call, scope) || digestSfValue(references) !== digestSfValue(captured)) return captured.map(denied)
++        const results = await resolvePlannerScenarioBatch(scenarios, captured, call)
++        return lease.current() && current(call, scope) && digestSfValue(references) === digestSfValue(captured)
++          ? results : captured.map(denied)
++      }
+       const before = await scenarioFences(captured, call, scope, selected.value)
+       if (!current(call, scope) || digestSfValue(references) !== digestSfValue(captured)) return captured.map(denied)
+       const proofs = keys.map((key) => scope.scenarios.get(key))
