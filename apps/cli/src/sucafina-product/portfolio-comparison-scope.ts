@@ -16,7 +16,7 @@ import type { createDecisionComparisonService } from "../../../../modules/sucafi
 import { decisionCoverageRef } from "../../../../modules/sucafina/Sucafinav1/product/decisions/coverage-access.ts"
 import { resolvePlannerScenarioBatch } from "../../../../modules/sucafina/Sucafinav1/product/planner/scenario-comparison-port.ts"
 import type { PlannerScenarioHost } from "../../../../modules/sucafina/Sucafinav1/product/planner/scenario-comparison-port.ts"
-import type { createSfBusinessServices } from "./business-services.ts"
+import { readSfPlannerScenarioWork, type createSfBusinessServices } from "./business-services.ts"
 
 type Compare = ReturnType<typeof createDecisionComparisonService>
 type Value = Extract<Awaited<ReturnType<Compare>>, { status: "ok" }>["value"]
@@ -175,6 +175,16 @@ export function createSfPortfolioComparisonScope(input: {
     const parent = reading.getStore(), ancestors = parent?.scope === scope ? parent.keys : undefined
     if (keys.some((key) => ancestors?.has(key))) return captured.map(denied)
     return reading.run({ scope, keys: new Set([...(ancestors ?? []), ...keys]) }, async () => {
+      const lease = scope.criteria ? readSfPlannerScenarioWork(input.business, host, scenarios, captured, call) : undefined
+      if (lease === false) return captured.map(denied)
+      if (lease) {
+        // This work already owns its native Finance witness. Keep the entire
+        // original sibling reader; only the logical memo's extra fences are bypassed.
+        if (!lease.current() || !current(call, scope) || digestSfValue(references) !== digestSfValue(captured)) return captured.map(denied)
+        const results = await resolvePlannerScenarioBatch(scenarios, captured, call)
+        return lease.current() && current(call, scope) && digestSfValue(references) === digestSfValue(captured)
+          ? results : captured.map(denied)
+      }
       const before = await scenarioFences(captured, call, scope, selected.value)
       if (!current(call, scope) || digestSfValue(references) !== digestSfValue(captured)) return captured.map(denied)
       const proofs = keys.map((key) => scope.scenarios.get(key))

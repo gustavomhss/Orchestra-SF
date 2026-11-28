@@ -12,7 +12,7 @@ import type { CreateSfHostRuntime } from "../../../../modules/sucafina/Sucafinav
 import type { ConfirmationScope, Period } from "../../../../modules/sucafina/Sucafinav1/product/contracts/context.ts"
 import type { ForecastCompareRequest, WorkListRequest } from "../../../../modules/sucafina/Sucafinav1/product/contracts/operations.ts"
 import type { CapabilityDescriptor } from "../../../../modules/sucafina/Sucafinav1/product/contracts/sf-execution.ts"
-import type { PlannerSourceHost, PortResult } from "../../../../modules/sucafina/Sucafinav1/product/contracts/ports.ts"
+import type { DomainPortHost, PlannerSourceHost, PortResult } from "../../../../modules/sucafina/Sucafinav1/product/contracts/ports.ts"
 import type { TrustedDomainContext } from "../../../../modules/sucafina/Sucafinav1/product/contracts/sf-execution.ts"
 import type { AuthorizedCaseProjection, BusinessContextService, BusinessEvidenceRef, BusinessEvidenceResolution } from "../../../../modules/sucafina/Sucafinav1/product/contracts/business-context.ts"
 import type { DecisionCase, DocumentEvidence } from "../../../../modules/sucafina/Sucafinav1/product/contracts/decisions.ts"
@@ -52,7 +52,7 @@ import { createSfDashboardDecisions } from "./dashboard-decisions.ts"
 import { createSfPlannerEvidence } from "./planner-evidence.ts"
 import { createSfPlannerCalculationServices } from "./planner-calculation-services.ts"
 import { createSfFinancePairObservation } from "./finance-pair-observation.ts"
-import { createSfPlannerRecordProofScope, pinSfPlannerRecordReaders } from "./planner-record-proof-scope.ts"
+import { createSfPlannerRecordProofScope, pinSfPlannerRecordReaders, readSfPlannerRecordScenarioWork } from "./planner-record-proof-scope.ts"
 import { observeSfUiContextIntegrity, type SfUiContextIntegrity } from "../../../../modules/sucafina/Sucafinav1/product/integration/ui-authority.ts"
 import { createSfScenarioOperationAccess } from "./scenario-operation-access.ts"
 import { createSfRecordedPlannerOperationAccess } from "./recorded-planner-operation-access.ts"
@@ -81,6 +81,19 @@ const BindingWitnessMap = WeakMap
 const bindingWitnessApply = Reflect.apply
 const bindingWitnessGet = WeakMap.prototype.get
 const bindingWitnessSet = WeakMap.prototype.set
+
+type PlannerScenarioWork = ReturnType<typeof readSfPlannerRecordScenarioWork>
+type PlannerScenarioWorkQuery = (host: DomainPortHost, reader: unknown, references: readonly string[], call: TrustedDomainContext) => PlannerScenarioWork
+const plannerScenarioWorkQueries = sfCanonicalCaptureRuntime() ? new BindingWitnessMap<object, PlannerScenarioWorkQuery>() : undefined
+
+/** Query only an actual business factory's private native work. No caller can register a substitute. */
+export function readSfPlannerScenarioWork(business: object, host: DomainPortHost, reader: unknown, references: readonly string[], call: TrustedDomainContext): PlannerScenarioWork {
+  if (!plannerScenarioWorkQueries) return undefined
+  try {
+    const query: PlannerScenarioWorkQuery | undefined = bindingWitnessApply(bindingWitnessGet, plannerScenarioWorkQueries, [business])
+    return query?.(host, reader, references, call)
+  } catch { return false }
+}
 
 export function createSfBusinessServices(input: { authority: ReturnType<typeof createSfProductAuthority>; persistence: Parameters<CreateSfHostRuntime>[0]["persistence"]; proposalCoverageWrites: WeakSet<object>; dashboardHostWrites?: WeakSet<object>; procurementEvidenceWrites?: WeakSet<object>; caseSelectionWrites?: WeakSet<object>; threadHistoryWrites?: WeakSet<object>; readQuestionContribution?: ReturnType<typeof createSfContributionReader>; documentEvidenceList?: (documentRef: string, call: TrustedDomainContext) => Promise<PortResult<readonly DocumentEvidence[]>>; extraDescriptors?: readonly CapabilityDescriptor[]; documentRead?: SfDocumentReader; currentChoicePreparing?: (context: TrustedDomainContext, baseRef: string) => boolean; procurementRequest?: Readonly<{ request: Request; period: Period }>; reviewerRecall?: ReturnType<typeof createSfReviewerRecall> }) {
   const host = input.authority.host
@@ -469,6 +482,7 @@ export function createSfBusinessServices(input: { authority: ReturnType<typeof c
     storedScenarios: { store: results, cases, coverageRefFor: (caseRef, alternative) => decisionCoverageRef(caseRef, alternative.id, alternative.version) } }
   const plannerScopedSources = plannerProductInput.scopedSources
   const product = createPlannerProduct(plannerProductInput)
+  const plannerScenarioReader = product.scenarios
   const procurementComposite = createSfProcurementCompositePlanner({ host, state: input.authority.state, planner: product.planner, selectedCase, readSourceFences })
   const planner = procurementComposite.planner
   const readOnlyScenario = (request: Parameters<typeof planner.simulateScenario>[0]) => procurementScenarios.producer.supports(request) || procurementComposite.supports(request)
@@ -799,7 +813,7 @@ export function createSfBusinessServices(input: { authority: ReturnType<typeof c
       return current.status === "ok" && digestSfValue(stable(current.value)) === digestSfValue(stable(material)) && await host.revalidate(call)
     },
   }) }
-  return { host, authorizeCase, dashboardSources, dashboardRecords, dashboard, dashboardServices, dashboardDecisions, procurement, procurementScenarios, procurementDecisions, procurementConfirmation, procurementDossier, procurementQueueView, collaboration, planner, plannerProduct: product, plannerSources, registry, individual, contracts, cases, context, evidence, caseRecall, results, calculations, scenarioLookup, sourcingEvidence, operationIdentity, receipt, resolveCase, withCase, readSourceFences, lockedSourceFences, lockedDecisionStateDigest, descriptors, procurementSelections, forecastInputs, initializeAtlas,
+  const services = { host, authorizeCase, dashboardSources, dashboardRecords, dashboard, dashboardServices, dashboardDecisions, procurement, procurementScenarios, procurementDecisions, procurementConfirmation, procurementDossier, procurementQueueView, collaboration, planner, plannerProduct: product, plannerSources, registry, individual, contracts, cases, context, evidence, caseRecall, results, calculations, scenarioLookup, sourcingEvidence, operationIdentity, receipt, resolveCase, withCase, readSourceFences, lockedSourceFences, lockedDecisionStateDigest, descriptors, procurementSelections, forecastInputs, initializeAtlas,
     projectPlannerEvidence, documentScenarios, resolveProcurement, selectedCase, baselineCoverage, bindDecisionDomain, withProcurementWorkPeriod,
     withMemoryObservation, withPlannerObservation, createPlannerCriteriaObservation, biObservation,
     plannerReaderIdentities: plannerObservationInput.readerIdentities,
@@ -817,4 +831,15 @@ export function createSfBusinessServices(input: { authority: ReturnType<typeof c
       ? { recall: recall.current, evidence: evidence.current, atlas: atlasState.current } : undefined,
     remainingOperations: () => freeze.operations.map((entry) => entry.operation).filter((operation) => !descriptors.some((descriptor) => descriptor.id === operation)),
     dispose: () => { reviewCollaboration.dispose(); workBridge.current = undefined; plannerConfirmation.current = undefined; dashboardServices.dispose(); procurementDecisions?.dispose(); periods.clear(); evidence.current = undefined; canonicalPlannerAtlas = undefined; recall.current = undefined; decisionEvidence.current = undefined; atlasState.current = undefined; forecastCoverage.current = undefined; decisionDomain.current = undefined; plannerHolder.current = undefined; clearAtlasDescriptors() } }
+  if (plannerScenarioWorkQueries) {
+    const query: PlannerScenarioWorkQuery = (candidateHost, reader, references, call) => {
+      const lease = readSfPlannerRecordScenarioWork(plannerRecordProof, references, call)
+      if (!lease) return lease
+      if (candidateHost !== host || reader !== plannerScenarioReader || product.scenarios !== plannerScenarioReader) return false
+      return Object.freeze({ current: () => candidateHost === host && reader === plannerScenarioReader &&
+        product.scenarios === plannerScenarioReader && lease.current() })
+    }
+    bindingWitnessApply(bindingWitnessSet, plannerScenarioWorkQueries, [services, query])
+  }
+  return services
 }

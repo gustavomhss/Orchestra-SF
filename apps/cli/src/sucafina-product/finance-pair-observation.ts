@@ -151,7 +151,7 @@ export function createSfFinancePairObservation(input: {
             await host.revalidate(call) && current()
         }
         const result = observeRecords && before.records
-          ? await observeRecords(before.records.refs, call, root.proof(call), authorizeRecords, current, work)
+          ? await observeRecords(before.records.refs, call, root.proof(call), authorizeRecords, current, work, parsed.value.scenarioRefs)
           : await work()
         const after = await witness()
         return after?.kind === "current" && after.digest === before.digest

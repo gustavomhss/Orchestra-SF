@@ -7,10 +7,15 @@ import type { TrustedDomainContext } from "../../../../modules/sucafina/Sucafina
 import { readSfPlannerCalculationRootProof, type SfPlannerCalculationRootProof } from "./planner-calculation-root.ts"
 import { sfCanonicalPlannerSourceRuntimeCurrent } from "../../../../modules/sucafina/Sucafinav1/product/integration/source-projections.ts"
 
+type ScenarioWork = Readonly<{ current: () => boolean }> | false | undefined
+type ScenarioWorkQuery = (references: readonly string[], call: TrustedDomainContext) => ScenarioWork
+
 type Frame = {
   open: boolean
   invalid: boolean
   call: TrustedDomainContext
+  workOpen: boolean
+  scenarioRefs?: readonly string[]
   refs: ReadonlySet<string>
   busy: Set<string>
   pending: number
@@ -23,13 +28,22 @@ const recordBootstrap = (() => {
   if (!sfCanonicalPlannerSourceRuntimeCurrent()) return undefined
   const apply = Reflect.apply, mapClear = Map.prototype.clear
   const setClear = Set.prototype.clear, setDelete = Set.prototype.delete
+  const getWork = WeakMap.prototype.get, setWork = WeakMap.prototype.set
+  const workQueries = new WeakMap<object, ScenarioWorkQuery>()
   return {
+    readWork: (scope: object): ScenarioWorkQuery | undefined => apply(getWork, workQueries, [scope]),
+    registerWork: (scope: object, query: ScenarioWorkQuery) => { apply(setWork, workQueries, [scope, query]) },
     asyncFunctionPrototype: Object.getPrototypeOf(async () => undefined),
     removeBusy: (value: Set<string>, key: string) => { apply(setDelete, value, [key]) },
     clearBusy: (value: Set<string>) => { apply(setClear, value, []) },
     clearValues: (value: Map<string, BusinessEvidenceResolution>) => { apply(mapClear, value, []) },
   }
 })()
+
+/** Read only factory-born work; no caller can register a substitute scope. */
+export function readSfPlannerRecordScenarioWork(scope: object, references: readonly string[], call: TrustedDomainContext): ScenarioWork {
+  try { return recordBootstrap?.readWork(scope)?.(references, call) } catch { return false }
+}
 
 /** Pin factory-born readers before their objects are exposed to callers. */
 export function pinSfPlannerRecordReaders(readers: readonly unknown[]) {
@@ -118,9 +132,28 @@ export function createSfPlannerRecordProofScope(input: { host: DomainPortHost; r
     } catch { return refused() }
     finally { if (entered && recordBootstrap) recordBootstrap.removeBusy(frame.busy, key) }
   }
+  // A lease belongs to this exact admitted work, never just compatible owner fields.
+  // An absent lease preserves the caller's original route; a lost lease cannot do so.
+  const readScenarioWork: ScenarioWorkQuery = (references, call) => {
+    const frame = frames.getStore()
+    if (!frame) return undefined
+    if (!frame.workOpen || frame.call !== call || !frame.current()) return false
+    const pair = frame.scenarioRefs
+    if (!pair || references.length !== 2 || references[0] !== pair[0] || references[1] !== pair[1]) return undefined
+    const integrity = { failed: false }
+    return Object.freeze({ current: () => {
+      if (integrity.failed) return false
+      try {
+        const valid = frame.workOpen && frames.getStore() === frame && frame.call === call &&
+          references.length === 2 && references[0] === pair[0] && references[1] === pair[1] && frame.current()
+        if (!valid) integrity.failed = true
+        return valid
+      } catch { integrity.failed = true; return false }
+    } })
+  }
   const run = async <Value>(refs: readonly BusinessEvidenceRef[], call: TrustedDomainContext,
     proof: SfPlannerCalculationRootProof | undefined, authorize: () => Promise<boolean>, unchanged: () => boolean,
-    work: () => Promise<PortResult<Value>>): Promise<PortResult<Value>> => {
+    work: () => Promise<PortResult<Value>>, scenarioRefs?: readonly string[]): Promise<PortResult<Value>> => {
     const parent = frames.getStore()
     if (parent) { parent.invalid = true; return unavailable() }
     try {
@@ -133,7 +166,10 @@ export function createSfPlannerRecordProofScope(input: { host: DomainPortHost; r
       if (!readersCurrent() || !cleanup) return await work()
       if (!refs.length || !refs.every(terminal)) return unavailable()
       const refsDigest = digestSfValue(refs), admitted = new Set(refs.map((ref) => digestSfValue(ref)))
-      const frame: Frame = { open: true, invalid: false, call, refs: admitted, busy: new Set(), pending: 0, values: new Map(), authorize,
+      const frame: Frame = { open: true, invalid: false, call, workOpen: false,
+        scenarioRefs: scenarioRefs?.length === 2 && scenarioRefs.every((reference) => typeof reference === "string" && !!reference) && scenarioRefs[0] !== scenarioRefs[1]
+          ? Object.freeze([...scenarioRefs]) : undefined,
+        refs: admitted, busy: new Set(), pending: 0, values: new Map(), authorize,
         current: () => {
           if (frame.invalid) return false
           try {
@@ -146,11 +182,15 @@ export function createSfPlannerRecordProofScope(input: { host: DomainPortHost; r
       try {
         return await frames.run(frame, async () => {
           if (!frame.current()) return unavailable()
+          frame.workOpen = true
           const result = await work()
+          frame.workOpen = false
           return frame.current() && frame.busy.size === 0 && frame.pending === 0 ? result : unavailable()
         })
-      } finally { frame.open = false; cleanup.clearValues(frame.values); cleanup.clearBusy(frame.busy) }
+      } finally { frame.workOpen = false; frame.open = false; cleanup.clearValues(frame.values); cleanup.clearBusy(frame.busy) }
     } catch { return unavailable() }
   }
-  return { observe, run }
+  const scope = { observe, run }
+  recordBootstrap?.registerWork(scope, readScenarioWork)
+  return scope
 }
