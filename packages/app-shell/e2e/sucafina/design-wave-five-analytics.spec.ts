@@ -606,7 +606,8 @@ analyticsTest("wave five analytics: question catalog and original contextual BI"
   await enter(page, owner, installation.origin + "/orchestra/sf-bi/" + encodeSfRouteRef("BI06"), "Analysis details", 40_000)
   await chooseBi(page, installation.year)
   const operationsSelection = catalog.locator('[data-sf-field="selection"]')
-  if (await operationsSelection.isVisible()) await operationsSelection.selectOption({ index: 1 })
+  await expect(operationsSelection).toBeVisible()
+  await operationsSelection.selectOption({ index: 1 })
   const operationsAcquired = await captureOriginalBiData(page, owner, "BI06", async (observe) => {
     const operationalResponse = page.waitForResponse(async (response) => {
       const url = new URL(response.url())

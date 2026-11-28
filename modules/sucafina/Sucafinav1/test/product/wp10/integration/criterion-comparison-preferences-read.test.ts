@@ -618,18 +618,37 @@ test("Comparison criteria observation owns the post-proof single-criterion batch
     expect(evaluations).toBe(1)
     outcomes.push("original-check-status")
 
-    const { native, portfolio, measurement, prepare, bindNative, readNative, begin, outside, owned } =
+    const { native, portfolio, measurement, admitComparison, readNative, begin, outside, owned } =
       await nativeComparisonObservationFixture(deadline)
-    const single = await deadline.phase("single-criterion-data", () => prepare(native.caseRef, [...native.references], ["cost"]))
-    begin()
-    const bound = ok(await deadline.phase("native-bind", () => bindNative(single)))
-    expect(bound.resultRef).toBe(single.stored.resultRef)
-    owned(3)
-    // A real durable bind cannot commit inside a readonly owner. Its subsequent
-    // two readbacks still run, each with a fresh, closed criterion-batch scope.
-    begin()
-    expect(await deadline.phase("native-read", () => readNative(single))).toEqual({ status: "ok", value: bound })
-    owned(2)
+    const pair: ScenarioCompareRequest = { scenarioRefs: [...native.references], criteria: ["cost"] }
+    const admitted = await admitComparison(pair)
+    // Exercise the outer Portfolio scope with one validated call and this same portfolio.
+    // The original preparation comparison runs once inside this invocation.
+    const single = ok(await native.business.withCase(admitted, native.caseRef, {}, () =>
+      portfolio.withComparisonObservation(admitted, async () => {
+        const prepared = await deadline.phase("single-criterion-data", async () => {
+          const comparison = ok(await portfolio.planner.compareScenarios(pair, admitted))
+          const stored = ok(await native.business.results.write({ kind: "comparison", result: comparison, caseRef: native.caseRef,
+            requestDigest: digestSfValue(pair), sourceRefs: native.sources, idempotencyKey: randomUUID() }, admitted))
+          if (stored.kind !== "comparison") throw new Error("The real comparison was not stored")
+          const proofs = ok(await portfolio.comparisonBindings.proofs(native.caseRef, pair.criteria, admitted))
+          return { selected: native.caseRef, pair, admitted, stored, proofs }
+        })
+        begin()
+        const bound = ok(await deadline.phase("native-bind", () =>
+          portfolio.comparisonBindings.bind({ caseRef: prepared.selected, resultRef: prepared.stored.resultRef,
+            request: prepared.pair, expectedRules: prepared.proofs }, admitted)))
+        expect(bound.resultRef).toBe(prepared.stored.resultRef)
+        owned(3)
+        // The durable bind writes outside a physical readonly owner; its two
+        // readbacks and this explicit read keep their real post-proof batches.
+        begin()
+        expect(await deadline.phase("native-read", () =>
+          portfolio.comparisonBindings.read({ caseRef: prepared.selected, resultRef: prepared.stored.resultRef }, admitted)))
+          .toEqual({ status: "ok", value: bound })
+        owned(2)
+        return { status: "ok" as const, value: prepared }
+      })))
     outcomes.push("native-single-criterion-post-proof-and-durable-bind")
 
     const nativeEvaluate = portfolio.rules.evaluate
