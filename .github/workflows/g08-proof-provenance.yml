@@ -33,12 +33,12 @@ jobs:
       run:
         shell: bash
     steps:
-      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           ref: ${{ github.sha }}
           fetch-depth: 0
           persist-credentials: false
-      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: "24.15"
       - name: Bind the three source paths and hosted control output
@@ -105,7 +105,7 @@ jobs:
           bun run check:guards --base origin/dev 2>&1 | tee "$SF_G08_PROVENANCE_EVIDENCE/guards.log"
       - name: Publish the synthetic one-file control through the original GitHub artifact service
         id: zip
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: g08-provenance-zip-control-${{ github.sha }}-${{ github.run_attempt }}
           path: ${{ env.SF_G08_PROVENANCE_ZIPS }}/receipt.json
@@ -186,7 +186,7 @@ jobs:
           PY
       - name: Preserve only controlled public evidence
         if: always()
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: g08-proof-controls-${{ github.sha }}-${{ github.run_attempt }}
           path: ${{ env.SF_G08_PROVENANCE_EVIDENCE }}/
