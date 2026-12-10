@@ -53,7 +53,7 @@ jobs:
 
       - name: Checkout
         id: checkout
-        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           ref: ${{ steps.source.outputs.sha }}
           fetch-depth: 0
@@ -87,7 +87,7 @@ jobs:
 
       - name: Setup Node
         id: node
-        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: "24.15"
 
@@ -722,7 +722,7 @@ jobs:
 
       - name: Upload the candidate package and exact evidence
         id: package
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: orchestra-sf-entra-linux-${{ steps.source.outputs.sha }}
           path: ${{ runner.temp }}/azure-entra-package
@@ -732,7 +732,7 @@ jobs:
 
       - name: Preserve unqualified candidate diagnostics on failure
         if: failure()
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: unqualified-linux-candidate-${{ steps.source.outputs.sha }}
           path: |
@@ -772,13 +772,13 @@ jobs:
       evidence-artifact-digest: ${{ steps.diagnostic-evidence.outputs.artifact-digest }}
     steps:
       - name: Checkout the produced source and workflow SHA
-        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           ref: ${{ needs.teams-profile-artifact.outputs.source-sha }}
           persist-credentials: false
 
       - name: Setup Node
-        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: "24.15"
 
@@ -877,7 +877,7 @@ jobs:
       - name: Preserve the complete diagnostic and acquisition evidence
         if: always()
         id: diagnostic-evidence
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: g09-diagnostic-${{ github.sha }}-${{ github.run_attempt }}
           path: |
@@ -905,12 +905,12 @@ jobs:
       CANDIDATE_PRODUCER_CHECK_RUN_ID: ${{ needs.teams-profile-artifact.outputs.check-run-id }}
     steps:
       - name: Checkout the candidate and workflow source
-        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           ref: ${{ github.sha }}
           persist-credentials: false
       - name: Set up pinned Node
-        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: "24.15.0"
 
@@ -1071,7 +1071,7 @@ jobs:
 
       - name: Preserve candidate TUI receipts and complete traces
         if: always()
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: g09-candidate-tui-${{ github.run_id }}-${{ github.run_attempt }}
           retention-days: 30
@@ -1105,12 +1105,12 @@ jobs:
       CANDIDATE_PRODUCER_CHECK_RUN_ID: ${{ needs.teams-profile-artifact.outputs.check-run-id }}
     steps:
       - name: Checkout the candidate and workflow source
-        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           ref: ${{ github.sha }}
           persist-credentials: false
       - name: Set up pinned Node
-        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: "24.15.0"
 
@@ -1217,7 +1217,7 @@ jobs:
 
       - name: Preserve the actual host regression and candidate binding
         if: always()
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: g09-candidate-host-${{ github.run_id }}-${{ github.run_attempt }}
           retention-days: 30
